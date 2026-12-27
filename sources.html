@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="中国股市投资意愿与资金松紧观察">
+  <title>数据与来源（Cestalt）</title>
+  <link rel="icon" type="image/svg+xml" href="static/favicon.svg">
+  <link rel="stylesheet" href="static/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="masthead">
+        <div class="masthead-id">
+          <a class="site-brand" href="index.html">Cestalt</a>
+          <p class="site-subtitle">中国股市投资意愿与资金松紧观察</p>
+        </div>
+        <p class="masthead-built">构建时间 <time datetime="2026-12-27T02:36:47+00:00">2026-12-27 10:36 CST</time></p>
+      </div>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">总览</a>
+        <a href="risk-appetite.html">投资意愿温度</a>
+        <a href="liquidity.html">市场流动性</a>
+        <a href="sources.html" aria-current="page">数据与来源</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-main container">
+<div class="page-head">
+  <h1>数据与来源</h1>
+  <p class="page-lead">这里说明指标数据来自哪里、怎样换算，以及目前覆盖的时间范围。其他页面指标旁的“来源”链接会直接跳到下方对应的序列说明。</p>
+</div>
+
+<section class="panel" id="policy-params" aria-labelledby="sc-pol-h">
+  <div class="panel-head">
+    <h2 id="sc-pol-h">政策利率基准与参数</h2>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">参数</th>
+          <th scope="col">数值或说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>当前政策利率基准</td>
+          <td>隔夜逆回购操作利率：1.25%（125.0 bp）</td>
+        </tr>
+        <tr>
+          <td>调整前利率基准</td>
+          <td class="num">1.40%</td>
+        </tr>
+        <tr>
+          <td>生效日期</td>
+          <td class="num">2026-11-02</td>
+        </tr>
+        <tr>
+          <td>利率调整背景</td>
+          <td class="wrap-cell">2026 年 10 月 30 日央行公告调整政策利率基准，11 月 2 日首笔隔夜逆回购（规模 5410 亿元）落地，利率定价基准由此前的 7 天逆回购 1.40% 改为隔夜逆回购 1.25%。</td>
+        </tr>
+        <tr>
+          <td>政策时间节点</td>
+          <td>2027 年 6 月政策节点，目标日期 2027-06-30：2027 年 6 月底政策时间节点，剩余天数按月底估算，具体安排以官方发布文件为准。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="panel" aria-labelledby="sc-ds-h">
+  <div class="panel-head">
+    <h2 id="sc-ds-h">自动数据集更新状态</h2>
+    <p class="head-note">10 个自动数据集里有 10 个状态正常</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">数据集</th>
+          <th scope="col">公开来源</th>
+          <th scope="col">更新频率</th>
+          <th scope="col">状态</th>
+          <th scope="col">最新数据日期</th>
+          <th scope="col">说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>A股指数行情</td>
+          <td class="wrap-cell">腾讯财经与新浪财经</td>
+          <td>日度</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-12-25</td>
+          <td class="wrap-cell message-cell">沪深300、中证1000与创业板指数行情已更新</td>
+        </tr>
+        <tr>
+          <td>沪深成交额与流通市值</td>
+          <td class="wrap-cell">上海证券交易所与深圳证券交易所</td>
+          <td>日度</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-12-25</td>
+          <td class="wrap-cell message-cell">沪深两市股票成交金额与流通市值已更新</td>
+        </tr>
+        <tr>
+          <td>融资融券账户与余额</td>
+          <td class="wrap-cell">中证数据公司</td>
+          <td>日度</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-12-24</td>
+          <td class="wrap-cell message-cell">数据已正常更新</td>
+        </tr>
+        <tr>
+          <td>股混新发基金</td>
+          <td class="wrap-cell">东方财富</td>
+          <td>月度</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-12-31</td>
+          <td class="wrap-cell message-cell">新发基金按产品合并同类份额后按月统计（同一基金的 A、C 类份额只计一次）</td>
+        </tr>
+        <tr>
+          <td>中国宏观与货币信贷</td>
+          <td class="wrap-cell">国家统计局、中国人民银行与同花顺</td>
+          <td>多频率</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-11-30</td>
+          <td class="wrap-cell message-cell">GDP、社零、M1 与 M2 等指标按官方发布频率更新；M1 沿用央行现行口径同比数值，未回溯调整修订前数据</td>
+        </tr>
+        <tr>
+          <td>估值与国债利率背景</td>
+          <td class="wrap-cell">乐咕乐股与东方财富</td>
+          <td>多频率</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-12-25</td>
+          <td class="wrap-cell message-cell">数据已正常更新</td>
+        </tr>
+        <tr>
+          <td>银行间债券市场收益率曲线</td>
+          <td class="wrap-cell">中国货币网</td>
+          <td>日度</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-12-25</td>
+          <td class="wrap-cell message-cell">数据已正常更新</td>
+        </tr>
+        <tr>
+          <td>美元流动性与利率</td>
+          <td class="wrap-cell">美联储 FRED 经济数据库</td>
+          <td>多频率</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-12-26</td>
+          <td class="wrap-cell message-cell">数据已正常更新</td>
+        </tr>
+        <tr>
+          <td>美国财政部 TGA 现金余额</td>
+          <td class="wrap-cell">美国财政部 FiscalData 每日财政报表</td>
+          <td>日度</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-12-23</td>
+          <td class="wrap-cell message-cell">数据已正常更新</td>
+        </tr>
+        <tr>
+          <td>银行间回购定盘利率</td>
+          <td class="wrap-cell">中国货币网</td>
+          <td>日度</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-12-25</td>
+          <td class="wrap-cell message-cell">数据已正常更新</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="panel" aria-labelledby="sc-dl-h">
+  <div class="panel-head">
+    <h2 id="sc-dl-h">公开来源说明</h2>
+    <p class="head-note">各数据集的官方出处与统计范围</p>
+  </div>
+  <p class="body-note">本站数值均由下列公开数据源计算整理，最终数值与统计范围以各发布机构为准。</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">数据集</th>
+          <th scope="col">公开来源</th>
+          <th scope="col">统计范围与口径</th>
+          <th scope="col">官方出处</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="evidence-indices">
+          <td class="wrap-cell">A股指数行情</td>
+          <td class="wrap-cell">腾讯财经与新浪财经</td>
+          <td class="wrap-cell">沪深300收盘价与成交额、中证1000收盘价、创业板指收盘价与成交额。成交额采用发布方原始数值；单一行情源暂缺时收盘价可参考另一公开行情源，成交额不做跨平台替代。</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://gu.qq.com/sz399006">官方链接</a></td>
+        </tr>
+        <tr id="evidence-exchange_turnover">
+          <td class="wrap-cell">沪深成交额与流通市值</td>
+          <td class="wrap-cell">上海证券交易所与深圳证券交易所</td>
+          <td class="wrap-cell">沪深两市成交金额与流通市值，统一换算为亿元。不含北交所，剔除股票回购等非股票项目；每次重新核对近 30 天数据以修正交易所事后调整。</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://www.sse.com.cn/market/stockdata/overview/day/">官方链接</a></td>
+        </tr>
+        <tr id="evidence-margin">
+          <td class="wrap-cell">融资融券账户与余额</td>
+          <td class="wrap-cell">中证数据公司</td>
+          <td class="wrap-cell">融资余额、融资买入额、融券余额、平均维持担保比例及投资者数量，金额单位为亿元。两融数据晚一个交易日公布，只取已公布日期的数据，不用最新收盘日的数值填补空缺。</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://www.csf.com.cn/">官方链接</a></td>
+        </tr>
+        <tr id="evidence-fund_issuance">
+          <td class="wrap-cell">股混新发基金</td>
+          <td class="wrap-cell">东方财富</td>
+          <td class="wrap-cell">只统计股票型、偏股混合型和股票指数型基金。同一只基金的不同份额类别（如 A、C 类）按产品名称和成立日期合并，募集份额只计一次、不相加；日期记为月末，未结束的当月只统计到当前日期。</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://fund.eastmoney.com/dxsj.html">官方链接</a></td>
+        </tr>
+        <tr id="evidence-macro_cn">
+          <td class="wrap-cell">中国宏观与货币信贷</td>
+          <td class="wrap-cell">国家统计局、中国人民银行与同花顺</td>
+          <td class="wrap-cell">包括 GDP 累计同比、社会消费品零售总额单月同比、M1 与 M2 同比、居民储蓄存款余额同比和新增人民币贷款。M1 统计口径于 2025 年调整，这里直接展示央行原始公布值；居民储蓄与贷款序列目前约有 30 个月历史。</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://data.stats.gov.cn/">官方链接</a></td>
+        </tr>
+        <tr id="evidence-valuation_cn">
+          <td class="wrap-cell">估值与国债利率背景</td>
+          <td class="wrap-cell">乐咕乐股与东方财富</td>
+          <td class="wrap-cell">包括沪深300滚动市盈率（按月统计，最后一行可能为当日快照）、全部 A 股破净率（换算为百分比）、上证 A 股股息率与中国 10 年期国债收益率；各指标分别计算，不跨来源合并。</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://legulegu.com/stockdata/below-net-asset-statistics">官方链接</a></td>
+        </tr>
+        <tr id="evidence-cn_curves">
+          <td class="wrap-cell">银行间债券市场收益率曲线</td>
+          <td class="wrap-cell">中国货币网</td>
+          <td class="wrap-cell">国债、国开债和 AAA、AA、AA- 级中短期票据的 1 年、3 年、5 年期收益率，以及 AAA 同业存单 1 年期收益率，单位为百分比。历史序列按日连续统计。</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方链接</a></td>
+        </tr>
+        <tr id="evidence-fred_us">
+          <td class="wrap-cell">美元流动性与利率</td>
+          <td class="wrap-cell">美联储 FRED 经济数据库</td>
+          <td class="wrap-cell">包括 SOFR、IORB、10 年期美债收益率与 VIX（日度）、银行准备金余额（周度）和名义 GDP（季度）。隔夜逆回购（RRP）单位为十亿美元，准备金单位为百万美元；只统计已公布数值的日期。</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://fred.stlouisfed.org/series/DGS10">官方链接</a></td>
+        </tr>
+        <tr id="evidence-tga">
+          <td class="wrap-cell">美国财政部 TGA 现金余额</td>
+          <td class="wrap-cell">美国财政部 FiscalData 每日财政报表</td>
+          <td class="wrap-cell">美国财政部一般账户（TGA）现金余额，单位为百万美元，取自美国财政部每日财政报表的日度余额记录。</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance">官方链接</a></td>
+        </tr>
+        <tr id="evidence-repo_hist">
+          <td class="wrap-cell">银行间回购定盘利率</td>
+          <td class="wrap-cell">中国货币网</td>
+          <td class="wrap-cell">FDR001、FDR007、FR001、FR007 四种定盘利率，单位为百分比；保留周末发布的真实定盘记录，节假日没有报价不补数值。</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/mkdatapm/">官方链接</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="panel" id="series-evidence" aria-labelledby="sc-ser-h">
+  <div class="panel-head">
+    <h2 id="sc-ser-h">指标序列说明</h2>
+    <p class="head-note">各序列的统计口径、单位换算与覆盖时间范围</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">指标名称</th>
+          <th scope="col">所属数据集</th>
+          <th scope="col">口径与换算说明</th>
+          <th scope="col">时间范围与最新值</th>
+          <th scope="col">官方出处</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="series-cyb_amount">
+          <td class="wrap-cell">创业板成交额（元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-indices">A股指数行情</a></td>
+          <td class="wrap-cell">采用成交额原始数值，与沪深300成交额按同日数据计算比值</td>
+          <td class="num">
+            <div>2010-06-02 至 2026-12-25</div>
+            <div class="sub-value">最新 304665018700.0</div>
+          </td>
+          <td><a class="evidence-link" href="https://gu.qq.com/sz399006">官方出处</a></td>
+        </tr>
+        <tr id="series-cyb_close">
+          <td class="wrap-cell">创业板指收盘价（点）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-indices">A股指数行情</a></td>
+          <td class="wrap-cell">只保留截至当日的已公布数据</td>
+          <td class="num">
+            <div>2010-06-02 至 2026-12-25</div>
+            <div class="sub-value">最新 2189.33</div>
+          </td>
+          <td><a class="evidence-link" href="https://gu.qq.com/sz399006">官方出处</a></td>
+        </tr>
+        <tr id="series-hs300_amount">
+          <td class="wrap-cell">沪深300成交额（元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-indices">A股指数行情</a></td>
+          <td class="wrap-cell">直接采用成交额原值，只用于与创业板成交额按同日数据计算比值</td>
+          <td class="num">
+            <div>2005-04-08 至 2026-12-25</div>
+            <div class="sub-value">最新 305480977400.0</div>
+          </td>
+          <td><a class="evidence-link" href="https://gu.qq.com/sh000300">官方出处</a></td>
+        </tr>
+        <tr id="series-hs300_close">
+          <td class="wrap-cell">沪深300收盘价（点）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-indices">A股指数行情</a></td>
+          <td class="wrap-cell">只保留截至当日的已公布数据；个别交易日数据源暂缺时，成交额沿用最近已公布数值，不做跨平台替代</td>
+          <td class="num">
+            <div>2005-04-08 至 2026-12-25</div>
+            <div class="sub-value">最新 3902.84</div>
+          </td>
+          <td><a class="evidence-link" href="https://gu.qq.com/sh000300">官方出处</a></td>
+        </tr>
+        <tr id="series-zz1000_close">
+          <td class="wrap-cell">中证1000收盘价（点）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-indices">A股指数行情</a></td>
+          <td class="wrap-cell">只保留截至当日的已公布数据</td>
+          <td class="num">
+            <div>2014-10-17 至 2026-12-25</div>
+            <div class="sub-value">最新 5930.48</div>
+          </td>
+          <td><a class="evidence-link" href="https://gu.qq.com/sh000852">官方出处</a></td>
+        </tr>
+        <tr id="series-float_mv_sh">
+          <td class="wrap-cell">上交所股票流通市值（亿元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-exchange_turnover">沪深成交额与流通市值</a></td>
+          <td class="wrap-cell">单位为亿元；每次重新核对近 30 天数据以修正交易所事后调整</td>
+          <td class="num">
+            <div>2021-12-27 至 2026-12-25</div>
+            <div class="sub-value">最新 563457.39</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.sse.com.cn/market/stockdata/overview/day/">官方出处</a></td>
+        </tr>
+        <tr id="series-float_mv_sz">
+          <td class="wrap-cell">深交所股票流通市值（亿元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-exchange_turnover">沪深成交额与流通市值</a></td>
+          <td class="wrap-cell">原始单位为元，除以 1 亿换算为亿元</td>
+          <td class="num">
+            <div>2021-12-27 至 2026-12-25</div>
+            <div class="sub-value">最新 296461.8323</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.szse.cn/market/overview/index.html">官方出处</a></td>
+        </tr>
+        <tr id="series-turnover_sh">
+          <td class="wrap-cell">上交所股票成交金额（亿元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-exchange_turnover">沪深成交额与流通市值</a></td>
+          <td class="wrap-cell">单位为亿元；若股票合计列为空，则由主板A股、主板B股与科创板相加得出（不含回购等项目）</td>
+          <td class="num">
+            <div>2021-12-27 至 2026-12-25</div>
+            <div class="sub-value">最新 5570.6</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.sse.com.cn/market/stockdata/overview/day/">官方出处</a></td>
+        </tr>
+        <tr id="series-turnover_sz">
+          <td class="wrap-cell">深交所股票成交金额（亿元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-exchange_turnover">沪深成交额与流通市值</a></td>
+          <td class="wrap-cell">原始单位为元，除以 1 亿换算为亿元；每次重新核对近 30 天数据以修正交易所事后调整</td>
+          <td class="num">
+            <div>2021-12-27 至 2026-12-25</div>
+            <div class="sub-value">最新 6713.7013</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.szse.cn/market/overview/index.html">官方出处</a></td>
+        </tr>
+        <tr id="series-maintenance_ratio">
+          <td class="wrap-cell">平均维持担保比例（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-margin">融资融券账户与余额</a></td>
+          <td class="wrap-cell">单位为百分比；只取已正式公布的 T+1 数据</td>
+          <td class="num">
+            <div>2012-09-27 至 2026-12-24</div>
+            <div class="sub-value">最新 249.1175</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.csf.com.cn/">官方出处</a></td>
+        </tr>
+        <tr id="series-margin_active_investors">
+          <td class="wrap-cell">参与交易投资者数量（名）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-margin">融资融券账户与余额</a></td>
+          <td class="wrap-cell">原值；严格 T+1 过滤</td>
+          <td class="num">
+            <div>2015-04-23 至 2026-12-24</div>
+            <div class="sub-value">最新 302853.0</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.csf.com.cn/">官方出处</a></td>
+        </tr>
+        <tr id="series-margin_balance">
+          <td class="wrap-cell">融资余额（亿元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-margin">融资融券账户与余额</a></td>
+          <td class="wrap-cell">单位为亿元；两融数据晚一个交易日公布，只取昨日及更早数据，缺失日期不沿用前值补齐</td>
+          <td class="num">
+            <div>2012-09-27 至 2026-12-24</div>
+            <div class="sub-value">最新 21845.3492</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.csf.com.cn/">官方出处</a></td>
+        </tr>
+        <tr id="series-margin_buy">
+          <td class="wrap-cell">融资买入额（亿元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-margin">融资融券账户与余额</a></td>
+          <td class="wrap-cell">单位为亿元；只取已正式公布的 T+1 数据</td>
+          <td class="num">
+            <div>2012-09-27 至 2026-12-24</div>
+            <div class="sub-value">最新 1152.929</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.csf.com.cn/">官方出处</a></td>
+        </tr>
+        <tr id="series-margin_debt_investors">
+          <td class="wrap-cell">有融资融券负债投资者数量（名）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-margin">融资融券账户与余额</a></td>
+          <td class="wrap-cell">原值；严格 T+1 过滤</td>
+          <td class="num">
+            <div>2015-05-20 至 2026-12-24</div>
+            <div class="sub-value">最新 1974886.0</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.csf.com.cn/">官方出处</a></td>
+        </tr>
+        <tr id="series-margin_personal_investors">
+          <td class="wrap-cell">个人投资者数量（名）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-margin">融资融券账户与余额</a></td>
+          <td class="wrap-cell">发布方以万户为单位时换算为户，只取已正式公布的 T+1 数据</td>
+          <td class="num">
+            <div>2012-09-27 至 2026-12-24</div>
+            <div class="sub-value">最新 8511201.0</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.csf.com.cn/">官方出处</a></td>
+        </tr>
+        <tr id="series-margin_short_balance">
+          <td class="wrap-cell">融券余额（亿元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-margin">融资融券账户与余额</a></td>
+          <td class="wrap-cell">单位为亿元；只取已正式公布的 T+1 数据</td>
+          <td class="num">
+            <div>2012-09-27 至 2026-12-24</div>
+            <div class="sub-value">最新 292.0023</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.csf.com.cn/">官方出处</a></td>
+        </tr>
+        <tr id="series-fund_monthly_count">
+          <td class="wrap-cell">股混新发产品只数（只）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-fund_issuance">股混新发基金</a></td>
+          <td class="wrap-cell">按上述规则合并份额后的独立产品，按成立月份计数并记为月末日期；当月无新发记为 0，不推算份额</td>
+          <td class="num">
+            <div>2023-01-31 至 2026-12-31</div>
+            <div class="sub-value">最新 18.0</div>
+          </td>
+          <td><a class="evidence-link" href="https://fund.eastmoney.com/dxsj.html">官方出处</a></td>
+        </tr>
+        <tr id="series-fund_monthly_shares">
+          <td class="wrap-cell">股混新发基金份额（亿元或亿份）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-fund_issuance">股混新发基金</a></td>
+          <td class="wrap-cell">只统计股票型、偏股混合型和股票指数型基金。去掉简称末尾的 A、C 等份额标记后，按产品简称和成立日期合并同一产品的不同份额，募集份额只计一次不相加；按月汇总，单位沿用发布方披露的亿元或亿份，自 2023 年起统计</td>
+          <td class="num">
+            <div>2023-01-31 至 2026-12-31</div>
+            <div class="sub-value">最新 6.05</div>
+          </td>
+          <td><a class="evidence-link" href="https://fund.eastmoney.com/dxsj.html">官方出处</a></td>
+        </tr>
+        <tr id="series-gdp_yoy_cum">
+          <td class="wrap-cell">GDP 累计同比增速（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-macro_cn">中国宏观与货币信贷</a></td>
+          <td class="wrap-cell">将季度标签转换为季度末日期，仅保留 2018 年以来的数据</td>
+          <td class="num">
+            <div>2018-03-31 至 2026-09-30</div>
+            <div class="sub-value">最新 4.6</div>
+          </td>
+          <td><a class="evidence-link" href="https://data.stats.gov.cn/">官方出处</a></td>
+        </tr>
+        <tr id="series-loan_new_monthly">
+          <td class="wrap-cell">新增人民币贷款当月值（亿元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-macro_cn">中国宏观与货币信贷</a></td>
+          <td class="wrap-cell">单位为亿元，保留公布原值；当月净偿还导致的负值照常保留，日期记为月末</td>
+          <td class="num">
+            <div>2024-06-30 至 2026-11-30</div>
+            <div class="sub-value">最新 2200.0</div>
+          </td>
+          <td><a class="evidence-link" href="https://data.10jqka.com.cn/macro/">官方出处</a></td>
+        </tr>
+        <tr id="series-m1_yoy">
+          <td class="wrap-cell">M1 同比增速（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-macro_cn">中国宏观与货币信贷</a></td>
+          <td class="wrap-cell">保留央行公布的同比原值；2025 年 M1 统计口径调整后，历史数据未按新口径回溯调整，日期记为月末</td>
+          <td class="num">
+            <div>2008-01-31 至 2026-11-30</div>
+            <div class="sub-value">最新 4.2</div>
+          </td>
+          <td><a class="evidence-link" href="https://data.eastmoney.com/cjsj/moneySupply.html">官方出处</a></td>
+        </tr>
+        <tr id="series-m2_yoy">
+          <td class="wrap-cell">M2 同比增速（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-macro_cn">中国宏观与货币信贷</a></td>
+          <td class="wrap-cell">保留央行公布的原始同比增速，日期记为月末</td>
+          <td class="num">
+            <div>2008-01-31 至 2026-11-30</div>
+            <div class="sub-value">最新 7.1</div>
+          </td>
+          <td><a class="evidence-link" href="https://data.eastmoney.com/cjsj/moneySupply.html">官方出处</a></td>
+        </tr>
+        <tr id="series-retail_yoy">
+          <td class="wrap-cell">社会消费品零售总额单月同比（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-macro_cn">中国宏观与货币信贷</a></td>
+          <td class="wrap-cell">月份解析为月末日期</td>
+          <td class="num">
+            <div>2008-01-31 至 2026-11-30</div>
+            <div class="sub-value">最新 0.5</div>
+          </td>
+          <td><a class="evidence-link" href="https://data.stats.gov.cn/">官方出处</a></td>
+        </tr>
+        <tr id="series-savings_balance_yoy">
+          <td class="wrap-cell">新增储蓄存款同比（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-macro_cn">中国宏观与货币信贷</a></td>
+          <td class="wrap-cell">去掉百分号后转为数值，日期记为月末；目前可统计的历史约 30 个月</td>
+          <td class="num">
+            <div>2024-06-30 至 2026-11-30</div>
+            <div class="sub-value">最新 7.79</div>
+          </td>
+          <td><a class="evidence-link" href="https://data.10jqka.com.cn/macro/">官方出处</a></td>
+        </tr>
+        <tr id="series-below_net_ratio_pct">
+          <td class="wrap-cell">全部A股破净率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-valuation_cn">估值与国债利率背景</a></td>
+          <td class="wrap-cell">原始数值为小数比例（如 0.1231 代表 12.31%），统一乘以 100 换算为百分数</td>
+          <td class="num">
+            <div>2005-01-05 至 2026-12-25</div>
+            <div class="sub-value">最新 12.31</div>
+          </td>
+          <td><a class="evidence-link" href="https://legulegu.com/stockdata/below-net-asset-statistics">官方出处</a></td>
+        </tr>
+        <tr id="series-cn10y_yield">
+          <td class="wrap-cell">中国10年期国债收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-valuation_cn">估值与国债利率背景</a></td>
+          <td class="wrap-cell">单位为百分比，只取中国国债收益率列，不与美债收益率混算</td>
+          <td class="num">
+            <div>2019-01-02 至 2026-12-25</div>
+            <div class="sub-value">最新 1.5497</div>
+          </td>
+          <td><a class="evidence-link" href="https://data.eastmoney.com/cjsj/zmgzsyl.html">官方出处</a></td>
+        </tr>
+        <tr id="series-dividend_yield_sh">
+          <td class="wrap-cell">上证A股股息率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-valuation_cn">估值与国债利率背景</a></td>
+          <td class="wrap-cell">单位为百分比，保留原始公布数值</td>
+          <td class="num">
+            <div>2005-01-04 至 2026-12-25</div>
+            <div class="sub-value">最新 2.96</div>
+          </td>
+          <td><a class="evidence-link" href="https://legulegu.com/stockdata/gxl">官方出处</a></td>
+        </tr>
+        <tr id="series-hs300_pe_ttm">
+          <td class="wrap-cell">沪深300 滚动市盈率 PE-TTM（倍）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-valuation_cn">估值与国债利率背景</a></td>
+          <td class="wrap-cell">按月度口径列示，最新一条可能为当月尚未结束时的临时数值</td>
+          <td class="num">
+            <div>2005-04-29 至 2026-12-25</div>
+            <div class="sub-value">最新 12.66</div>
+          </td>
+          <td><a class="evidence-link" href="https://legulegu.com/stockdata/hs300-ttm-lyr">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_cdb_1y">
+          <td class="wrap-cell">国开 1Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.23</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_cdb_3y">
+          <td class="wrap-cell">国开 3Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.3317</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_cdb_5y">
+          <td class="wrap-cell">国开 5Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.377</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_mtn_aa_1y">
+          <td class="wrap-cell">中短期票据AA 1Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.6073</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_mtn_aa_3y">
+          <td class="wrap-cell">中短期票据AA 3Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 2.0103</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_mtn_aa_5y">
+          <td class="wrap-cell">中短期票据AA 5Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 2.2646</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_mtn_aa_minus_1y">
+          <td class="wrap-cell">中短期票据AA- 1Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 2.3373</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_mtn_aa_minus_3y">
+          <td class="wrap-cell">中短期票据AA- 3Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 2.7403</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_mtn_aa_minus_5y">
+          <td class="wrap-cell">中短期票据AA- 5Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 3.0346</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_mtn_aaa_1y">
+          <td class="wrap-cell">中短期票据AAA 1Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.4373</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_mtn_aaa_3y">
+          <td class="wrap-cell">中短期票据AAA 3Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.6403</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_mtn_aaa_5y">
+          <td class="wrap-cell">中短期票据AAA 5Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.7346</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_ncd_aaa_1y">
+          <td class="wrap-cell">同业存单AAA 1Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.3944</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_treasury_1y">
+          <td class="wrap-cell">国债 1Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.0506</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_treasury_3y">
+          <td class="wrap-cell">国债 3Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.1558</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-cn_y_treasury_5y">
+          <td class="wrap-cell">国债 5Y 到期收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-cn_curves">银行间债券市场收益率曲线</a></td>
+          <td class="wrap-cell">单位为百分比，按日连续统计</td>
+          <td class="num">
+            <div>2026-09-28 至 2026-12-25</div>
+            <div class="sub-value">最新 1.2812</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/bkcurv/">官方出处</a></td>
+        </tr>
+        <tr id="series-dgs10">
+          <td class="wrap-cell">美债 10 年国债收益率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-fred_us">美元流动性与利率</a></td>
+          <td class="wrap-cell">剔除无数据日期与晚于当天的记录</td>
+          <td class="num">
+            <div>1962-01-02 至 2026-12-22</div>
+            <div class="sub-value">最新 5.02</div>
+          </td>
+          <td><a class="evidence-link" href="https://fred.stlouisfed.org/series/DGS10">官方出处</a></td>
+        </tr>
+        <tr id="series-iorb">
+          <td class="wrap-cell">IORB 准备金余额利率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-fred_us">美元流动性与利率</a></td>
+          <td class="wrap-cell">剔除无数据日期与晚于当天的记录</td>
+          <td class="num">
+            <div>2021-07-29 至 2026-12-26</div>
+            <div class="sub-value">最新 4.15</div>
+          </td>
+          <td><a class="evidence-link" href="https://fred.stlouisfed.org/series/IORB">官方出处</a></td>
+        </tr>
+        <tr id="series-reserves">
+          <td class="wrap-cell">银行准备金余额 WRESBAL（百万美元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-fred_us">美元流动性与利率</a></td>
+          <td class="wrap-cell">单位为百万美元，按周公布；与 GDP 比值的计算方式见各层指标说明</td>
+          <td class="num">
+            <div>2002-12-18 至 2026-12-16</div>
+            <div class="sub-value">最新 2995713.0</div>
+          </td>
+          <td><a class="evidence-link" href="https://fred.stlouisfed.org/series/WRESBAL">官方出处</a></td>
+        </tr>
+        <tr id="series-rrp">
+          <td class="wrap-cell">隔夜逆回购余额 ON RRP（十亿美元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-fred_us">美元流动性与利率</a></td>
+          <td class="wrap-cell">单位为十亿美元；剔除无数据日期与晚于当天的记录</td>
+          <td class="num">
+            <div>2003-02-07 至 2026-12-24</div>
+            <div class="sub-value">最新 0.85</div>
+          </td>
+          <td><a class="evidence-link" href="https://fred.stlouisfed.org/series/RRPONTSYD">官方出处</a></td>
+        </tr>
+        <tr id="series-sofr">
+          <td class="wrap-cell">SOFR 担保隔夜融资利率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-fred_us">美元流动性与利率</a></td>
+          <td class="wrap-cell">剔除无数据日期与晚于当天的记录；单位为百分比</td>
+          <td class="num">
+            <div>2018-04-03 至 2026-12-23</div>
+            <div class="sub-value">最新 4.19</div>
+          </td>
+          <td><a class="evidence-link" href="https://fred.stlouisfed.org/series/SOFR">官方出处</a></td>
+        </tr>
+        <tr id="series-us_gdp">
+          <td class="wrap-cell">美国名义 GDP（季调年化）（十亿美元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-fred_us">美元流动性与利率</a></td>
+          <td class="wrap-cell">单位为十亿美元，日期记为季度起始日</td>
+          <td class="num">
+            <div>1947-01-01 至 2026-07-01</div>
+            <div class="sub-value">最新 33067.806</div>
+          </td>
+          <td><a class="evidence-link" href="https://fred.stlouisfed.org/series/GDP">官方出处</a></td>
+        </tr>
+        <tr id="series-vix">
+          <td class="wrap-cell">VIX 波动率指数收盘（点）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-fred_us">美元流动性与利率</a></td>
+          <td class="wrap-cell">剔除无数据日期与晚于当天的记录</td>
+          <td class="num">
+            <div>1990-01-02 至 2026-12-23</div>
+            <div class="sub-value">最新 15.68</div>
+          </td>
+          <td><a class="evidence-link" href="https://fred.stlouisfed.org/series/VIXCLS">官方出处</a></td>
+        </tr>
+        <tr id="series-tga_close">
+          <td class="wrap-cell">美国财政部 TGA 现金余额（百万美元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-tga">美国财政部 TGA 现金余额</a></td>
+          <td class="wrap-cell">单位为百万美元，取美国财政部每日财政报表中的一般账户（TGA）日度现金余额</td>
+          <td class="num">
+            <div>2025-12-26 至 2026-12-23</div>
+            <div class="sub-value">最新 872525.0</div>
+          </td>
+          <td><a class="evidence-link" href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance">官方出处</a></td>
+        </tr>
+        <tr id="series-fdr001">
+          <td class="wrap-cell">银银间隔夜回购定盘利率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-repo_hist">银行间回购定盘利率</a></td>
+          <td class="wrap-cell">直接采用定盘利率原始百分比；保留周末发布的真实定盘记录，节假日没有报价不补值</td>
+          <td class="num">
+            <div>2021-12-01 至 2026-12-25</div>
+            <div class="sub-value">最新 1.23</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/mkdatapm/">官方出处</a></td>
+        </tr>
+        <tr id="series-fdr007">
+          <td class="wrap-cell">银银间7天回购定盘利率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-repo_hist">银行间回购定盘利率</a></td>
+          <td class="wrap-cell">直接采用定盘利率原始百分比；保留周末发布的真实定盘记录，节假日没有报价不补值</td>
+          <td class="num">
+            <div>2021-12-01 至 2026-12-25</div>
+            <div class="sub-value">最新 1.28</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/mkdatapm/">官方出处</a></td>
+        </tr>
+        <tr id="series-fr001">
+          <td class="wrap-cell">全市场隔夜回购定盘利率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-repo_hist">银行间回购定盘利率</a></td>
+          <td class="wrap-cell">直接采用定盘利率原始百分比；保留周末发布的真实定盘记录，节假日没有报价不补值</td>
+          <td class="num">
+            <div>2021-12-01 至 2026-12-25</div>
+            <div class="sub-value">最新 1.26</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/mkdatapm/">官方出处</a></td>
+        </tr>
+        <tr id="series-fr007">
+          <td class="wrap-cell">全市场7天回购定盘利率（%）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-repo_hist">银行间回购定盘利率</a></td>
+          <td class="wrap-cell">直接采用定盘利率原始百分比；保留周末发布的真实定盘记录，节假日没有报价不补值</td>
+          <td class="num">
+            <div>2021-12-01 至 2026-12-25</div>
+            <div class="sub-value">最新 1.38</div>
+          </td>
+          <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/mkdatapm/">官方出处</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="panel" aria-labelledby="sc-man-h">
+  <div class="panel-head">
+    <h2 id="sc-man-h">未接入自动数据的项目</h2>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">项目</th>
+          <th scope="col">来源</th>
+          <th scope="col">当前状态</th>
+          <th scope="col">原因说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>理财破净率</td>
+          <td>普益标准月报、券商固收月报</td>
+          <td>未接入自动源</td>
+          <td class="wrap-cell">缺少稳定的免费公开数据源，不同报告的统计范围也不一致，本站不做人工录入也不计分，可自行前往原出处查看</td>
+        </tr>
+        <tr>
+          <td>信用债取消发行与弱资质利差</td>
+          <td>上清所公告、券商信用月报、评级公司公告</td>
+          <td>未接入自动源</td>
+          <td class="wrap-cell">需要逐条核对公告中的发行主体、规模与取消原因，本站不做人工事件录入，信用部分只展示自动获取的收益率曲线利差</td>
+        </tr>
+        <tr>
+          <td>单个主体信用事件（如地产链主体展期/违约）</td>
+          <td>交易所公告、公司公告、评级公告</td>
+          <td>未接入自动源</td>
+          <td class="wrap-cell">单个主体的信用事件需要核实事实并人工判断性质，本站不做自动归类，也不纳入评分</td>
+        </tr>
+        <tr>
+          <td>SRF 常备回购便利使用量</td>
+          <td>纽约联储公开市场操作公开数据</td>
+          <td>待口径核实后接入</td>
+          <td class="wrap-cell">公开数据里混有小额测试性质的操作，申报金额单位也不统一，在建立可靠的筛选规则之前不计入美元融资预警</td>
+        </tr>
+        <tr>
+          <td>MOVE 指数与 CME FedWatch 降息概率</td>
+          <td>ICE 美银美林波动率指数、芝商所 FedWatch</td>
+          <td>未接入自动源</td>
+          <td class="wrap-cell">尚未找到稳定的免费公开数据源，当前只在美债利率与波动层注明未接入，不参与自动预警判定</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="body-para">DR001 缺少稳定的免费长期历史数据，银行间资金利率部分因此用 FDR001（银银间隔夜回购定盘利率）代替 DR001，对应指标写作“FDR001 5日均值（DR001 代理）”。FR 与 FDR 的差值反映非银机构相对银行的定盘融资溢价，不是盘中 R 与 DR 的利差。</p>
+</section>
+
+<section class="panel" aria-labelledby="sc-met-h">
+  <div class="panel-head">
+    <h2 id="sc-met-h">计算规则说明</h2>
+  </div>
+  <ul class="method-list">
+    <li><strong>温度怎么合成、怎么分档：</strong>五个维度的固定权重依次为价格趋势 30%、成交活跃度 20%、融资杠杆 25%、新发基金 15%、宏观经济 10%。先把 13 个指标各自换算成近 5 年历史分位（0 到 100 分），再在维度内和维度间按权重加总。总分低于 35 分为偏冷，高于 65 分为偏热，35 到 65 分之间为中性。</li>
+    <li><strong>历史分位怎么算：</strong>把当前数值和过去 5 年的有效观测放在一起比较，处于第几百分位就是多少分。多个观测值相同时取平均名次；计算某一天分数时，只使用当天或更早的数据，不用未来信息。</li>
+    <li><strong>为什么有时显示暂不发布：</strong>13 个指标必须全部数据有效且未过期，才会给出综合温度。任何一项缺失或超出有效期，综合温度都显示“暂不发布”，不拿 0 分或中性分填补，也不把它的权重分摊给其他指标。</li>
+    <li><strong>不同频率的数据怎么对齐：</strong>两融数据晚一个交易日公布，计算时按实际公布日期对齐，不用未公布日的两融数值填补；海外数据只保留已公布的日期；成交额只统计沪深两市的股票交易，不含北交所；国内债券收益率按日连续统计，历史序列不间断。</li>
+    <li><strong>资金松紧位置分与红绿灯的区别：</strong>位置分只看当前读数在近 5 年里排第几；红绿灯按事先设定的利率、利差阈值和连续超线天数判断。两者角度不同，历史位置分很高时不一定亮黄灯或红灯；关键数据缺失或过期时该层不给绿灯，并标明原因。</li>
+    <li><strong>代理指标与信用层边界：</strong>因 DR001 缺少连续公开的长期历史数据，银行间资金成本用 FDR001 代理 DR001 来衡量，对应指标名为“FDR001 5日均值（DR001 代理）”。信用债利差表只展示历史位置和短期变化，不自动给出红绿灯。</li>
+  </ul>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>数据仅供研究参考，不构成投资建议；页面由定时任务自动更新。</p>
+      <p>计算规则版本 v0.8，更新于 2026-12-27 10:36 CST</p>
+    </div>
+  </footer>
+  <script src="static/vendor/echarts.min.js" defer></script>
+  <script src="static/charts.js" defer></script>
+</body>
+</html>
