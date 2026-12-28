@@ -2,9 +2,9 @@
   "meta": {
     "site_name": "Cestalt",
     "subtitle": "中国股市投资意愿与资金松紧观察",
-    "built_at_text": "2026-12-28 19:49 CST",
-    "built_at_iso": "2026-12-28T11:49:04+00:00",
-    "build_count": 25,
+    "built_at_text": "2026-12-28 20:19 CST",
+    "built_at_iso": "2026-12-28T12:19:08+00:00",
+    "build_count": 26,
     "rule_version": "v0.8",
     "base_path": "",
     "nav": [
@@ -6219,6 +6219,7 @@
         ],
         "score_note": "SOFR 与 IORB 利差的 20 日均值在近 5 年中所处的分位（0 到 100 分），分数越高资金越紧",
         "score_sample": 1329,
+        "card_desc": "美元银行间融资松紧：SOFR 减 IORB 利差 20 日均值的分位，越高越紧",
         "evidence_url": "sources.html#evidence-fred_us",
         "score_evidence_url": "sources.html#series-sofr"
       },
@@ -7976,6 +7977,7 @@
         ],
         "score_note": "VIX 与 10 年期美债收益率各自近 5 年分位的平均值（0 到 100 分），分数越高资金越紧，仅作位置参考",
         "score_sample": 240,
+        "card_desc": "市场波动与美债利率位置：VIX 与 10 年美债收益率分位均值，仅作参考",
         "evidence_url": "sources.html#evidence-fred_us",
         "score_evidence_url": "sources.html#series-vix"
       },
@@ -10486,12 +10488,13 @@
         ],
         "score_note": "FDR001 5 日均值在近 5 年利率水平中的位置分位，分数越高资金越紧；直接按利率水平计算，不受政策利率基准调整影响",
         "score_sample": 1261,
+        "card_desc": "银行间短期资金贵不贵：FDR001 5 日均值在 5 年利率中的位置，越高越紧",
         "evidence_url": "sources.html#evidence-repo_hist",
         "score_evidence_url": "sources.html#series-fdr001"
       },
       {
         "id": "cn_credit",
-        "name": "中国信用",
+        "name": "中国信用利差",
         "light": "observe",
         "label": "持续观察",
         "status_text": "持续观察",
@@ -10748,12 +10751,12 @@
             "delta": 3.61,
             "delta_text": "+3.61",
             "delta_unit": "bp",
-            "evidence_url": "sources.html#series-cn_y_mtn_aa_minus_1y",
+            "evidence_url": "sources.html#series-cn_y_mtn_aaa_1y",
             "evidence_series": [
               {
-                "series_id": "cn_y_mtn_aa_minus_1y",
-                "name": "中短期票据AA- 1Y 到期收益率",
-                "url": "sources.html#series-cn_y_mtn_aa_minus_1y"
+                "series_id": "cn_y_mtn_aaa_1y",
+                "name": "中短期票据AAA 1Y 到期收益率",
+                "url": "sources.html#series-cn_y_mtn_aaa_1y"
               },
               {
                 "series_id": "cn_y_cdb_1y",
@@ -11012,12 +11015,12 @@
             "delta": 5.61,
             "delta_text": "+5.61",
             "delta_unit": "bp",
-            "evidence_url": "sources.html#series-cn_y_mtn_aa_minus_1y",
+            "evidence_url": "sources.html#series-cn_y_mtn_aa_1y",
             "evidence_series": [
               {
-                "series_id": "cn_y_mtn_aa_minus_1y",
-                "name": "中短期票据AA- 1Y 到期收益率",
-                "url": "sources.html#series-cn_y_mtn_aa_minus_1y"
+                "series_id": "cn_y_mtn_aa_1y",
+                "name": "中短期票据AA 1Y 到期收益率",
+                "url": "sources.html#series-cn_y_mtn_aa_1y"
               },
               {
                 "series_id": "cn_y_cdb_1y",
@@ -11475,209 +11478,9 @@
           }
         ],
         "score": 99.2,
-        "score_label": "利差分位",
+        "score_label": "信用利差分位",
         "score_dir": "分数越高资金越紧",
         "score_trend": [
-          {
-            "date": "2026-10-15",
-            "score": 5.0
-          },
-          {
-            "date": "2026-10-16",
-            "score": 50.0
-          },
-          {
-            "date": "2026-10-19",
-            "score": 79.2
-          },
-          {
-            "date": "2026-10-20",
-            "score": 80.8
-          },
-          {
-            "date": "2026-10-21",
-            "score": 3.6
-          },
-          {
-            "date": "2026-10-22",
-            "score": 16.7
-          },
-          {
-            "date": "2026-10-23",
-            "score": 3.1
-          },
-          {
-            "date": "2026-10-26",
-            "score": 32.4
-          },
-          {
-            "date": "2026-10-27",
-            "score": 8.3
-          },
-          {
-            "date": "2026-10-28",
-            "score": 13.2
-          },
-          {
-            "date": "2026-10-29",
-            "score": 47.5
-          },
-          {
-            "date": "2026-10-30",
-            "score": 40.5
-          },
-          {
-            "date": "2026-11-02",
-            "score": 93.2
-          },
-          {
-            "date": "2026-11-03",
-            "score": 97.8
-          },
-          {
-            "date": "2026-11-04",
-            "score": 89.6
-          },
-          {
-            "date": "2026-11-05",
-            "score": 90.0
-          },
-          {
-            "date": "2026-11-06",
-            "score": 94.2
-          },
-          {
-            "date": "2026-11-09",
-            "score": 98.1
-          },
-          {
-            "date": "2026-11-10",
-            "score": 94.6
-          },
-          {
-            "date": "2026-11-11",
-            "score": 98.3
-          },
-          {
-            "date": "2026-11-12",
-            "score": 98.3
-          },
-          {
-            "date": "2026-11-13",
-            "score": 98.4
-          },
-          {
-            "date": "2026-11-16",
-            "score": 98.4
-          },
-          {
-            "date": "2026-11-17",
-            "score": 98.5
-          },
-          {
-            "date": "2026-11-18",
-            "score": 98.5
-          },
-          {
-            "date": "2026-11-19",
-            "score": 98.6
-          },
-          {
-            "date": "2026-11-20",
-            "score": 98.6
-          },
-          {
-            "date": "2026-11-23",
-            "score": 98.6
-          },
-          {
-            "date": "2026-11-24",
-            "score": 98.7
-          },
-          {
-            "date": "2026-11-25",
-            "score": 98.7
-          },
-          {
-            "date": "2026-11-26",
-            "score": 98.8
-          },
-          {
-            "date": "2026-11-27",
-            "score": 98.8
-          },
-          {
-            "date": "2026-11-30",
-            "score": 98.8
-          },
-          {
-            "date": "2026-12-01",
-            "score": 98.8
-          },
-          {
-            "date": "2026-12-02",
-            "score": 98.9
-          },
-          {
-            "date": "2026-12-03",
-            "score": 98.9
-          },
-          {
-            "date": "2026-12-04",
-            "score": 98.9
-          },
-          {
-            "date": "2026-12-07",
-            "score": 98.9
-          },
-          {
-            "date": "2026-12-08",
-            "score": 99.0
-          },
-          {
-            "date": "2026-12-09",
-            "score": 96.9
-          },
-          {
-            "date": "2026-12-10",
-            "score": 91.0
-          },
-          {
-            "date": "2026-12-11",
-            "score": 99.0
-          },
-          {
-            "date": "2026-12-14",
-            "score": 99.0
-          },
-          {
-            "date": "2026-12-15",
-            "score": 99.1
-          },
-          {
-            "date": "2026-12-16",
-            "score": 99.1
-          },
-          {
-            "date": "2026-12-17",
-            "score": 99.1
-          },
-          {
-            "date": "2026-12-18",
-            "score": 99.1
-          },
-          {
-            "date": "2026-12-21",
-            "score": 99.1
-          },
-          {
-            "date": "2026-12-22",
-            "score": 99.1
-          },
-          {
-            "date": "2026-12-23",
-            "score": 99.2
-          },
           {
             "date": "2026-12-24",
             "score": 97.5
@@ -11691,8 +11494,9 @@
             "score": 99.2
           }
         ],
-        "score_note": "1 年期 AA- 中票相对 1 年期国开债利差在现有历史中的分位（当前共 62 个样本，随每日更新累积；分数越高表示信用利差越大、融资越紧）",
+        "score_note": "当前利差 111.4 bp（约 1.11 个百分点），即 AA- 企业发债比国开债每年多付的利息；分位只在 2026-09-28 至 2026-12-28 共 62 个交易日内计算：中债估值中心公开接口只提供近 3 个月曲线，更早历史无法回补，样本随每日更新继续累积。分数越高说明低评级企业发债利差越大、融资越紧",
         "score_sample": 62,
+        "card_desc": "低评级发债贵不贵：1 年期 AA- 中票比 1 年期国开债多付的利息处在什么位置",
         "evidence_url": "sources.html#evidence-cn_curves",
         "score_evidence_url": "sources.html#series-cn_y_mtn_aa_minus_1y"
       }
