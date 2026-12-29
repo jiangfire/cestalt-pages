@@ -5,6 +5,7 @@
   var TOKEN_VARS = {
     "$accent": "--color-accent",
     "$accent2": "--color-accent-2",
+    "$danger": "--color-error",
     "$ink": "--color-ink",
     "$muted": "--color-muted",
     "$rule": "--color-rule",
