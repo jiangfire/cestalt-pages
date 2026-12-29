@@ -30,7 +30,12 @@
   --color-band-neutral: oklch(87% 0.012 245);
   --color-band-hot: oklch(82% 0.075 46);
   --color-band-gray: oklch(86% 0.01 245);
-  --color-grid: oklch(84% 0.01 240);
+  --color-grid: oklch(89% 0.008 240);
+  --gauge-zone-ok: oklch(90% 0.07 152);
+  --gauge-zone-warn: oklch(91% 0.11 85);
+  --gauge-zone-danger: oklch(90% 0.11 30);
+  --gauge-cool: oklch(90% 0.055 205);
+  --gauge-warm: oklch(90% 0.10 50);
   --color-chart-line: var(--color-accent);
   --color-text-muted: var(--color-muted);
   --chart-dim-1: oklch(50% 0.18 350);
@@ -192,7 +197,7 @@ a:active {
 .panel {
   min-width: 0;
   background: var(--color-sheet);
-  border: var(--rule-hair) solid var(--color-rule-2);
+  border: var(--rule-hair) solid var(--color-rule);
   border-radius: var(--radius-card);
   padding: var(--space-md);
 }
@@ -388,7 +393,7 @@ td {
 }
 
 thead th {
-  background: var(--color-paper-2);
+  background: var(--color-paper);
   color: var(--color-ink);
   border-bottom: var(--rule-bar) solid var(--color-rule-2);
 }
@@ -919,3 +924,102 @@ tr[id]:target {
 
 .layer-metrics th { white-space: nowrap; }
 
+
+
+/* 流动性区间刻度尺与迷你位置条 */
+.gauge-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: var(--space-2xs);
+  overflow: visible;
+}
+
+.gz-ok { fill: var(--gauge-zone-ok); }
+.gz-warn { fill: var(--gauge-zone-warn); }
+.gz-danger { fill: var(--gauge-zone-danger); }
+.gz-neutral { fill: var(--bg-lamp-neutral); }
+
+.gauge-boundary {
+  stroke: var(--color-muted);
+  stroke-width: 1;
+}
+
+.gauge-anchor-line {
+  stroke: var(--color-ink);
+  stroke-width: 1.4;
+  stroke-dasharray: 3 2;
+}
+.gauge-tick {
+  stroke: var(--color-muted);
+  stroke-width: 1;
+}
+
+.gauge-needle {
+  fill: var(--color-accent);
+}
+
+.gauge-marker {
+  fill: var(--color-accent);
+}
+
+.gt-text {
+  font-size: var(--text-xs);
+  fill: var(--color-muted);
+}
+
+.gt-anchor-text {
+  font-weight: 600;
+  fill: var(--color-ink);
+}
+
+.lq-foot-num {
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+  font-variant-numeric: tabular-nums;
+  margin-top: var(--space-3xs);
+  margin-bottom: var(--space-2xs);
+}
+
+.lq-anchor-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pos-bar {
+  width: 64px;
+  height: 6px;
+  background: var(--bg-lamp-neutral);
+  margin-top: var(--space-3xs);
+  margin-bottom: var(--space-3xs);
+}
+
+.pos-fill {
+  display: block;
+  height: 100%;
+  background: var(--color-accent);
+}
+
+.pos-band {
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
+.method-details {
+  margin-top: var(--space-sm);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+.method-details:not([open]) > :not(summary) {
+  display: none;
+}
+
+.method-details summary {
+  cursor: pointer;
+}
+
+.method-details p {
+  margin: var(--space-xs) 0 0 0;
+  line-height: 1.6;
+}

@@ -2,9 +2,9 @@
   "meta": {
     "site_name": "Cestalt",
     "subtitle": "中国股市投资意愿与融资成本观察",
-    "built_at_text": "2026-12-29 21:34 CST",
-    "built_at_iso": "2026-12-29T13:34:36+00:00",
-    "build_count": 31,
+    "built_at_text": "2026-12-29 22:01 CST",
+    "built_at_iso": "2026-12-29T14:01:31+00:00",
+    "build_count": 34,
     "rule_version": "v0.8",
     "base_path": "",
     "nav": [
@@ -4157,6 +4157,10 @@
             "delta": 0.0,
             "delta_text": "+0.00",
             "delta_unit": "bp",
+            "display_name": "SOFR−IORB 最新利差",
+            "pos_pct": 79,
+            "pos_band": "偏高",
+            "pos_title": "近 60 次观测中处于第 79 百分位（仅看近期高低）；只取 SOFR 与 IORB 同时有数值的日期计算利差，共 1348 个有效日期",
             "evidence_url": "sources.html#series-sofr",
             "evidence_series": [
               {
@@ -4424,6 +4428,10 @@
             "delta": 1.3,
             "delta_text": "+1.30",
             "delta_unit": "bp",
+            "display_name": "SOFR−IORB 20日均值",
+            "pos_pct": 97,
+            "pos_band": "偏高",
+            "pos_title": "近 60 次观测中处于第 97 百分位（仅看近期高低）；取连续 20 个共同观测日的均值计算，当前均值序列共 1329 个观测",
             "evidence_url": "sources.html#series-sofr",
             "evidence_series": [
               {
@@ -4691,6 +4699,10 @@
             "delta": 0.55,
             "delta_text": "+0.55",
             "delta_unit": "十亿美元",
+            "display_name": "隔夜逆回购余额 ON RRP",
+            "pos_pct": 76,
+            "pos_band": "偏高",
+            "pos_title": "近 60 次观测中处于第 76 百分位（仅看近期高低）；即美联储隔夜逆回购工具余额（RRPONTSYD），单位为十亿美元；未触发预警要求最新数据距今不超过 14 天",
             "evidence_url": "sources.html#series-rrp",
             "evidence_series": [
               {
@@ -4953,6 +4965,10 @@
             "delta": -85.86,
             "delta_text": "-85.86",
             "delta_unit": "十亿美元",
+            "display_name": "TGA 收盘余额",
+            "pos_pct": 12,
+            "pos_band": "偏低",
+            "pos_title": "近 60 次观测中处于第 12 百分位（仅看近期高低）；美国财政部公布单位为百万美元，除以 1000 换算为十亿美元并保留 1 位小数",
             "evidence_url": "sources.html#series-tga_close",
             "evidence_series": [
               {
@@ -5215,6 +5231,10 @@
             "delta": 0.05,
             "delta_text": "+0.05",
             "delta_unit": "个百分点",
+            "display_name": "准备金/GDP",
+            "pos_pct": 36,
+            "pos_band": "居中",
+            "pos_title": "近 60 次观测中处于第 36 百分位（仅看近期高低）；准备金按周公布、GDP 按季公布，只作背景位置参考；低于 9% 只记录观察，不自动判灯；当前版本不会因此自动亮红灯",
             "evidence_url": "sources.html#series-reserves",
             "evidence_series": [
               {
@@ -7255,6 +7275,44 @@
         "score_note": "位置分参考 95.2：利差 20 日均值在过去 5 年数据里的排名（95.2%）。近 5 年大部分时间利差接近 0 bp 甚至为负，因此只要均值升到 +3~5 bp 附近，历史排名就会排到 95% 以上；所以 95 分左右的位置分不等于已经触发预警，风险判断请以 +10 bp / +20 bp 警戒线为准。",
         "score_sample": 1329,
         "card_desc": "看美元银行间借钱成本",
+        "gauge": {
+          "min": -15.0,
+          "max": 35.0,
+          "value": 3.6,
+          "zones": [
+            [
+              -15.0,
+              10.0,
+              "ok"
+            ],
+            [
+              10.0,
+              20.0,
+              "warn"
+            ],
+            [
+              20.0,
+              35.0,
+              "danger"
+            ]
+          ],
+          "ticks": [
+            [
+              0.0,
+              "0"
+            ],
+            [
+              10.0,
+              "10"
+            ],
+            [
+              20.0,
+              "20"
+            ]
+          ],
+          "anchor": null,
+          "foot_text": "20 次变动 +1.30 bp"
+        },
         "evidence_url": "sources.html#evidence-fred_us",
         "score_evidence_url": "sources.html#series-sofr"
       },
@@ -7523,6 +7581,10 @@
             "delta": 10.0,
             "delta_text": "+10.00",
             "delta_unit": "bp",
+            "display_name": "美债 10Y 收益率",
+            "pos_pct": 52,
+            "pos_band": "居中",
+            "pos_title": "近 60 次观测中处于第 52 百分位（仅看近期高低）；近期连续高于 5% 的天数：2 天（判定标准为严格大于 5.0%）",
             "evidence_url": "sources.html#series-dgs10",
             "evidence_series": [
               {
@@ -7785,6 +7847,10 @@
             "delta": -12.61,
             "delta_text": "-12.61",
             "delta_unit": "点",
+            "display_name": "VIX 最新值",
+            "pos_pct": 14,
+            "pos_band": "偏低",
+            "pos_title": "近 60 次观测中处于第 14 百分位（仅看近期高低）；近期连续高于 35 的天数：0 天（判定标准为严格大于 35.0）",
             "evidence_url": "sources.html#series-vix",
             "evidence_series": [
               {
@@ -9776,6 +9842,39 @@
         "score_note": "VIX 与 10 年期美债收益率各自近 5 年分位的平均，仅作历史位置参考、不参与预警；是否预警请看上方 5% 与 35 的固定警戒线。",
         "score_sample": 240,
         "card_desc": "看美债利率与股市恐慌度",
+        "gauge": {
+          "min": 4.0,
+          "max": 5.5,
+          "value": 5.02,
+          "zones": [
+            [
+              4.0,
+              5.0,
+              "ok"
+            ],
+            [
+              5.0,
+              5.5,
+              "warn"
+            ]
+          ],
+          "ticks": [
+            [
+              4.0,
+              "4.0"
+            ],
+            [
+              5.0,
+              "5.0"
+            ],
+            [
+              5.5,
+              "5.5"
+            ]
+          ],
+          "anchor": null,
+          "foot_text": "VIX 15.68"
+        },
         "evidence_url": "sources.html#evidence-fred_us",
         "score_evidence_url": "sources.html#series-vix"
       },
@@ -10044,6 +10143,10 @@
             "delta": -4.0,
             "delta_text": "-4.00",
             "delta_unit": "bp",
+            "display_name": "FDR001 最新定盘",
+            "pos_pct": 10,
+            "pos_band": "偏低",
+            "pos_title": "近 60 次观测中处于第 10 百分位（仅看近期高低）；作为 DR001 替代指标的隔夜定盘利率",
             "evidence_url": "sources.html#series-fdr001",
             "evidence_series": [
               {
@@ -10306,6 +10409,10 @@
             "delta": -3.02,
             "delta_text": "-3.02",
             "delta_unit": "bp",
+            "display_name": "FDR001 5日均值",
+            "pos_pct": 1,
+            "pos_band": "偏低",
+            "pos_title": "近 60 次观测中处于第 1 百分位（仅看近期高低）；连续 5 个观测值的平均利率；因 DR001 缺少稳定的免费长期历史数据，这里用 FDR001 代替",
             "evidence_url": "sources.html#series-fdr001",
             "evidence_series": [
               {
@@ -10568,6 +10675,10 @@
             "delta": -8.0,
             "delta_text": "-8.00",
             "delta_unit": "bp",
+            "display_name": "FDR007",
+            "pos_pct": 53,
+            "pos_band": "居中",
+            "pos_title": "近 60 次观测中处于第 53 百分位（仅看近期高低）；银行间存款类机构的 7 天质押式回购定盘利率",
             "evidence_url": "sources.html#series-fdr007",
             "evidence_series": [
               {
@@ -10830,6 +10941,10 @@
             "delta": -12.0,
             "delta_text": "-12.00",
             "delta_unit": "bp",
+            "display_name": "FR001",
+            "pos_pct": 11,
+            "pos_band": "偏低",
+            "pos_title": "近 60 次观测中处于第 11 百分位（仅看近期高低）；全市场隔夜质押式回购定盘利率",
             "evidence_url": "sources.html#series-fr001",
             "evidence_series": [
               {
@@ -11092,6 +11207,10 @@
             "delta": -5.0,
             "delta_text": "-5.00",
             "delta_unit": "bp",
+            "display_name": "FR007",
+            "pos_pct": 43,
+            "pos_band": "居中",
+            "pos_title": "近 60 次观测中处于第 43 百分位（仅看近期高低）；全市场 7 天质押式回购定盘利率",
             "evidence_url": "sources.html#series-fr007",
             "evidence_series": [
               {
@@ -13127,6 +13246,55 @@
         "score_note": "FDR001 5 日均值在近 5 年中的利率高低排名：分位低说明当前利率在近 5 年里偏低、借钱便宜；是否预警仍看与政策利率偏离的 bp 值。",
         "score_sample": 1261,
         "card_desc": "看国内银行间借钱利率比政策利率高还是低",
+        "hero_reference": [
+          1.25,
+          "政策利率 1.25%"
+        ],
+        "gauge": {
+          "min": 1.0,
+          "max": 1.8,
+          "value": 1.244,
+          "zones": [
+            [
+              1.0,
+              1.45,
+              "ok"
+            ],
+            [
+              1.45,
+              1.65,
+              "warn"
+            ],
+            [
+              1.65,
+              1.8,
+              "danger"
+            ]
+          ],
+          "ticks": [
+            [
+              1.0,
+              "1.00"
+            ],
+            [
+              1.25,
+              "1.25"
+            ],
+            [
+              1.45,
+              "1.45"
+            ],
+            [
+              1.65,
+              "1.65"
+            ]
+          ],
+          "anchor": [
+            1.25,
+            "政策利率 1.25%"
+          ],
+          "foot_text": "政策利率 1.25%"
+        },
         "evidence_url": "sources.html#evidence-repo_hist",
         "score_evidence_url": "sources.html#series-fdr001"
       },
@@ -13395,6 +13563,10 @@
             "delta": 3.61,
             "delta_text": "+3.61",
             "delta_unit": "bp",
+            "display_name": "1 年期中短期票据 AAA 对 1 年期国开债利差",
+            "pos_pct": 89,
+            "pos_band": "偏高",
+            "pos_title": "近 60 次观测中处于第 89 百分位（仅看近期高低）；较 20 个共同观测日前变化：+3.61 bp（只取双方同日都有数据的日期）",
             "evidence_url": "sources.html#series-cn_y_mtn_aaa_1y",
             "evidence_series": [
               {
@@ -13662,6 +13834,10 @@
             "delta": 5.61,
             "delta_text": "+5.61",
             "delta_unit": "bp",
+            "display_name": "1 年期中短期票据 AA 对 1 年期国开债利差",
+            "pos_pct": 91,
+            "pos_band": "偏高",
+            "pos_title": "近 60 次观测中处于第 91 百分位（仅看近期高低）；较 20 个共同观测日前变化：+5.61 bp（只取双方同日都有数据的日期）",
             "evidence_url": "sources.html#series-cn_y_mtn_aa_1y",
             "evidence_series": [
               {
@@ -13929,6 +14105,10 @@
             "delta": 42.61,
             "delta_text": "+42.61",
             "delta_unit": "bp",
+            "display_name": "1 年期中短期票据 AA- 对 1 年期国开债利差",
+            "pos_pct": 99,
+            "pos_band": "偏高",
+            "pos_title": "近 60 次观测中处于第 99 百分位（仅看近期高低）；较 20 个共同观测日前变化：+42.61 bp（只取双方同日都有数据的日期）",
             "evidence_url": "sources.html#series-cn_y_mtn_aa_minus_1y",
             "evidence_series": [
               {
@@ -14120,6 +14300,10 @@
             "delta": -0.77,
             "delta_text": "-0.77",
             "delta_unit": "bp",
+            "display_name": "1 年期 AAA 同业存单高出政策利率",
+            "pos_pct": 48,
+            "pos_band": "居中",
+            "pos_title": "近 41 次观测中处于第 48 百分位（仅看近期高低）；同业存单利率高出当前政策利率基准的基点数（趋势只统计政策利率基准调整后的数据）；只作位置参考，不参与红绿灯判定",
             "evidence_url": "sources.html#series-cn_y_ncd_aaa_1y",
             "evidence_series": [
               {
@@ -14406,6 +14590,34 @@
         "score_note": "当前利差 111.4 bp（约 1.11 个百分点），即 AA- 企业发债比国开债每年多付的利息；分位只在 2026-09-28 至 2026-12-28 共 62 个交易日内计算（中债估值中心公开接口只提供近 3 个月曲线，更早历史无法回补，样本随每日更新累积）。目前样本跨度只有 91 天，样本内的最高值自然会排到接近 100 分，所以高分不代表 5 年历史极端高位；分数越高说明低评级企业发债的利息负担越重",
         "score_sample": 62,
         "card_desc": "看 AA- 企业发债比国开债多付的利息",
+        "gauge": {
+          "min": 21.59,
+          "max": 121.07,
+          "value": 111.44,
+          "zones": [
+            [
+              21.59,
+              121.07,
+              "neutral"
+            ]
+          ],
+          "ticks": [
+            [
+              31.22,
+              "31"
+            ],
+            [
+              71.33,
+              "71"
+            ],
+            [
+              111.44,
+              "111"
+            ]
+          ],
+          "anchor": null,
+          "foot_text": "20 次变动 +42.61 bp"
+        },
         "evidence_url": "sources.html#evidence-cn_curves",
         "score_evidence_url": "sources.html#series-cn_y_mtn_aa_minus_1y"
       }
