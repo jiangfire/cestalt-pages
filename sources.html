@@ -16,7 +16,7 @@
           <a class="site-brand" href="index.html">Cestalt</a>
           <p class="site-subtitle">中国股市投资意愿与融资成本观察</p>
         </div>
-        <p class="masthead-built">构建时间 <time datetime="2026-12-29T14:24:26+00:00">2026-12-29 22:24 CST</time></p>
+        <p class="masthead-built">构建时间 <time datetime="2026-12-29T14:55:16+00:00">2026-12-29 22:55 CST</time></p>
       </div>
       <nav class="site-nav" aria-label="主导航">
         <a href="index.html">总览</a>
@@ -74,7 +74,7 @@
 <section class="panel" aria-labelledby="sc-ds-h">
   <div class="panel-head">
     <h2 id="sc-ds-h">自动数据集更新状态</h2>
-    <p class="head-note">10 个自动数据集里有 5 个状态正常</p>
+    <p class="head-note">11 个自动数据集里有 6 个状态正常</p>
   </div>
   <div class="table-wrap">
     <table>
@@ -169,6 +169,14 @@
           <td class="num">2026-12-28</td>
           <td class="wrap-cell message-cell">数据已正常更新</td>
         </tr>
+        <tr>
+          <td>重点企业债券违约风险信号</td>
+          <td class="wrap-cell">新浪财经</td>
+          <td>日度</td>
+          <td><span class="status-tag tag-ok">正常</span></td>
+          <td class="num">2026-12-29</td>
+          <td class="wrap-cell message-cell">重点跟踪的地产信用债二级市场价格已更新</td>
+        </tr>
       </tbody>
     </table>
   </div>
@@ -250,6 +258,12 @@
           <td class="wrap-cell">中国货币网</td>
           <td class="wrap-cell">FDR001、FDR007、FR001、FR007 四种定盘利率，单位为百分比；保留周末发布的真实定盘记录，节假日没有报价不补数值。</td>
           <td class="wrap-cell"><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/mkdatapm/">官方链接</a></td>
+        </tr>
+        <tr id="evidence-credit_watch">
+          <td class="wrap-cell">重点企业债券违约风险信号</td>
+          <td class="wrap-cell">新浪财经</td>
+          <td class="wrap-cell">跟踪华发集团与华发股份两只代表性公司债，以及已展期转入特定债券转让的万科债券收盘价（面值 100 元基准），配合信用等级利差与公开事件观察信用风险，不代表全市场违约统计</td>
+          <td class="wrap-cell"><a class="evidence-link" href="https://finance.sina.com.cn/realstock/company/sz111086/nc.shtml">官方链接</a></td>
         </tr>
       </tbody>
     </table>
@@ -833,6 +847,36 @@
           </td>
           <td><a class="evidence-link" href="https://www.chinamoney.com.cn/chinese/mkdatapm/">官方出处</a></td>
         </tr>
+        <tr id="series-bond_px_111086">
+          <td class="wrap-cell">19华发债 二级市场收盘价（111086.SZ）（元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-credit_watch">重点企业债券违约风险信号</a></td>
+          <td class="wrap-cell">取交易所债券收盘价（面值 100 元基准，单位元）；无成交日期不补齐，变动按最近 5 个有成交日计算；带 H 前缀的特定债券按全价转让，含少量应计利息</td>
+          <td class="num">
+            <div>2019-12-04 至 2026-12-28</div>
+            <div class="sub-value">最新 65.015</div>
+          </td>
+          <td><a class="evidence-link" href="https://finance.sina.com.cn/realstock/company/sz111086/nc.shtml">官方出处</a></td>
+        </tr>
+        <tr id="series-bond_px_148380">
+          <td class="wrap-cell">H3万科01 二级市场收盘价（148380.SZ）（元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-credit_watch">重点企业债券违约风险信号</a></td>
+          <td class="wrap-cell">取交易所债券收盘价（面值 100 元基准，单位元）；无成交日期不补齐，变动按最近 5 个有成交日计算；带 H 前缀的特定债券按全价转让，含少量应计利息</td>
+          <td class="num">
+            <div>2026-03-13 至 2026-12-29</div>
+            <div class="sub-value">最新 58.958</div>
+          </td>
+          <td><a class="evidence-link" href="https://finance.sina.com.cn/realstock/company/sz148380/nc.shtml">官方出处</a></td>
+        </tr>
+        <tr id="series-bond_px_243863">
+          <td class="wrap-cell">25华发03 二级市场收盘价（243863.SH）（元）</td>
+          <td><a class="evidence-link" href="sources.html#evidence-credit_watch">重点企业债券违约风险信号</a></td>
+          <td class="wrap-cell">取交易所债券收盘价（面值 100 元基准，单位元）；无成交日期不补齐，变动按最近 5 个有成交日计算；带 H 前缀的特定债券按全价转让，含少量应计利息</td>
+          <td class="num">
+            <div>2026-10-19 至 2026-12-29</div>
+            <div class="sub-value">最新 65.0</div>
+          </td>
+          <td><a class="evidence-link" href="https://finance.sina.com.cn/realstock/company/sh243863/nc.shtml">官方出处</a></td>
+        </tr>
       </tbody>
     </table>
   </div>
@@ -907,7 +951,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>数据仅供研究参考，不构成投资建议；页面由定时任务自动更新。</p>
-      <p>计算规则版本 v0.8，更新于 2026-12-29 22:24 CST</p>
+      <p>计算规则版本 v0.8，更新于 2026-12-29 22:55 CST</p>
     </div>
   </footer>
   <script src="static/vendor/echarts.min.js" defer></script>
