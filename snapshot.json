@@ -2,9 +2,9 @@
   "meta": {
     "site_name": "Cestalt",
     "subtitle": "中国股市投资意愿与融资成本观察",
-    "built_at_text": "2026-12-29 22:55 CST",
-    "built_at_iso": "2026-12-29T14:55:16+00:00",
-    "build_count": 45,
+    "built_at_text": "2026-12-29 23:13 CST",
+    "built_at_iso": "2026-12-29T15:13:56+00:00",
+    "build_count": 47,
     "rule_version": "v0.8",
     "base_path": "",
     "nav": [
@@ -24409,35 +24409,56 @@
     },
     "events": [
       {
+        "entity": "万科（13 只境内债整体方案）",
+        "stage_label": "拟整体协商",
+        "fact": "12 月 28 日晚公告：正研究 13 只境内债券整体解决方案（7 只公司债、6 只中期票据，余额合计 130.34 亿元），拟通过持有人会议推进，首次从逐笔展期转向整体打包；此前已有 10 只公开债通过部分兑付加配套展期缓释约 180.7 亿元本金",
+        "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=000002&id=12788578",
+        "url_label": "万科提示性公告原文",
+        "as_of": "2026-12-28 晚公告"
+      },
+      {
+        "entity": "万科（两笔中票二次展期）",
+        "stage_label": "二次展期未通过",
+        "fact": "22万科MTN004（余额 11.99 亿元，原定 12-15 兑付）和 22万科MTN005（余额 22.18 亿元，原定 12-28 兑付）的展期方案均未获持有人会议通过，仅通过 30 个工作日宽限期；宽限期分别至 2027-01-27 和 2027-02-15，宽限期内足额偿付本息或获持有人会议豁免才不构成违约",
+        "url": "https://www.cnfin.com/announ/detail/index.html?id=851452925846&code=000002&dannoun=lcdetail&announ=lc",
+        "url_label": "北金所宽限期公告",
+        "url2": "https://api3.cls.cn/share/article/2572140?os=web&sv=698",
+        "url2_label": "财联社两笔表决结果核对",
+        "as_of": "2026-12-24 公告核对"
+      },
+      {
         "entity": "华发集团（母公司）",
         "stage_label": "流动性承压未违约",
-        "fact": "12 月以来集团和华发股份四笔公开债合计 34.8 亿元已兑付，未发生公开债违约；但短期借款及一年内到期非流动负债约 1540 亿元，账面现金约 522 亿元，现金短债比仅约 0.34",
-        "url": "http://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/851439118933/index.phtml",
-        "url_label": "德邦固收点评",
-        "as_of": "2026-12-24 研报核对"
+        "fact": "公开债尚未违约（12 月四笔本息合计 34.8 亿元已兑付）；联合资信 12-11 将主体由 AAA 降至 AA+（展望负面），12-25 又因公司未提供评级所需关键材料而终止评级；集团旗下 3 笔境外债 12-21 起在港交所停牌；所持华发股份股份遭司法冻结、标记及轮候冻结累计涉及 13.22 亿股（含轮候）",
+        "url": "https://www.guandian.cn/article/20261225/648206.html",
+        "url_label": "联合资信终止评级报道",
+        "url2": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezkps1849778.shtml",
+        "url2_label": "新浪财经冻结与停牌报道",
+        "as_of": "2026-12-25 终止评级公告核对"
       },
       {
         "entity": "华发股份（25华发03 发行人）",
         "stage_label": "流动性承压未违约",
-        "fact": "10 月公告按期付息；11 月不再委托联合资信对主体及 22华发03 评级；12 月 29 日 25华发03 成交价报 65.0 元（上一笔成交报 77.8 元）",
+        "fact": "公开债按期付息未违约；11 月不再委托联合资信对主体及 22华发03 评级；最新 25华发03 成交价 65.00 元（上一笔 -12.80 元）",
         "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-11-12/244375_20261112_KWZ6.pdf",
         "url_label": "受托管理报告",
-        "as_of": "2026-11-12 报告"
+        "as_of": "2026-12-29 核对"
       },
       {
-        "entity": "万科（H3万科01 等 7 只）",
-        "stage_label": "部分展期",
-        "fact": "21万科02 持有人会议决议部分展期还本，触发 7 只公司债自 2 月 6 日起转为特定债券按全价转让并加 H 前缀（原 23万科01 变为 H3万科01，原 22万科06 变为 H2万科06）",
-        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0130/2026013002162_c.pdf",
-        "url_label": "万科公告原文",
-        "as_of": "2026-01-30 公告"
+        "entity": "山东如意科技集团（已违约对照）",
+        "stage_label": "已实质违约",
+        "fact": "17如意科技MTN001 已于 2020 年发生实质违约；主承销商 12 月 21 日披露最新进展：截至 12 月 15 日发行人有 23 条被执行信息、被执行金额 22.51 亿元，累计 3 只债违约、违约金额合计 40.06 亿元",
+        "url": "https://api3.cls.cn/share/article/2568499?os=web&sv=698",
+        "url_label": "财联社违约进展报道",
+        "as_of": "2026-12-22 报道核对"
       }
     ],
     "overall_tag": "深度折价",
     "overall_label": "个别主体债价大幅折价",
     "as_of": "2026-12-29",
     "evidence_url": "sources.html#evidence-credit_watch",
-    "verified_at": "2026-12-29"
+    "verified_at": "2026-12-29 晚",
+    "news_note": "最新核对（2026-12-29 晚）：万科昨晚公告拟研究 130.34 亿元境内债整体方案，此前两笔中票二次展期均未通过、合计 34.17 亿元仍在宽限期内；华发集团公开债虽未违约，但评级被降至 AA+ 后于 12-25 终止评级、境外债停牌、所持上市公司股份被冻结。19华发债最新报 65.02 元，H3万科01 最新报 58.96 元（上一笔 69.28 元），债价大跌对应的就是上述信用事件。"
   },
   "datasets": [
     {
@@ -24589,7 +24610,7 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-29 22:51 北京",
+      "last_success_text": "2026-12-29 23:11 北京",
       "latest_date": "2026-12-29",
       "message": "重点跟踪的地产信用债二级市场价格已更新",
       "is_manual": false
