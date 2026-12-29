@@ -840,3 +840,82 @@ tr[id^="series-"] {
 tr[id]:target {
   background-color: var(--color-paper-2);
 }
+
+
+/* 流动性页：真实指标读数与警戒线展示 */
+.liquidity-hero-val {
+  font-size: var(--text-2xl);
+  line-height: 1.2;
+  margin: var(--space-xs) 0 var(--space-2xs);
+}
+
+.lq-card-ref {
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+  margin: var(--space-2xs) 0;
+}
+
+.lq-card-verdict {
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+  line-height: 1.5;
+  margin-top: var(--space-xs);
+}
+
+.hero-label {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  margin: 0;
+}
+
+.hero-value {
+  font-size: var(--text-3xl);
+  line-height: 1.2;
+  margin: var(--space-2xs) 0 var(--space-xs);
+}
+
+.ref-box {
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+  line-height: 1.6;
+  border-left: 2px solid var(--color-rule);
+  padding-left: var(--space-xs);
+  margin: var(--space-xs) 0;
+}
+
+.verdict-text {
+  font-size: var(--text-md);
+  color: var(--color-ink);
+  line-height: 1.6;
+  font-weight: 600;
+  margin: var(--space-sm) 0;
+}
+
+.metric-desc {
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+  line-height: 1.45;
+  margin-top: var(--space-3xs);
+  white-space: normal;
+}
+
+.ref-line {
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.reading-line {
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+  line-height: 1.5;
+  margin-top: var(--space-3xs);
+}
+
+.metric-spark-inline {
+  margin-top: var(--space-3xs);
+  max-width: 96px;
+}
+
+.layer-metrics th { white-space: nowrap; }
+

@@ -16,7 +16,7 @@
           <a class="site-brand" href="index.html">Cestalt</a>
           <p class="site-subtitle">中国股市投资意愿与融资成本观察</p>
         </div>
-        <p class="masthead-built">构建时间 <time datetime="2026-12-28T12:32:21+00:00">2026-12-28 20:32 CST</time></p>
+        <p class="masthead-built">构建时间 <time datetime="2026-12-29T13:34:36+00:00">2026-12-29 21:34 CST</time></p>
       </div>
       <nav class="site-nav" aria-label="主导航">
         <a href="index.html">总览</a>
@@ -74,7 +74,7 @@
 <section class="panel" aria-labelledby="sc-ds-h">
   <div class="panel-head">
     <h2 id="sc-ds-h">自动数据集更新状态</h2>
-    <p class="head-note">10 个自动数据集里有 10 个状态正常</p>
+    <p class="head-note">10 个自动数据集里有 5 个状态正常</p>
   </div>
   <div class="table-wrap">
     <table>
@@ -93,33 +93,33 @@
           <td>A股指数行情</td>
           <td class="wrap-cell">腾讯财经与新浪财经</td>
           <td>日度</td>
-          <td><span class="status-tag tag-ok">正常</span></td>
+          <td><span class="status-tag tag-warn">待更新</span></td>
           <td class="num">2026-12-28</td>
-          <td class="wrap-cell message-cell">沪深300、中证1000与创业板指数行情已更新</td>
+          <td class="wrap-cell message-cell">距上次成功更新已超过 16 小时。指数行情：沪深300最新 2026-12-28 3899.96，共 5279 条</td>
         </tr>
         <tr>
           <td>沪深成交额与流通市值</td>
           <td class="wrap-cell">上海证券交易所与深圳证券交易所</td>
           <td>日度</td>
-          <td><span class="status-tag tag-ok">正常</span></td>
+          <td><span class="status-tag tag-warn">待更新</span></td>
           <td class="num">2026-12-28</td>
-          <td class="wrap-cell message-cell">沪深两市股票成交金额与流通市值已更新</td>
+          <td class="wrap-cell message-cell">距上次成功更新已超过 16 小时。沪深成交额：新抓 21 个交易日，最新 2026-12-28，失败或不完整 0 天</td>
         </tr>
         <tr>
           <td>融资融券账户与余额</td>
           <td class="wrap-cell">中证数据公司</td>
           <td>日度</td>
-          <td><span class="status-tag tag-ok">正常</span></td>
+          <td><span class="status-tag tag-warn">待更新</span></td>
           <td class="num">2026-12-25</td>
-          <td class="wrap-cell message-cell">数据已正常更新</td>
+          <td class="wrap-cell message-cell">距上次成功更新已超过 16 小时。两融账户完成（T+1 截至 2026-12-27）：融资余额 21644.99 亿元（2026-12-25），有效 3458 条</td>
         </tr>
         <tr>
           <td>股混新发基金</td>
           <td class="wrap-cell">东方财富</td>
           <td>月度</td>
-          <td><span class="status-tag tag-ok">正常</span></td>
+          <td><span class="status-tag tag-warn">待更新</span></td>
           <td class="num">2026-12-31</td>
-          <td class="wrap-cell message-cell">新发基金按产品合并同类份额后按月统计（同一基金的 A、C 类份额只计一次）</td>
+          <td class="wrap-cell message-cell">距上次成功更新已超过 24 小时。股混新发基金去重后 2399 只（股混原始行 4653 行，覆盖 48 个月至 2026-12），产品级份额缺失 118 条，最新成立日 2026-12-23</td>
         </tr>
         <tr>
           <td>中国宏观与货币信贷</td>
@@ -141,9 +141,9 @@
           <td>银行间债券市场收益率曲线</td>
           <td class="wrap-cell">中国货币网</td>
           <td>日度</td>
-          <td><span class="status-tag tag-ok">正常</span></td>
+          <td><span class="status-tag tag-warn">待更新</span></td>
           <td class="num">2026-12-28</td>
-          <td class="wrap-cell message-cell">数据已正常更新</td>
+          <td class="wrap-cell message-cell">距上次成功更新已超过 24 小时。银行间收益率曲线完成：16 条目标序列中有效 16 条（取到期收益率）</td>
         </tr>
         <tr>
           <td>美元流动性与利率</td>
@@ -898,7 +898,7 @@
     <li><strong>历史分位怎么算：</strong>把当前数值和过去 5 年的有效观测放在一起比较，处于第几百分位就是多少分。多个观测值相同时取平均名次；计算某一天分数时，只使用当天或更早的数据，不用未来信息。</li>
     <li><strong>为什么有时显示暂不发布：</strong>13 个指标必须全部数据有效且未过期，才会给出综合温度。任何一项缺失或超出有效期，综合温度都显示“暂不发布”，不拿 0 分或中性分填补，也不把它的权重分摊给其他指标。</li>
     <li><strong>不同频率的数据怎么对齐：</strong>两融数据晚一个交易日公布，计算时按实际公布日期对齐，不用未公布日的两融数值填补；海外数据只保留已公布的日期；成交额只统计沪深两市的股票交易，不含北交所；国内收益率曲线公开接口只提供近 3 个月数据，本站历史从每天抓取开始逐日累积。</li>
-    <li><strong>位置分与红绿灯的区别：</strong>位置分只看当前读数在对应时间范围（一般为近 5 年；信用利差因公开曲线接口只提供近 3 个月数据，暂按已有样本计算）里排第几；红绿灯按事先设定的利率、利差阈值和连续超线天数判断。两者角度不同，位置分很高时不一定亮黄灯或红灯；关键数据缺失或过期时该层不给绿灯，并标明原因。</li>
+    <li><strong>位置分与红绿灯的区别：</strong>位置分只看当前读数在对应时间范围（一般为近 5 年；信用利差因公开曲线接口只提供近 3 个月数据，暂按已有样本计算）里排第几；红绿灯按事先设定的利率、利差阈值和连续超线天数判断。两者角度不同，位置分很高时不一定亮黄灯或红灯（例如信用利差样本只有约 3 个月时），判断风险请以各层固定警戒线为准；关键数据缺失或过期时该层不给绿灯（标记为“数据不足”），并写明原因。</li>
     <li><strong>代理指标与信用层边界：</strong>因 DR001 缺少连续公开的长期历史数据，银行间资金成本用 FDR001 代理 DR001 来衡量，对应指标名为“FDR001 5日均值（DR001 代理）”。信用债利差表只展示历史位置和短期变化，不自动给出红绿灯。</li>
   </ul>
 </section>
@@ -907,7 +907,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>数据仅供研究参考，不构成投资建议；页面由定时任务自动更新。</p>
-      <p>计算规则版本 v0.8，更新于 2026-12-28 20:32 CST</p>
+      <p>计算规则版本 v0.8，更新于 2026-12-29 21:34 CST</p>
     </div>
   </footer>
   <script src="static/vendor/echarts.min.js" defer></script>
