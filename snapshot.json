@@ -2,9 +2,9 @@
   "meta": {
     "site_name": "Cestalt",
     "subtitle": "中国股市投资意愿与融资成本观察",
-    "built_at_text": "2026-12-30 19:14 CST",
-    "built_at_iso": "2026-12-30T11:14:56+00:00",
-    "build_count": 65,
+    "built_at_text": "2026-12-30 20:02 CST",
+    "built_at_iso": "2026-12-30T12:02:54+00:00",
+    "build_count": 66,
     "rule_version": "v0.9",
     "base_path": "",
     "nav": [
@@ -27000,7 +27000,7 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:15 北京",
+      "last_success_text": "2026-12-30 20:03 北京",
       "latest_date": "2026-12-30",
       "message": "沪深300、中证1000与创业板指数行情已更新",
       "is_manual": false
@@ -27014,7 +27014,7 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:15 北京",
+      "last_success_text": "2026-12-30 20:03 北京",
       "latest_date": "2026-12-30",
       "message": "沪深两市股票成交金额与流通市值已更新",
       "is_manual": false
@@ -27028,7 +27028,7 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:15 北京",
+      "last_success_text": "2026-12-30 20:03 北京",
       "latest_date": "2026-12-29",
       "message": "数据已正常更新",
       "is_manual": false
@@ -27042,7 +27042,7 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:15 北京",
+      "last_success_text": "2026-12-30 20:03 北京",
       "latest_date": "2026-11-30",
       "message": "新发基金按产品合并同类份额后按月统计（同一基金的 A、C 类份额只计一次）",
       "is_manual": false
@@ -27056,7 +27056,7 @@
       "max_age_days": 75,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:15 北京",
+      "last_success_text": "2026-12-30 20:03 北京",
       "latest_date": "2026-11-30",
       "message": "GDP、社零、M1 与 M2 等指标按官方发布频率更新；M1 沿用央行现行口径同比数值，未回溯调整修订前数据",
       "is_manual": false
@@ -27070,7 +27070,7 @@
       "max_age_days": 40,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:15 北京",
+      "last_success_text": "2026-12-30 20:03 北京",
       "latest_date": "2026-12-30",
       "message": "数据已正常更新",
       "is_manual": false
@@ -27084,7 +27084,7 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:21 北京",
+      "last_success_text": "2026-12-30 20:09 北京",
       "latest_date": "2026-12-30",
       "message": "数据已正常更新",
       "is_manual": false
@@ -27098,7 +27098,7 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:21 北京",
+      "last_success_text": "2026-12-30 20:09 北京",
       "latest_date": "2026-12-30",
       "message": "数据已正常更新",
       "is_manual": false
@@ -27112,7 +27112,7 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:21 北京",
+      "last_success_text": "2026-12-30 20:09 北京",
       "latest_date": "2026-12-28",
       "message": "数据已正常更新",
       "is_manual": false
@@ -27126,7 +27126,7 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:23 北京",
+      "last_success_text": "2026-12-30 20:11 北京",
       "latest_date": "2026-12-30",
       "message": "数据已正常更新",
       "is_manual": false
@@ -27140,10 +27140,19 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 19:23 北京",
+      "last_success_text": "2026-12-30 20:11 北京",
       "latest_date": "2026-12-30",
       "message": "重点跟踪的地产信用债二级市场价格已更新",
       "is_manual": false
+    }
+  ],
+  "update_runs": [
+    {
+      "run_id": "20261230T200253+0800",
+      "finished_text": "2026-12-30 20:11 北京",
+      "status_text": "成功",
+      "datasets_text": "成功 11",
+      "note_text": ""
     }
   ],
   "manual_items": [
