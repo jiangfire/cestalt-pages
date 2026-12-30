@@ -2,9 +2,9 @@
   "meta": {
     "site_name": "Cestalt",
     "subtitle": "中国股市投资意愿与融资成本观察",
-    "built_at_text": "2026-12-29 23:13 CST",
-    "built_at_iso": "2026-12-29T15:13:56+00:00",
-    "build_count": 47,
+    "built_at_text": "2026-12-30 08:13 CST",
+    "built_at_iso": "2026-12-30T00:13:59+00:00",
+    "build_count": 48,
     "rule_version": "v0.8",
     "base_path": "",
     "nav": [
@@ -25,12 +25,12 @@
         "数据与来源"
       ]
     ],
-    "freshness_ok": 6,
+    "freshness_ok": 11,
     "freshness_total": 11,
-    "freshness_summary": "11 个自动数据集里有 6 个状态正常"
+    "freshness_summary": "11 个自动数据集里有 11 个状态正常"
   },
   "temperature": {
-    "score": 31.7,
+    "score": 31.5,
     "label": "偏冷",
     "status": "正常",
     "status_line": "13 个指标数据齐全，综合温度按固定权重加权计算得出。",
@@ -43,7 +43,7 @@
         "id": "price",
         "name": "价格趋势",
         "weight": 0.3,
-        "score": 9.8,
+        "score": 10.3,
         "label": "偏冷",
         "factors": [
           {
@@ -51,12 +51,12 @@
             "name": "沪深300 60日收益",
             "weight": 0.5,
             "global_weight": 15.0,
-            "value": -10.154903749573807,
+            "value": -9.969598707542326,
             "unit": "%",
-            "value_text": "-10.15%",
-            "percentile": 13.925619834710744,
+            "value_text": "-9.97%",
+            "percentile": 14.421487603305785,
             "sample_size": 1210,
-            "as_of": "2026-12-28",
+            "as_of": "2026-12-29",
             "status": "正常",
             "band": "偏冷",
             "note": "",
@@ -206,11 +206,11 @@
                 "score": 10.280759702725021
               },
               {
-                "date": "2026-12-29",
-                "score": 13.925619834710744
+                "date": "2026-12-30",
+                "score": 14.421487603305785
               }
             ],
-            "change_3m": -16.9,
+            "change_3m": 1.7,
             "evidence_url": "sources.html#series-hs300_close",
             "evidence_series": [
               {
@@ -225,12 +225,12 @@
             "name": "沪深300偏离200日均线",
             "weight": 0.3333333333333333,
             "global_weight": 10.0,
-            "value": -13.511195613757343,
+            "value": -13.176240805613237,
             "unit": "%",
-            "value_text": "-13.51%",
-            "percentile": 4.8347107438016526,
+            "value_text": "-13.18%",
+            "percentile": 5.578512396694215,
             "sample_size": 1210,
-            "as_of": "2026-12-28",
+            "as_of": "2026-12-29",
             "status": "正常",
             "band": "偏冷",
             "note": "",
@@ -380,11 +380,11 @@
                 "score": 13.996696944673822
               },
               {
-                "date": "2026-12-29",
-                "score": 4.8347107438016526
+                "date": "2026-12-30",
+                "score": 5.578512396694215
               }
             ],
-            "change_3m": -42.9,
+            "change_3m": -14.4,
             "evidence_url": "sources.html#series-hs300_close",
             "evidence_series": [
               {
@@ -399,12 +399,12 @@
             "name": "中证1000减沪深300 60日相对收益",
             "weight": 0.16666666666666666,
             "global_weight": 5.0,
-            "value": -8.989974968635396,
+            "value": -9.027855339022006,
             "unit": "个百分点",
-            "value_text": "-8.99个百分点",
+            "value_text": "-9.03个百分点",
             "percentile": 7.3966942148760335,
             "sample_size": 1210,
-            "as_of": "2026-12-28",
+            "as_of": "2026-12-29",
             "status": "正常",
             "band": "偏冷",
             "note": "",
@@ -554,11 +554,11 @@
                 "score": 9.124690338563171
               },
               {
-                "date": "2026-12-29",
+                "date": "2026-12-30",
                 "score": 7.3966942148760335
               }
             ],
-            "change_3m": -18.8,
+            "change_3m": -19.2,
             "evidence_url": "sources.html#series-zz1000_close",
             "evidence_series": [
               {
@@ -816,13 +816,13 @@
             "score": 11.3
           }
         ],
-        "change_3m": -25.9
+        "change_3m": -7.2
       },
       {
         "id": "turnover",
         "name": "成交活跃度",
         "weight": 0.2,
-        "score": 58.6,
+        "score": 57.8,
         "label": "中性",
         "factors": [
           {
@@ -830,12 +830,12 @@
             "name": "A股总成交额20日均值",
             "weight": 0.75,
             "global_weight": 15.0,
-            "value": 14977.189706238594,
+            "value": 14609.248156463029,
             "unit": "亿元",
-            "value_text": "14,977亿元",
-            "percentile": 63.86097152428811,
-            "sample_size": 1194,
-            "as_of": "2026-12-28",
+            "value_text": "14,609亿元",
+            "percentile": 63.22175732217573,
+            "sample_size": 1195,
+            "as_of": "2026-12-29",
             "status": "正常",
             "band": "中性",
             "note": "",
@@ -985,11 +985,11 @@
                 "score": 69.03747870528109
               },
               {
-                "date": "2026-12-29",
-                "score": 63.86097152428811
+                "date": "2026-12-30",
+                "score": 63.22175732217573
               }
             ],
-            "change_3m": -21.1,
+            "change_3m": -11.1,
             "evidence_url": "sources.html#series-turnover_sh",
             "evidence_series": [
               {
@@ -1009,12 +1009,12 @@
             "name": "创业板/沪深300成交额比20日均值",
             "weight": 0.25,
             "global_weight": 5.0,
-            "value": 92.45999355892654,
+            "value": 91.863225362619,
             "unit": "%",
-            "value_text": "92.46%",
-            "percentile": 42.768595041322314,
+            "value_text": "91.86%",
+            "percentile": 41.446280991735534,
             "sample_size": 1210,
-            "as_of": "2026-12-28",
+            "as_of": "2026-12-29",
             "status": "正常",
             "band": "中性",
             "note": "",
@@ -1164,11 +1164,11 @@
                 "score": 38.93476465730801
               },
               {
-                "date": "2026-12-29",
-                "score": 42.768595041322314
+                "date": "2026-12-30",
+                "score": 41.446280991735534
               }
             ],
-            "change_3m": -3.8,
+            "change_3m": -14.1,
             "evidence_url": "sources.html#series-cyb_amount",
             "evidence_series": [
               {
@@ -1342,13 +1342,13 @@
             "score": 61.5
           }
         ],
-        "change_3m": -16.8
+        "change_3m": -11.8
       },
       {
         "id": "leverage",
         "name": "融资杠杆",
         "weight": 0.25,
-        "score": 53.9,
+        "score": 53.1,
         "label": "中性",
         "factors": [
           {
@@ -1356,12 +1356,12 @@
             "name": "融资余额/流通市值5日均值",
             "weight": 0.4,
             "global_weight": 10.0,
-            "value": 2.5086417373621073,
+            "value": 2.512958299918945,
             "unit": "%",
             "value_text": "2.51%",
-            "percentile": 76.3658940397351,
-            "sample_size": 1208,
-            "as_of": "2026-12-25",
+            "percentile": 76.55086848635236,
+            "sample_size": 1209,
+            "as_of": "2026-12-28",
             "status": "正常",
             "band": "偏热",
             "note": "",
@@ -1511,11 +1511,11 @@
                 "score": 75.88383838383838
               },
               {
-                "date": "2026-12-29",
-                "score": 76.3658940397351
+                "date": "2026-12-30",
+                "score": 76.55086848635236
               }
             ],
-            "change_3m": -17.9,
+            "change_3m": -18.1,
             "evidence_url": "sources.html#series-margin_balance",
             "evidence_series": [
               {
@@ -1540,12 +1540,12 @@
             "name": "融资买入占总成交额比20日均值",
             "weight": 0.2,
             "global_weight": 5.0,
-            "value": 9.921378910397916,
+            "value": 9.776857562842846,
             "unit": "%",
-            "value_text": "9.92%",
-            "percentile": 83.44509639564124,
-            "sample_size": 1193,
-            "as_of": "2026-12-25",
+            "value_text": "9.78%",
+            "percentile": 80.27638190954774,
+            "sample_size": 1194,
+            "as_of": "2026-12-28",
             "status": "正常",
             "band": "偏热",
             "note": "",
@@ -1695,11 +1695,11 @@
                 "score": 48.46547314578005
               },
               {
-                "date": "2026-12-29",
-                "score": 83.44509639564124
+                "date": "2026-12-30",
+                "score": 80.27638190954774
               }
             ],
-            "change_3m": 14.1,
+            "change_3m": 22.5,
             "evidence_url": "sources.html#series-margin_buy",
             "evidence_series": [
               {
@@ -1724,12 +1724,12 @@
             "name": "平均维持担保比例5日均值",
             "weight": 0.2,
             "global_weight": 5.0,
-            "value": 249.61698,
+            "value": 247.44832000000002,
             "unit": "%",
-            "value_text": "249.62%",
-            "percentile": 9.884201819685691,
+            "value_text": "247.45%",
+            "percentile": 8.47808105872622,
             "sample_size": 1209,
-            "as_of": "2026-12-25",
+            "as_of": "2026-12-28",
             "status": "正常",
             "band": "偏冷",
             "note": "",
@@ -1879,11 +1879,11 @@
                 "score": 8.140495867768594
               },
               {
-                "date": "2026-12-29",
-                "score": 9.884201819685691
+                "date": "2026-12-30",
+                "score": 8.47808105872622
               }
             ],
-            "change_3m": -55.1,
+            "change_3m": -48.0,
             "evidence_url": "sources.html#series-maintenance_ratio",
             "evidence_series": [
               {
@@ -1898,12 +1898,12 @@
             "name": "有融资负债的投资者占比5日均值",
             "weight": 0.2,
             "global_weight": 5.0,
-            "value": 23.16730715483349,
+            "value": 23.153750712923717,
             "unit": "%",
-            "value_text": "23.17%",
-            "percentile": 23.61455748552523,
+            "value_text": "23.15%",
+            "percentile": 23.449131513647643,
             "sample_size": 1209,
-            "as_of": "2026-12-25",
+            "as_of": "2026-12-28",
             "status": "正常",
             "band": "偏冷",
             "note": "",
@@ -2053,11 +2053,11 @@
                 "score": 23.925619834710744
               },
               {
-                "date": "2026-12-29",
-                "score": 23.61455748552523
+                "date": "2026-12-30",
+                "score": 23.449131513647643
               }
             ],
-            "change_3m": -46.1,
+            "change_3m": -37.9,
             "evidence_url": "sources.html#series-margin_debt_investors",
             "evidence_series": [
               {
@@ -2231,7 +2231,7 @@
             "score": 46.5
           }
         ],
-        "change_3m": -24.6
+        "change_3m": -19.9
       },
       {
         "id": "new_money",
@@ -2304,11 +2304,11 @@
                 "score": 10.0
               },
               {
-                "date": "2026-12-29",
+                "date": "2026-12-30",
                 "score": 1.3888888888888888
               }
             ],
-            "change_3m": -9.5,
+            "change_3m": -9.2,
             "evidence_url": "sources.html#series-fund_monthly_shares",
             "evidence_series": [
               {
@@ -2323,9 +2323,9 @@
             "name": "股混新发只数近 3 个月变化",
             "weight": 0.5,
             "global_weight": 7.5,
-            "value": -16.176470588235293,
+            "value": -15.686274509803921,
             "unit": "%",
-            "value_text": "-16.2%",
+            "value_text": "-15.7%",
             "percentile": 20.238095238095237,
             "sample_size": 42,
             "as_of": "2026-11-30",
@@ -2406,11 +2406,11 @@
                 "score": 32.926829268292686
               },
               {
-                "date": "2026-12-29",
+                "date": "2026-12-30",
                 "score": 20.238095238095237
               }
             ],
-            "change_3m": -49.5,
+            "change_3m": -50.3,
             "evidence_url": "sources.html#series-fund_monthly_count",
             "evidence_series": [
               {
@@ -2471,7 +2471,7 @@
             "score": 21.5
           }
         ],
-        "change_3m": -29.5
+        "change_3m": -29.8
       },
       {
         "id": "macro",
@@ -2640,11 +2640,11 @@
                 "score": 17.5
               },
               {
-                "date": "2026-12-29",
+                "date": "2026-12-30",
                 "score": 17.5
               }
             ],
-            "change_3m": -2.5,
+            "change_3m": 0.0,
             "evidence_url": "sources.html#series-gdp_yoy_cum",
             "evidence_series": [
               {
@@ -2814,11 +2814,11 @@
                 "score": 21.0
               },
               {
-                "date": "2026-12-29",
+                "date": "2026-12-30",
                 "score": 21.0
               }
             ],
-            "change_3m": 4.0,
+            "change_3m": -4.0,
             "evidence_url": "sources.html#series-retail_yoy",
             "evidence_series": [
               {
@@ -3071,7 +3071,7 @@
             "score": 19.2
           }
         ],
-        "change_3m": 0.7
+        "change_3m": -2.0
       }
     ],
     "missing_factors": [],
@@ -3140,17 +3140,17 @@
       {
         "id": "price",
         "name": "沪深300 60日收益",
-        "value_text": "-10.15%",
+        "value_text": "-9.97%",
         "direction": "down",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "status": "正常"
       },
       {
         "id": "turnover",
         "name": "成交额20日均值变化",
-        "value_text": "14,977亿元（较5个观测日前 -7.35%）",
+        "value_text": "14,609亿元（较5个观测日前 -9.00%）",
         "direction": "down",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "status": "正常"
       },
       {
@@ -3158,7 +3158,7 @@
         "name": "融资余额占流通市值比5日均值",
         "value_text": "2.51%（差 +0.01 个百分点）",
         "direction": "up",
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-28",
         "status": "正常"
       }
     ]
@@ -3170,8 +3170,8 @@
       "name": "沪深300站上200日均线",
       "text": "沪深300收盘不低于其200日均线",
       "met": false,
-      "value_text": "收盘 3899.96，MA200 4509.21",
-      "as_of": "2026-12-28",
+      "value_text": "收盘 3912.01，MA200 4505.69",
+      "as_of": "2026-12-29",
       "status": "未满足",
       "evidence_url": "sources.html#series-hs300_close"
     },
@@ -3181,8 +3181,8 @@
       "name": "沪深300 20日收益为正",
       "text": "沪深300近20个交易日收益率大于0",
       "met": false,
-      "value_text": "20日收益 -5.21%",
-      "as_of": "2026-12-28",
+      "value_text": "20日收益 -4.17%",
+      "as_of": "2026-12-29",
       "status": "未满足",
       "evidence_url": "sources.html#series-hs300_close"
     },
@@ -3193,7 +3193,7 @@
       "text": "融资余额占流通市值比5日均值高于前5日均值",
       "met": true,
       "value_text": "2.51% vs 前5日均值 2.50%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "status": "满足",
       "evidence_url": "sources.html#series-margin_balance"
     },
@@ -3235,12 +3235,12 @@
     {
       "id": "hs300_pe",
       "name": "沪深300 PE-TTM",
-      "value": 12.66,
+      "value": 12.68,
       "unit": "倍",
-      "value_text": "12.66倍",
-      "percentile": 74.19354838709677,
-      "sample_size": 62,
-      "as_of": "2026-12-28",
+      "value_text": "12.68倍",
+      "percentile": 75.39682539682539,
+      "sample_size": 63,
+      "as_of": "2026-12-29",
       "status": "正常",
       "note": "市盈率越高说明估值越贵，这里只作估值位置参考，不计入温度分",
       "trend": [
@@ -3389,22 +3389,22 @@
           "score": 75.8
         },
         {
-          "date": "2026-12-29",
-          "score": 74.2
+          "date": "2026-12-30",
+          "score": 75.4
         }
       ],
-      "change_3m": -4.1,
+      "change_3m": 4.6,
       "evidence_url": "sources.html#series-hs300_pe_ttm"
     },
     {
       "id": "below_net",
       "name": "全市场破净率",
-      "value": 12.31,
+      "value": 12.379999999999999,
       "unit": "%",
-      "value_text": "12.31%",
-      "percentile": 93.29725228975853,
-      "sample_size": 1201,
-      "as_of": "2026-12-25",
+      "value_text": "12.38%",
+      "percentile": 93.30282861896838,
+      "sample_size": 1202,
+      "as_of": "2026-12-29",
       "status": "正常",
       "note": "股价低于每股净资产的公司占比，比例越高通常说明整体估值越低",
       "trend": [
@@ -3553,22 +3553,22 @@
           "score": 92.0
         },
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "score": 93.3
         }
       ],
-      "change_3m": 28.0,
+      "change_3m": 22.6,
       "evidence_url": "sources.html#series-below_net_ratio_pct"
     },
     {
       "id": "dividend_yield",
       "name": "上证A股股息率",
-      "value": 2.96,
+      "value": 2.95,
       "unit": "%",
-      "value_text": "2.96%",
-      "percentile": 35.41322314049587,
+      "value_text": "2.95%",
+      "percentile": 34.256198347107436,
       "sample_size": 1210,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "正常",
       "note": "反映持有上证 A 股能获得的现金分红回报水平",
       "trend": [
@@ -3717,22 +3717,22 @@
           "score": 21.8
         },
         {
-          "date": "2026-12-29",
-          "score": 35.4
+          "date": "2026-12-30",
+          "score": 34.3
         }
       ],
-      "change_3m": 22.0,
+      "change_3m": 13.9,
       "evidence_url": "sources.html#series-dividend_yield_sh"
     },
     {
       "id": "cn10y",
       "name": "10年期国债收益率",
-      "value": 1.5456,
+      "value": 1.5313,
       "unit": "%",
-      "value_text": "1.55%",
-      "percentile": 1.0032102728731942,
+      "value_text": "1.53%",
+      "percentile": 0.8426966292134831,
       "sample_size": 1246,
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "正常",
       "note": "作为无风险利率基准，用来比较股票与债券的相对吸引力",
       "trend": [
@@ -3881,16 +3881,16 @@
           "score": 0.2
         },
         {
-          "date": "2026-12-29",
-          "score": 1.0
+          "date": "2026-12-30",
+          "score": 0.8
         }
       ],
-      "change_3m": -7.3,
+      "change_3m": -7.9,
       "evidence_url": "sources.html#series-cn10y_yield"
     }
   ],
   "liquidity": {
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-29",
     "layers": [
       {
         "id": "usd_plumbing",
@@ -3900,27 +3900,19 @@
         "status_text": "正常",
         "verdict": "正常",
         "verdict_note": "低于 +10 bp 警戒线，还差 6.4 bp 到警戒线。美元银行间借钱成本目前仍在正常框架内，尚未触发黄色或红色预警。",
-        "card_verdict": "利差 20 日均值 +3.60 bp（警戒线 +10 bp）",
-        "reason": "SOFR−IORB 20 日均值为 +3.60bp；近期连续高于 10bp 的有 0 次观测、连续高于 20bp 的有 0 次观测，均未达到预警触发条件。",
-        "as_of": "2026-12-23",
+        "card_verdict": "利差 20 日均值 +3.65 bp（警戒线 +10 bp）",
+        "reason": "SOFR−IORB 20 日均值为 +3.65bp；近期连续高于 10bp 的有 0 次观测、连续高于 20bp 的有 0 次观测，均未达到预警触发条件。",
+        "as_of": "2026-12-28",
         "metrics": [
           {
             "name": "SOFR−IORB 最新利差（bp）",
-            "value_text": "+4.00 bp",
-            "as_of": "2026-12-23",
-            "note": "只取 SOFR 与 IORB 同时有数值的日期计算利差，共 1348 个有效日期",
+            "value_text": "+7.00 bp",
+            "as_of": "2026-12-28",
+            "note": "只取 SOFR 与 IORB 同时有数值的日期计算利差，共 1350 个有效日期",
             "desc": "美元隔夜借钱利率减去美联储准备金利率；利差走高代表银行借钱比存在美联储还贵",
             "ref_text": "日常参考区间：0 到 +10 bp",
-            "reading_text": "在 0 到 +10 bp 正常区间内（距上限 6.0 bp）",
+            "reading_text": "在 0 到 +10 bp 正常区间内（距上限 3.0 bp）",
             "trend": [
-              {
-                "date": "2026-09-28",
-                "value": 0.0
-              },
-              {
-                "date": "2026-09-29",
-                "value": -2.0
-              },
               {
                 "date": "2026-09-30",
                 "value": 0.0
@@ -4152,15 +4144,23 @@
               {
                 "date": "2026-12-23",
                 "value": 4.0
+              },
+              {
+                "date": "2026-12-24",
+                "value": 7.0
+              },
+              {
+                "date": "2026-12-28",
+                "value": 7.0
               }
             ],
-            "delta": 0.0,
-            "delta_text": "+0.00",
+            "delta": -1.0,
+            "delta_text": "-1.00",
             "delta_unit": "bp",
             "display_name": "SOFR−IORB 最新利差",
-            "pos_pct": 79,
+            "pos_pct": 91,
             "pos_band": "偏高",
-            "pos_title": "近 60 次观测中处于第 79 百分位（仅看近期高低）；只取 SOFR 与 IORB 同时有数值的日期计算利差，共 1348 个有效日期",
+            "pos_title": "近 60 次观测中处于第 91 百分位（仅看近期高低）；只取 SOFR 与 IORB 同时有数值的日期计算利差，共 1350 个有效日期",
             "evidence_url": "sources.html#series-sofr",
             "evidence_series": [
               {
@@ -4177,21 +4177,13 @@
           },
           {
             "name": "SOFR−IORB 20日均值（bp）",
-            "value_text": "+3.60 bp",
-            "as_of": "2026-12-23",
-            "note": "取连续 20 个共同观测日的均值计算，当前均值序列共 1329 个观测",
+            "value_text": "+3.65 bp",
+            "as_of": "2026-12-28",
+            "note": "取连续 20 个共同观测日的均值计算，当前均值序列共 1331 个观测",
             "desc": "上面利差的 20 日均值，用来过滤单日噪音；本层红绿灯只看这一项",
             "ref_text": "+10 bp 黄灯线 / +20 bp 红灯线（连续 3 个观测超线触发）",
             "reading_text": "低于 +10 bp 警戒线，还差 6.4 bp 到警戒线",
             "trend": [
-              {
-                "date": "2026-09-28",
-                "value": -1.65
-              },
-              {
-                "date": "2026-09-29",
-                "value": -1.9
-              },
               {
                 "date": "2026-09-30",
                 "value": -1.95
@@ -4423,15 +4415,23 @@
               {
                 "date": "2026-12-23",
                 "value": 3.6
+              },
+              {
+                "date": "2026-12-24",
+                "value": 3.7
+              },
+              {
+                "date": "2026-12-28",
+                "value": 3.65
               }
             ],
-            "delta": 1.3,
-            "delta_text": "+1.30",
+            "delta": 1.15,
+            "delta_text": "+1.15",
             "delta_unit": "bp",
             "display_name": "SOFR−IORB 20日均值",
-            "pos_pct": 97,
+            "pos_pct": 98,
             "pos_band": "偏高",
-            "pos_title": "近 60 次观测中处于第 97 百分位（仅看近期高低）；取连续 20 个共同观测日的均值计算，当前均值序列共 1329 个观测",
+            "pos_title": "近 60 次观测中处于第 98 百分位（仅看近期高低）；取连续 20 个共同观测日的均值计算，当前均值序列共 1331 个观测",
             "evidence_url": "sources.html#series-sofr",
             "evidence_series": [
               {
@@ -4448,21 +4448,13 @@
           },
           {
             "name": "隔夜逆回购余额 ON RRP（十亿美元）",
-            "value_text": "0.85 十亿美元",
-            "as_of": "2026-12-24",
+            "value_text": "0.72 十亿美元",
+            "as_of": "2026-12-29",
             "note": "即美联储隔夜逆回购工具余额（RRPONTSYD），单位为十亿美元；未触发预警要求最新数据距今不超过 14 天",
             "desc": "机构放在美联储的短期闲钱，是市场资金的蓄水池；接近见底时缓冲能力下降",
             "ref_text": "无单独红绿灯阈值，结合 SOFR−IORB 看蓄水池存量",
-            "reading_text": "近 20 日变动 +0.6 十亿美元，规模变动相对平稳",
+            "reading_text": "近 20 日变动 +0.5 十亿美元，规模变动相对平稳",
             "trend": [
-              {
-                "date": "2026-09-29",
-                "value": 11.446
-              },
-              {
-                "date": "2026-09-30",
-                "value": 11.539
-              },
               {
                 "date": "2026-10-01",
                 "value": 0.35
@@ -4694,10 +4686,18 @@
               {
                 "date": "2026-12-24",
                 "value": 0.85
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.85
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.725
               }
             ],
-            "delta": 0.55,
-            "delta_text": "+0.55",
+            "delta": 0.48,
+            "delta_text": "+0.48",
             "delta_unit": "十亿美元",
             "display_name": "隔夜逆回购余额 ON RRP",
             "pos_pct": 76,
@@ -4714,21 +4714,13 @@
           },
           {
             "name": "TGA 收盘余额（十亿美元）",
-            "value_text": "872.5 十亿美元",
-            "as_of": "2026-12-23",
+            "value_text": "947.6 十亿美元",
+            "as_of": "2026-12-28",
             "note": "美国财政部公布单位为百万美元，除以 1000 换算为十亿美元并保留 1 位小数",
             "desc": "财政部在美联储的账户余额：余额上升抽走市场资金，余额下降向市场放钱",
             "ref_text": "无固定阈值，看近 20 日增减方向与幅度",
-            "reading_text": "近 20 日减少 85.9 十亿美元（财政部向市场净释放资金）",
+            "reading_text": "近 20 日变动 -18.0 十亿美元（增减在 20 以内，冲击有限）",
             "trend": [
-              {
-                "date": "2026-09-28",
-                "value": 959.572
-              },
-              {
-                "date": "2026-09-29",
-                "value": 936.6
-              },
               {
                 "date": "2026-09-30",
                 "value": 984.046
@@ -4960,15 +4952,23 @@
               {
                 "date": "2026-12-23",
                 "value": 872.525
+              },
+              {
+                "date": "2026-12-24",
+                "value": 877.329
+              },
+              {
+                "date": "2026-12-28",
+                "value": 947.561
               }
             ],
-            "delta": -85.86,
-            "delta_text": "-85.86",
+            "delta": -18.04,
+            "delta_text": "-18.04",
             "delta_unit": "十亿美元",
             "display_name": "TGA 收盘余额",
-            "pos_pct": 12,
-            "pos_band": "偏低",
-            "pos_title": "近 60 次观测中处于第 12 百分位（仅看近期高低）；美国财政部公布单位为百万美元，除以 1000 换算为十亿美元并保留 1 位小数",
+            "pos_pct": 76,
+            "pos_band": "偏高",
+            "pos_title": "近 60 次观测中处于第 76 百分位（仅看近期高低）；美国财政部公布单位为百万美元，除以 1000 换算为十亿美元并保留 1 位小数",
             "evidence_url": "sources.html#series-tga_close",
             "evidence_series": [
               {
@@ -4980,17 +4980,13 @@
           },
           {
             "name": "准备金/GDP（%）",
-            "value_text": "9.06%",
-            "as_of": "2026-12-16",
+            "value_text": "8.92%",
+            "as_of": "2026-12-23",
             "note": "准备金按周公布、GDP 按季公布，只作背景位置参考；低于 9% 只记录观察，不自动判灯；当前版本不会因此自动亮红灯",
             "desc": "银行体系准备金相对经济规模的厚度（周度准备金对季度名义 GDP）",
             "ref_text": "背景观察线：9%（本页只记录，不据此亮灯）",
-            "reading_text": "当前 9.06%，高于 9% 观察线",
+            "reading_text": "当前 8.92%，已低于 9% 观察线（需人工留意）",
             "trend": [
-              {
-                "date": "2025-10-29",
-                "value": 9.0521
-              },
               {
                 "date": "2025-11-05",
                 "value": 9.0983
@@ -5226,15 +5222,19 @@
               {
                 "date": "2026-12-16",
                 "value": 9.0593
+              },
+              {
+                "date": "2026-12-23",
+                "value": 8.9222
               }
             ],
-            "delta": 0.05,
-            "delta_text": "+0.05",
+            "delta": -0.04,
+            "delta_text": "-0.04",
             "delta_unit": "个百分点",
             "display_name": "准备金/GDP",
-            "pos_pct": 36,
-            "pos_band": "居中",
-            "pos_title": "近 60 次观测中处于第 36 百分位（仅看近期高低）；准备金按周公布、GDP 按季公布，只作背景位置参考；低于 9% 只记录观察，不自动判灯；当前版本不会因此自动亮红灯",
+            "pos_pct": 18,
+            "pos_band": "偏低",
+            "pos_title": "近 60 次观测中处于第 18 百分位（仅看近期高低）；准备金按周公布、GDP 按季公布，只作背景位置参考；低于 9% 只记录观察，不自动判灯；当前版本不会因此自动亮红灯",
             "evidence_url": "sources.html#series-reserves",
             "evidence_series": [
               {
@@ -5251,17 +5251,9 @@
           }
         ],
         "headline_label": "SOFR−IORB 利差 20 日均值",
-        "headline_value": "+3.60 bp",
+        "headline_value": "+3.65 bp",
         "headline_sub": "警戒线 +10 bp（黄）/ +20 bp（红）",
         "hero_trend": [
-          {
-            "date": "2025-12-23",
-            "value": 6.3
-          },
-          {
-            "date": "2025-12-24",
-            "value": 5.8
-          },
           {
             "date": "2025-12-26",
             "value": 5.6
@@ -6253,6 +6245,14 @@
           {
             "date": "2026-12-23",
             "value": 3.6
+          },
+          {
+            "date": "2026-12-24",
+            "value": 3.7
+          },
+          {
+            "date": "2026-12-28",
+            "value": 3.65
           }
         ],
         "hero_unit": "bp",
@@ -6267,18 +6267,10 @@
           ]
         ],
         "anchor_info": "",
-        "score": 95.2,
+        "score": 95.3,
         "score_label": "近 5 年分位",
         "score_dir": "分数越高，历史排名越靠前",
         "score_trend": [
-          {
-            "date": "2025-12-23",
-            "score": 96.7
-          },
-          {
-            "date": "2025-12-24",
-            "score": 96.5
-          },
           {
             "date": "2025-12-26",
             "score": 96.3
@@ -7270,15 +7262,23 @@
           {
             "date": "2026-12-23",
             "score": 95.2
+          },
+          {
+            "date": "2026-12-24",
+            "score": 95.4
+          },
+          {
+            "date": "2026-12-28",
+            "score": 95.3
           }
         ],
-        "score_note": "位置分参考 95.2：利差 20 日均值在过去 5 年数据里的排名（95.2%）。近 5 年大部分时间利差接近 0 bp 甚至为负，因此只要均值升到 +3~5 bp 附近，历史排名就会排到 95% 以上；所以 95 分左右的位置分不等于已经触发预警，风险判断请以 +10 bp / +20 bp 警戒线为准。",
-        "score_sample": 1329,
+        "score_note": "位置分参考 95.3：利差 20 日均值在过去 5 年数据里的排名（95.3%）。近 5 年大部分时间利差接近 0 bp 甚至为负，因此只要均值升到 +3~5 bp 附近，历史排名就会排到 95% 以上；所以 95 分左右的位置分不等于已经触发预警，风险判断请以 +10 bp / +20 bp 警戒线为准。",
+        "score_sample": 1331,
         "card_desc": "看美元银行间借钱成本",
         "gauge": {
           "min": -15.0,
           "max": 35.0,
-          "value": 3.6,
+          "value": 3.65,
           "zones": [
             [
               -15.0,
@@ -7311,7 +7311,7 @@
             ]
           ],
           "anchor": null,
-          "foot_text": "20 次变动 +1.30 bp"
+          "foot_text": "20 次变动 +1.15 bp"
         },
         "evidence_url": "sources.html#evidence-fred_us",
         "score_evidence_url": "sources.html#series-sofr"
@@ -7319,36 +7319,24 @@
       {
         "id": "us_macro",
         "name": "美国宏观",
-        "light": "green",
-        "label": "正常",
-        "status_text": "正常",
-        "verdict": "接近警戒线",
-        "verdict_note": "已连续 2 天高于 5%，再持续 1 天将触发黄灯；当前 15.68（20 以下），市场情绪平静。按当前规则本层最高只给黄色预警（MOVE 指数与利率期货隐含降息概率尚未接入自动数据源）。",
-        "card_verdict": "10Y 收益率 5.02%，已超 5% 2 天",
-        "reason": "10 年期美债收益率与 VIX 数据均在 14 天内更新，且未触及黄色预警线。按当前规则本层最高只给黄色预警（MOVE 指数与利率期货隐含降息概率尚未接入自动数据源）。",
-        "as_of": "2026-12-23",
+        "light": "yellow",
+        "label": "黄色预警",
+        "status_text": "黄色预警",
+        "verdict": "黄色预警",
+        "verdict_note": "已连续 5 天高于 5%，已触发黄色预警；当前 15.43（20 以下），市场情绪平静。按当前规则本层最高只给黄色预警（MOVE 指数与利率期货隐含降息概率尚未接入自动数据源）。",
+        "card_verdict": "10Y 收益率 5.04%，已超 5% 5 天",
+        "reason": "10 年期美债收益率连续 5 天高于 5%，VIX 连续 0 天高于 35，触发黄色预警。按当前规则本层最高只给黄色预警（MOVE 指数与利率期货隐含降息概率尚未接入自动数据源）。",
+        "as_of": "2026-12-28",
         "metrics": [
           {
             "name": "美债 10Y 收益率（%）",
-            "value_text": "5.02%",
-            "as_of": "2026-12-22",
-            "note": "近期连续高于 5% 的天数：2 天（判定标准为严格大于 5.0%）",
+            "value_text": "5.04%",
+            "as_of": "2026-12-28",
+            "note": "近期连续高于 5% 的天数：5 天（判定标准为严格大于 5.0%）",
             "desc": "美国长期资金成本基准，全球资产定价之锚；收益率快速上行会压制股票估值",
             "ref_text": "警戒线：高于 5.00% 连续满 3 天触发黄灯（本层不设红灯）",
-            "reading_text": "已连续 2 天高于 5%，再持续 1 天将触发黄灯",
+            "reading_text": "已连续 5 天高于 5%，已触发黄色预警",
             "trend": [
-              {
-                "date": "2026-09-25",
-                "value": 5.17
-              },
-              {
-                "date": "2026-09-28",
-                "value": 5.24
-              },
-              {
-                "date": "2026-09-29",
-                "value": 5.26
-              },
               {
                 "date": "2026-09-30",
                 "value": 5.29
@@ -7576,15 +7564,27 @@
               {
                 "date": "2026-12-22",
                 "value": 5.02
+              },
+              {
+                "date": "2026-12-23",
+                "value": 5.03
+              },
+              {
+                "date": "2026-12-24",
+                "value": 5.04
+              },
+              {
+                "date": "2026-12-28",
+                "value": 5.04
               }
             ],
             "delta": 10.0,
             "delta_text": "+10.00",
             "delta_unit": "bp",
             "display_name": "美债 10Y 收益率",
-            "pos_pct": 52,
+            "pos_pct": 58,
             "pos_band": "居中",
-            "pos_title": "近 60 次观测中处于第 52 百分位（仅看近期高低）；近期连续高于 5% 的天数：2 天（判定标准为严格大于 5.0%）",
+            "pos_title": "近 60 次观测中处于第 58 百分位（仅看近期高低）；近期连续高于 5% 的天数：5 天（判定标准为严格大于 5.0%）",
             "evidence_url": "sources.html#series-dgs10",
             "evidence_series": [
               {
@@ -7596,21 +7596,13 @@
           },
           {
             "name": "VIX 最新值",
-            "value_text": "15.68",
-            "as_of": "2026-12-23",
+            "value_text": "15.43",
+            "as_of": "2026-12-28",
             "note": "近期连续高于 35 的天数：0 天（判定标准为严格大于 35.0）",
             "desc": "美股恐慌指数，反映投资者对未来波动的担忧；越高代表避险情绪越浓",
             "ref_text": "警戒线：高于 35 连续满 3 天触发黄灯（20 以下通常视为平静）",
-            "reading_text": "当前 15.68（20 以下），市场情绪平静",
+            "reading_text": "当前 15.43（20 以下），市场情绪平静",
             "trend": [
-              {
-                "date": "2026-10-01",
-                "value": 16.39
-              },
-              {
-                "date": "2026-10-02",
-                "value": 15.31
-              },
               {
                 "date": "2026-10-05",
                 "value": 15.52
@@ -7842,15 +7834,23 @@
               {
                 "date": "2026-12-23",
                 "value": 15.68
+              },
+              {
+                "date": "2026-12-24",
+                "value": 14.82
+              },
+              {
+                "date": "2026-12-28",
+                "value": 15.43
               }
             ],
-            "delta": -12.61,
-            "delta_text": "-12.61",
+            "delta": -8.33,
+            "delta_text": "-8.33",
             "delta_unit": "点",
             "display_name": "VIX 最新值",
-            "pos_pct": 14,
+            "pos_pct": 12,
             "pos_band": "偏低",
-            "pos_title": "近 60 次观测中处于第 14 百分位（仅看近期高低）；近期连续高于 35 的天数：0 天（判定标准为严格大于 35.0）",
+            "pos_title": "近 60 次观测中处于第 12 百分位（仅看近期高低）；近期连续高于 35 的天数：0 天（判定标准为严格大于 35.0）",
             "evidence_url": "sources.html#series-vix",
             "evidence_series": [
               {
@@ -7862,21 +7862,9 @@
           }
         ],
         "headline_label": "美国 10 年期国债收益率",
-        "headline_value": "5.02%",
-        "headline_sub": "警戒线 5.00%，VIX 当前 15.68",
+        "headline_value": "5.04%",
+        "headline_sub": "警戒线 5.00%，VIX 当前 15.43",
         "hero_trend": [
-          {
-            "date": "2025-12-23",
-            "value": 4.18
-          },
-          {
-            "date": "2025-12-24",
-            "value": 4.15
-          },
-          {
-            "date": "2025-12-26",
-            "value": 4.14
-          },
           {
             "date": "2025-12-29",
             "value": 4.12
@@ -8864,6 +8852,18 @@
           {
             "date": "2026-12-22",
             "value": 5.02
+          },
+          {
+            "date": "2026-12-23",
+            "value": 5.03
+          },
+          {
+            "date": "2026-12-24",
+            "value": 5.04
+          },
+          {
+            "date": "2026-12-28",
+            "value": 5.04
           }
         ],
         "hero_unit": "%",
@@ -8874,18 +8874,10 @@
           ]
         ],
         "anchor_info": "",
-        "score": 72.2,
+        "score": 62.2,
         "score_label": "近 5 年分位",
         "score_dir": "分数越高，历史排名越靠前",
         "score_trend": [
-          {
-            "date": "2026-01-07",
-            "score": 44.5
-          },
-          {
-            "date": "2026-01-08",
-            "score": 46.7
-          },
           {
             "date": "2026-01-09",
             "score": 42.4
@@ -9837,15 +9829,27 @@
           {
             "date": "2026-12-22",
             "score": 72.2
+          },
+          {
+            "date": "2026-12-23",
+            "score": 63.0
+          },
+          {
+            "date": "2026-12-24",
+            "score": 58.9
+          },
+          {
+            "date": "2026-12-28",
+            "score": 62.2
           }
         ],
         "score_note": "VIX 与 10 年期美债收益率各自近 5 年分位的平均，仅作历史位置参考、不参与预警；是否预警请看上方 5% 与 35 的固定警戒线。",
-        "score_sample": 240,
+        "score_sample": 241,
         "card_desc": "看美债利率与股市恐慌度",
         "gauge": {
           "min": 4.0,
           "max": 5.5,
-          "value": 5.02,
+          "value": 5.04,
           "zones": [
             [
               4.0,
@@ -9873,7 +9877,7 @@
             ]
           ],
           "anchor": null,
-          "foot_text": "VIX 15.68"
+          "foot_text": "VIX 15.43"
         },
         "evidence_url": "sources.html#evidence-fred_us",
         "score_evidence_url": "sources.html#series-vix"
@@ -9885,24 +9889,20 @@
         "label": "正常",
         "status_text": "正常",
         "verdict": "正常",
-        "verdict_note": "比政策利率（1.25%）低 0.6 bp，资金利率运行平稳（政策利率为 隔夜逆回购操作利率 1.25%，2026-11-02 起生效）。",
-        "card_verdict": "5 日均值 1.24%，比政策利率（1.25%）低 0.6 bp",
-        "reason": "以隔夜逆回购操作利率（1.25%）为基准：FDR001 5 日均值高出基准 -0.60bp；近期连续高出 20bp 的观测为 0 次、高出 40bp 的为 0 次，未触发黄色或红色预警。",
-        "as_of": "2026-12-28",
+        "verdict_note": "比政策利率（1.25%）低 0.8 bp，资金利率运行平稳（政策利率为 隔夜逆回购操作利率 1.25%，2026-11-02 起生效）。",
+        "card_verdict": "5 日均值 1.24%，比政策利率（1.25%）低 0.8 bp",
+        "reason": "以隔夜逆回购操作利率（1.25%）为基准：FDR001 5 日均值高出基准 -0.80bp；近期连续高出 20bp 的观测为 0 次、高出 40bp 的为 0 次，未触发黄色或红色预警。",
+        "as_of": "2026-12-29",
         "metrics": [
           {
             "name": "FDR001 最新定盘（%）",
             "value_text": "1.2500%",
-            "as_of": "2026-12-28",
+            "as_of": "2026-12-29",
             "note": "作为 DR001 替代指标的隔夜定盘利率",
             "desc": "银行之间借隔夜钱的定盘利率，直接反映当天资金面温度",
             "ref_text": "对照政策利率 1.25%（偏离 ±20 bp 内多为正常波动）",
             "reading_text": "比政策利率（1.25%）高 0.0 bp",
             "trend": [
-              {
-                "date": "2026-09-30",
-                "value": 1.3655
-              },
               {
                 "date": "2026-10-08",
                 "value": 1.38
@@ -10138,15 +10138,19 @@
               {
                 "date": "2026-12-28",
                 "value": 1.25
+              },
+              {
+                "date": "2026-12-29",
+                "value": 1.25
               }
             ],
             "delta": -4.0,
             "delta_text": "-4.00",
             "delta_unit": "bp",
             "display_name": "FDR001 最新定盘",
-            "pos_pct": 10,
+            "pos_pct": 11,
             "pos_band": "偏低",
-            "pos_title": "近 60 次观测中处于第 10 百分位（仅看近期高低）；作为 DR001 替代指标的隔夜定盘利率",
+            "pos_title": "近 60 次观测中处于第 11 百分位（仅看近期高低）；作为 DR001 替代指标的隔夜定盘利率",
             "evidence_url": "sources.html#series-fdr001",
             "evidence_series": [
               {
@@ -10158,17 +10162,13 @@
           },
           {
             "name": "FDR001 5日均值（DR001 代理）",
-            "value_text": "1.2440%",
-            "as_of": "2026-12-28",
+            "value_text": "1.2420%",
+            "as_of": "2026-12-29",
             "note": "连续 5 个观测值的平均利率；因 DR001 缺少稳定的免费长期历史数据，这里用 FDR001 代替",
             "desc": "5 日平滑后的隔夜利率，过滤月末季末单日抖动；本层红绿灯依据",
             "ref_text": "高出政策利率（1.25%）+20 bp 黄灯 / +40 bp 红灯（连续 3 次）",
-            "reading_text": "比政策利率（1.25%）低 0.6 bp，资金利率运行平稳",
+            "reading_text": "比政策利率（1.25%）低 0.8 bp，资金利率运行平稳",
             "trend": [
-              {
-                "date": "2026-09-30",
-                "value": 1.3571
-              },
               {
                 "date": "2026-10-08",
                 "value": 1.3611
@@ -10404,10 +10404,14 @@
               {
                 "date": "2026-12-28",
                 "value": 1.244
+              },
+              {
+                "date": "2026-12-29",
+                "value": 1.242
               }
             ],
-            "delta": -3.02,
-            "delta_text": "-3.02",
+            "delta": -3.62,
+            "delta_text": "-3.62",
             "delta_unit": "bp",
             "display_name": "FDR001 5日均值",
             "pos_pct": 1,
@@ -10424,17 +10428,13 @@
           },
           {
             "name": "FDR007（%）",
-            "value_text": "1.3400%",
-            "as_of": "2026-12-28",
+            "value_text": "1.3600%",
+            "as_of": "2026-12-29",
             "note": "银行间存款类机构的 7 天质押式回购定盘利率",
             "desc": "机构借钱 7 天的利率，债市加杠杆买债最常参考的资金成本",
             "ref_text": "对照政策利率 1.25%",
-            "reading_text": "比政策利率（1.25%）高 9.0 bp",
+            "reading_text": "比政策利率（1.25%）高 11.0 bp",
             "trend": [
-              {
-                "date": "2026-09-30",
-                "value": 1.3626
-              },
               {
                 "date": "2026-10-08",
                 "value": 1.38
@@ -10670,15 +10670,19 @@
               {
                 "date": "2026-12-28",
                 "value": 1.34
+              },
+              {
+                "date": "2026-12-29",
+                "value": 1.36
               }
             ],
-            "delta": -8.0,
-            "delta_text": "-8.00",
+            "delta": -2.0,
+            "delta_text": "-2.00",
             "delta_unit": "bp",
             "display_name": "FDR007",
-            "pos_pct": 53,
-            "pos_band": "居中",
-            "pos_title": "近 60 次观测中处于第 53 百分位（仅看近期高低）；银行间存款类机构的 7 天质押式回购定盘利率",
+            "pos_pct": 70,
+            "pos_band": "偏高",
+            "pos_title": "近 60 次观测中处于第 70 百分位（仅看近期高低）；银行间存款类机构的 7 天质押式回购定盘利率",
             "evidence_url": "sources.html#series-fdr007",
             "evidence_series": [
               {
@@ -10691,16 +10695,12 @@
           {
             "name": "FR001（%）",
             "value_text": "1.2700%",
-            "as_of": "2026-12-28",
+            "as_of": "2026-12-29",
             "note": "全市场隔夜质押式回购定盘利率",
             "desc": "包含券商、基金等非银机构在内的全市场隔夜利率",
             "ref_text": "与 FDR001 的差值反映非银比银行多付的隔夜利息",
             "reading_text": "比银行间 FDR001 高 2.0 bp",
             "trend": [
-              {
-                "date": "2026-09-30",
-                "value": 1.39
-              },
               {
                 "date": "2026-10-08",
                 "value": 1.4
@@ -10936,15 +10936,19 @@
               {
                 "date": "2026-12-28",
                 "value": 1.27
+              },
+              {
+                "date": "2026-12-29",
+                "value": 1.27
               }
             ],
-            "delta": -12.0,
-            "delta_text": "-12.00",
+            "delta": -10.0,
+            "delta_text": "-10.00",
             "delta_unit": "bp",
             "display_name": "FR001",
-            "pos_pct": 11,
+            "pos_pct": 12,
             "pos_band": "偏低",
-            "pos_title": "近 60 次观测中处于第 11 百分位（仅看近期高低）；全市场隔夜质押式回购定盘利率",
+            "pos_title": "近 60 次观测中处于第 12 百分位（仅看近期高低）；全市场隔夜质押式回购定盘利率",
             "evidence_url": "sources.html#series-fr001",
             "evidence_series": [
               {
@@ -10956,17 +10960,13 @@
           },
           {
             "name": "FR007（%）",
-            "value_text": "1.3800%",
-            "as_of": "2026-12-28",
+            "value_text": "1.3900%",
+            "as_of": "2026-12-29",
             "note": "全市场 7 天质押式回购定盘利率",
             "desc": "包含非银机构在内的全市场 7 天利率",
             "ref_text": "与 FDR007 的差值反映非银 7 天融资溢价",
-            "reading_text": "比银行间 FDR007 高 4.0 bp",
+            "reading_text": "比银行间 FDR007 高 3.0 bp",
             "trend": [
-              {
-                "date": "2026-09-30",
-                "value": 1.38
-              },
               {
                 "date": "2026-10-08",
                 "value": 1.41
@@ -11202,15 +11202,19 @@
               {
                 "date": "2026-12-28",
                 "value": 1.38
+              },
+              {
+                "date": "2026-12-29",
+                "value": 1.39
               }
             ],
-            "delta": -5.0,
-            "delta_text": "-5.00",
+            "delta": -1.0,
+            "delta_text": "-1.00",
             "delta_unit": "bp",
             "display_name": "FR007",
-            "pos_pct": 43,
+            "pos_pct": 53,
             "pos_band": "居中",
-            "pos_title": "近 60 次观测中处于第 43 百分位（仅看近期高低）；全市场 7 天质押式回购定盘利率",
+            "pos_title": "近 60 次观测中处于第 53 百分位（仅看近期高低）；全市场 7 天质押式回购定盘利率",
             "evidence_url": "sources.html#series-fr007",
             "evidence_series": [
               {
@@ -11225,10 +11229,6 @@
         "headline_value": "1.24%",
         "headline_sub": "政策利率 1.25%，警戒线 +20 bp",
         "hero_trend": [
-          {
-            "date": "2025-12-25",
-            "value": 1.278
-          },
           {
             "date": "2025-12-26",
             "value": 1.272
@@ -12224,6 +12224,10 @@
           {
             "date": "2026-12-28",
             "value": 1.244
+          },
+          {
+            "date": "2026-12-29",
+            "value": 1.242
           }
         ],
         "hero_unit": "%",
@@ -12238,14 +12242,10 @@
           ]
         ],
         "anchor_info": "隔夜逆回购操作利率 1.25%（2026-11-02 起生效）：2026 年 10 月 30 日央行公告调整政策利率基准，11 月 2 日首笔隔夜逆回购（规模 5410 亿元）落地，利率定价基准由此前的 7 天逆回购 1.40% 改为隔夜逆回购 1.25%。",
-        "score": 10.1,
+        "score": 9.8,
         "score_label": "近 5 年分位",
         "score_dir": "分数越高，历史排名越靠前",
         "score_trend": [
-          {
-            "date": "2025-12-25",
-            "score": 11.4
-          },
           {
             "date": "2025-12-26",
             "score": 11.3
@@ -13241,10 +13241,14 @@
           {
             "date": "2026-12-28",
             "score": 10.1
+          },
+          {
+            "date": "2026-12-29",
+            "score": 9.8
           }
         ],
         "score_note": "FDR001 5 日均值在近 5 年中的利率高低排名：分位低说明当前利率在近 5 年里偏低、借钱便宜；是否预警仍看与政策利率偏离的 bp 值。",
-        "score_sample": 1261,
+        "score_sample": 1262,
         "card_desc": "看国内银行间借钱利率比政策利率高还是低",
         "hero_reference": [
           1.25,
@@ -13253,7 +13257,7 @@
         "gauge": {
           "min": 1.0,
           "max": 1.8,
-          "value": 1.244,
+          "value": 1.242,
           "zones": [
             [
               1.0,
@@ -13305,24 +13309,20 @@
         "label": "持续观察",
         "status_text": "持续观察",
         "verdict": "利差明显走阔",
-        "verdict_note": "当前 AA- 企业发债比国开债每年多付约 111.4 bp（1.11 个百分点）利息。近 20 个观测利差走阔了 42.6 bp，低评级企业发债的额外利息成本在上升，债券价格相应承压。本层不设自动红绿灯：理财破净率、违约事件仍需人工核对，利差本身适合用“扩大还是缩小”来判断方向，不宜只看一个绝对数值。",
-        "card_verdict": "AA- 比国开多付 111.4 bp，近 20 日变动 +42.6 bp",
+        "verdict_note": "当前 AA- 企业发债比国开债每年多付约 114.0 bp（1.14 个百分点）利息。近 20 个观测利差走阔了 42.5 bp，低评级企业发债的额外利息成本在上升，债券价格相应承压。本层不设自动红绿灯：理财破净率、违约事件仍需人工核对，利差本身适合用“扩大还是缩小”来判断方向，不宜只看一个绝对数值。",
+        "card_verdict": "AA- 比国开多付 114.0 bp，近 20 日变动 +42.5 bp",
         "reason": "理财破净率、低评级产业债利差和信用事件目前需要人工核对，因此本层只展示利差位置，不自动给出红绿灯。",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "metrics": [
           {
             "name": "1 年期中短期票据 AAA 对 1 年期国开债利差（bp）",
-            "value_text": "+20.44 bp",
-            "as_of": "2026-12-28",
-            "note": "较 20 个共同观测日前变化：+3.61 bp（只取双方同日都有数据的日期）",
+            "value_text": "+20.98 bp",
+            "as_of": "2026-12-29",
+            "note": "较 20 个共同观测日前变化：+5.45 bp（只取双方同日都有数据的日期）",
             "desc": "最高信用等级企业发债比国开债多付的利息，信用环境的压舱石",
             "ref_text": "看变化方向：近 20 日扩大 20 bp 以上视为明显走阔",
-            "reading_text": "近 20 日利差扩大 3.6 bp（窄幅波动，20 bp 以内）",
+            "reading_text": "近 20 日利差扩大 5.5 bp（窄幅波动，20 bp 以内）",
             "trend": [
-              {
-                "date": "2026-09-30",
-                "value": 10.95
-              },
               {
                 "date": "2026-10-08",
                 "value": 9.25
@@ -13558,15 +13558,19 @@
               {
                 "date": "2026-12-28",
                 "value": 20.44
+              },
+              {
+                "date": "2026-12-29",
+                "value": 20.98
               }
             ],
-            "delta": 3.61,
-            "delta_text": "+3.61",
+            "delta": 5.45,
+            "delta_text": "+5.45",
             "delta_unit": "bp",
             "display_name": "1 年期中短期票据 AAA 对 1 年期国开债利差",
-            "pos_pct": 89,
+            "pos_pct": 91,
             "pos_band": "偏高",
-            "pos_title": "近 60 次观测中处于第 89 百分位（仅看近期高低）；较 20 个共同观测日前变化：+3.61 bp（只取双方同日都有数据的日期）",
+            "pos_title": "近 60 次观测中处于第 91 百分位（仅看近期高低）；较 20 个共同观测日前变化：+5.45 bp（只取双方同日都有数据的日期）",
             "evidence_url": "sources.html#series-cn_y_mtn_aaa_1y",
             "evidence_series": [
               {
@@ -13583,17 +13587,13 @@
           },
           {
             "name": "1 年期中短期票据 AA 对 1 年期国开债利差（bp）",
-            "value_text": "+37.44 bp",
-            "as_of": "2026-12-28",
-            "note": "较 20 个共同观测日前变化：+5.61 bp（只取双方同日都有数据的日期）",
+            "value_text": "+37.98 bp",
+            "as_of": "2026-12-29",
+            "note": "较 20 个共同观测日前变化：+5.45 bp（只取双方同日都有数据的日期）",
             "desc": "中等信用等级企业发债利差，反映中间层级企业的融资溢价",
             "ref_text": "看变化方向：近 20 日扩大 20 bp 以上视为明显走阔",
-            "reading_text": "近 20 日利差扩大 5.6 bp（窄幅波动，20 bp 以内）",
+            "reading_text": "近 20 日利差扩大 5.5 bp（窄幅波动，20 bp 以内）",
             "trend": [
-              {
-                "date": "2026-09-30",
-                "value": 15.95
-              },
               {
                 "date": "2026-10-08",
                 "value": 15.25
@@ -13829,15 +13829,19 @@
               {
                 "date": "2026-12-28",
                 "value": 37.44
+              },
+              {
+                "date": "2026-12-29",
+                "value": 37.98
               }
             ],
-            "delta": 5.61,
-            "delta_text": "+5.61",
+            "delta": 5.45,
+            "delta_text": "+5.45",
             "delta_unit": "bp",
             "display_name": "1 年期中短期票据 AA 对 1 年期国开债利差",
-            "pos_pct": 91,
+            "pos_pct": 92,
             "pos_band": "偏高",
-            "pos_title": "近 60 次观测中处于第 91 百分位（仅看近期高低）；较 20 个共同观测日前变化：+5.61 bp（只取双方同日都有数据的日期）",
+            "pos_title": "近 60 次观测中处于第 92 百分位（仅看近期高低）；较 20 个共同观测日前变化：+5.45 bp（只取双方同日都有数据的日期）",
             "evidence_url": "sources.html#series-cn_y_mtn_aa_1y",
             "evidence_series": [
               {
@@ -13854,17 +13858,13 @@
           },
           {
             "name": "1 年期中短期票据 AA- 对 1 年期国开债利差（bp）",
-            "value_text": "+111.44 bp",
-            "as_of": "2026-12-28",
-            "note": "较 20 个共同观测日前变化：+42.61 bp（只取双方同日都有数据的日期）",
+            "value_text": "+113.98 bp",
+            "as_of": "2026-12-29",
+            "note": "较 20 个共同观测日前变化：+42.45 bp（只取双方同日都有数据的日期）",
             "desc": "低信用等级企业发债利差，对信用环境变化最敏感，也是资金成本综合分的输入",
             "ref_text": "看变化方向：近 20 日扩大 20 bp 以上视为明显走阔",
-            "reading_text": "近 20 日利差扩大 42.6 bp（明显走阔）",
+            "reading_text": "近 20 日利差扩大 42.5 bp（明显走阔）",
             "trend": [
-              {
-                "date": "2026-09-30",
-                "value": 33.95
-              },
               {
                 "date": "2026-10-08",
                 "value": 33.25
@@ -14100,15 +14100,19 @@
               {
                 "date": "2026-12-28",
                 "value": 111.44
+              },
+              {
+                "date": "2026-12-29",
+                "value": 113.98
               }
             ],
-            "delta": 42.61,
-            "delta_text": "+42.61",
+            "delta": 42.45,
+            "delta_text": "+42.45",
             "delta_unit": "bp",
             "display_name": "1 年期中短期票据 AA- 对 1 年期国开债利差",
             "pos_pct": 99,
             "pos_band": "偏高",
-            "pos_title": "近 60 次观测中处于第 99 百分位（仅看近期高低）；较 20 个共同观测日前变化：+42.61 bp（只取双方同日都有数据的日期）",
+            "pos_title": "近 60 次观测中处于第 99 百分位（仅看近期高低）；较 20 个共同观测日前变化：+42.45 bp（只取双方同日都有数据的日期）",
             "evidence_url": "sources.html#series-cn_y_mtn_aa_minus_1y",
             "evidence_series": [
               {
@@ -14125,12 +14129,12 @@
           },
           {
             "name": "1 年期 AAA 同业存单高出政策利率（bp）",
-            "value_text": "+14.46 bp",
-            "as_of": "2026-12-28",
+            "value_text": "+13.34 bp",
+            "as_of": "2026-12-29",
             "note": "同业存单利率高出当前政策利率基准的基点数（趋势只统计政策利率基准调整后的数据）；只作位置参考，不参与红绿灯判定",
             "desc": "银行发 1 年期存单向市场借钱的成本，相对政策利率高多少",
             "ref_text": "政策利率 1.25%，高出部分按 40 bp 记 100 分计入综合分",
-            "reading_text": "比政策利率高 14.46 bp",
+            "reading_text": "比政策利率高 13.34 bp",
             "trend": [
               {
                 "date": "2026-11-02",
@@ -14295,15 +14299,19 @@
               {
                 "date": "2026-12-28",
                 "value": 14.46
+              },
+              {
+                "date": "2026-12-29",
+                "value": 13.34
               }
             ],
-            "delta": -0.77,
-            "delta_text": "-0.77",
+            "delta": -1.41,
+            "delta_text": "-1.41",
             "delta_unit": "bp",
             "display_name": "1 年期 AAA 同业存单高出政策利率",
-            "pos_pct": 48,
-            "pos_band": "居中",
-            "pos_title": "近 41 次观测中处于第 48 百分位（仅看近期高低）；同业存单利率高出当前政策利率基准的基点数（趋势只统计政策利率基准调整后的数据）；只作位置参考，不参与红绿灯判定",
+            "pos_pct": 6,
+            "pos_band": "偏低",
+            "pos_title": "近 42 次观测中处于第 6 百分位（仅看近期高低）；同业存单利率高出当前政策利率基准的基点数（趋势只统计政策利率基准调整后的数据）；只作位置参考，不参与红绿灯判定",
             "evidence_url": "sources.html#series-cn_y_ncd_aaa_1y",
             "evidence_series": [
               {
@@ -14315,8 +14323,8 @@
           }
         ],
         "headline_label": "AA- 1 年期中票对国开利差",
-        "headline_value": "111.4 bp",
-        "headline_sub": "警戒线需结合破净率人工核对（已有样本 62 个交易日）",
+        "headline_value": "114.0 bp",
+        "headline_sub": "警戒线需结合破净率人工核对（已有样本 63 个交易日）",
         "hero_trend": [
           {
             "date": "2026-09-28",
@@ -14565,6 +14573,10 @@
           {
             "date": "2026-12-28",
             "value": 111.44
+          },
+          {
+            "date": "2026-12-29",
+            "value": 113.98
           }
         ],
         "hero_unit": "bp",
@@ -14585,10 +14597,14 @@
           {
             "date": "2026-12-28",
             "score": 99.2
+          },
+          {
+            "date": "2026-12-29",
+            "score": 99.2
           }
         ],
-        "score_note": "当前利差 111.4 bp（约 1.11 个百分点），即 AA- 企业发债比国开债每年多付的利息；分位只在 2026-09-28 至 2026-12-28 共 62 个交易日内计算（中债估值中心公开接口只提供近 3 个月曲线，更早历史无法回补，样本随每日更新累积）。目前样本跨度只有 91 天，样本内的最高值自然会排到接近 100 分，所以高分不代表 5 年历史极端高位；分数越高说明低评级企业发债的利息负担越重",
-        "score_sample": 62,
+        "score_note": "当前利差 114.0 bp（约 1.14 个百分点），即 AA- 企业发债比国开债每年多付的利息；分位只在 2026-09-28 至 2026-12-29 共 63 个交易日内计算（中债估值中心公开接口只提供近 3 个月曲线，更早历史无法回补，样本随每日更新累积）。目前样本跨度只有 92 天，样本内的最高值自然会排到接近 100 分，所以高分不代表 5 年历史极端高位；分数越高说明低评级企业发债的利息负担越重",
+        "score_sample": 63,
         "card_desc": "看 AA- 企业发债比国开债多付的利息",
         "hero_compare": [
           {
@@ -14841,6 +14857,10 @@
               {
                 "date": "2026-12-28",
                 "score": 20.44
+              },
+              {
+                "date": "2026-12-29",
+                "score": 20.98
               }
             ]
           },
@@ -15094,6 +15114,10 @@
               {
                 "date": "2026-12-28",
                 "score": 37.44
+              },
+              {
+                "date": "2026-12-29",
+                "score": 37.98
               }
             ]
           },
@@ -15347,6 +15371,10 @@
               {
                 "date": "2026-12-28",
                 "score": 111.44
+              },
+              {
+                "date": "2026-12-29",
+                "score": 113.98
               }
             ]
           }
@@ -15354,28 +15382,28 @@
         "compare_strip": [
           {
             "grade": "AAA",
-            "value": "20.4 bp",
-            "chg_text": "+3.6 bp"
+            "value": "21.0 bp",
+            "chg_text": "+5.5 bp"
           },
           {
             "grade": "AA",
-            "value": "37.4 bp",
-            "chg_text": "+5.6 bp"
+            "value": "38.0 bp",
+            "chg_text": "+5.5 bp"
           },
           {
             "grade": "AA-",
-            "value": "111.4 bp",
-            "chg_text": "+42.6 bp"
+            "value": "114.0 bp",
+            "chg_text": "+42.5 bp"
           }
         ],
         "gauge": {
-          "min": 21.59,
-          "max": 121.07,
-          "value": 111.44,
+          "min": 21.29,
+          "max": 123.91,
+          "value": 113.98,
           "zones": [
             [
-              21.59,
-              121.07,
+              21.29,
+              123.91,
               "neutral"
             ]
           ],
@@ -15385,31 +15413,31 @@
               "31"
             ],
             [
-              71.33,
-              "71"
+              72.6,
+              "73"
             ],
             [
-              111.44,
-              "111"
+              113.98,
+              "114"
             ]
           ],
           "anchor": null,
-          "foot_text": "20 次变动 +42.61 bp"
+          "foot_text": "20 次变动 +42.45 bp"
         },
         "evidence_url": "sources.html#evidence-cn_curves",
         "score_evidence_url": "sources.html#series-cn_y_mtn_aa_minus_1y"
       }
     ],
     "feedback": {
-      "score": 35.7,
+      "score": 34.7,
       "label": "中性",
       "note": "三项各占三分之一权重：FDR001 5 日均值高出政策利率的幅度、1 年期 AAA 同业存单高出政策利率的幅度，以及 AA- 级 1 年期中票对国开利差近 20 次观测的变化。前两项利差与第三项变化均以 bp（基点）计，1 bp 等于 0.01 个百分点。分数越高表示借钱成本越高，不代表违约或危机发生的概率；33/67 分只是三等分的参考线，不作为触发阈值。",
-      "verdict_text": "本次综合分为 35.7（中性）。三项中贡献最高的是「信用利差走阔幅度」（71.0 分），最低的是「隔夜利率偏离」（0.0 分）。分数衡量的是借钱成本相对政策利率与近期的抬升幅度，不是违约概率。",
+      "verdict_text": "本次综合分为 34.7（中性）。三项中贡献最高的是「信用利差走阔幅度」（70.8 分），最低的是「隔夜利率偏离」（0.0 分）。分数衡量的是借钱成本相对政策利率与近期的抬升幅度，不是违约概率。",
       "subscores": [
         {
           "id": "fdr_anchor",
           "name": "FDR001 5 日均值高出政策利率",
-          "input_text": "-0.60 bp",
+          "input_text": "-0.80 bp",
           "score": 0.0,
           "trend": [
             {
@@ -15575,19 +15603,23 @@
             {
               "date": "2026-12-28",
               "score": 0.0
+            },
+            {
+              "date": "2026-12-29",
+              "score": 0.0
             }
           ],
           "weight": "1/3",
-          "as_of": "2026-12-28",
+          "as_of": "2026-12-29",
           "formula": "每高出政策利率基准 20bp 记 50 分、40bp 记 100 分，最低 0 分、最高 100 分；要求数据距今不超过 14 天",
           "ref_text": "高出政策利率 0 bp 记 0 分、20 bp 记 50 分、40 bp 及以上记 100 分（低于政策利率记 0 分）",
-          "interpretation": "本次 -0.60 bp，未形成正向推升，按规则取最低 0 分（不是缺数据）"
+          "interpretation": "本次 -0.80 bp，未形成正向推升，按规则取最低 0 分（不是缺数据）"
         },
         {
           "id": "ncd_anchor",
           "name": "1 年期 AAA 同业存单高出政策利率",
-          "input_text": "+14.46 bp",
-          "score": 36.2,
+          "input_text": "+13.34 bp",
+          "score": 33.3,
           "trend": [
             {
               "date": "2026-11-02",
@@ -15752,19 +15784,23 @@
             {
               "date": "2026-12-28",
               "score": 36.2
+            },
+            {
+              "date": "2026-12-29",
+              "score": 33.3
             }
           ],
           "weight": "1/3",
-          "as_of": "2026-12-28",
+          "as_of": "2026-12-29",
           "formula": "存单利率每高出政策利率基准 20bp 记 50 分、40bp 记 100 分，最低 0 分、最高 100 分；要求数据距今不超过 14 天",
           "ref_text": "高出政策利率 0 bp 记 0 分、20 bp 记 50 分、40 bp 及以上记 100 分（低于政策利率记 0 分）",
-          "interpretation": "本次 +14.46 bp，按线性规则折算为 36.2 分"
+          "interpretation": "本次 +13.34 bp，按线性规则折算为 33.3 分"
         },
         {
           "id": "credit_chg20",
           "name": "AA- 级 1 年期中票对国开利差 20 次观测变化",
-          "input_text": "+42.61 bp",
-          "score": 71.0,
+          "input_text": "+42.45 bp",
+          "score": 70.8,
           "trend": [
             {
               "date": "2026-10-30",
@@ -15933,20 +15969,24 @@
             {
               "date": "2026-12-28",
               "score": 71.0
+            },
+            {
+              "date": "2026-12-29",
+              "score": 70.8
             }
           ],
           "weight": "1/3",
-          "as_of": "2026-12-28",
+          "as_of": "2026-12-29",
           "formula": "利差近 20 次观测每扩大 30bp 记 50 分、60bp 记 100 分，最低 0 分、最高 100 分；要求至少 21 个观测且距今不超过 14 天",
           "ref_text": "利差近 20 日不变记 0 分、扩大 30 bp 记 50 分、扩大 60 bp 及以上记 100 分（收窄记 0 分）",
-          "interpretation": "本次 +42.61 bp，按线性规则折算为 71.0 分"
+          "interpretation": "本次 +42.45 bp，按线性规则折算为 70.8 分"
         }
       ]
     },
     "clock": {
       "target_date": "2027-06-30",
-      "label": "距 2027 年 6 月政策节点 约 183 天",
-      "days": 183,
+      "label": "距 2027 年 6 月政策节点 约 182 天",
+      "days": 182,
       "note": "2027 年 6 月底政策时间节点，剩余天数按月底估算，具体安排以官方发布文件为准。剩余天数按月底估算，不作为交易信号。",
       "is_light": false
     },
@@ -15956,18 +15996,14 @@
         "desc": "非银机构借隔夜钱比银行多付的利息",
         "latest_bp": 2.0,
         "ma5_bp": 2.2,
-        "ma20_bp": 2.73,
-        "chg20_bp": -8.0,
-        "percentile": 12.8,
-        "verdict_text": "处于近 5 年偏低水平（12.8% 分位），非银机构融资溢价不明显",
-        "sample_size": 1265,
-        "as_of": "2026-12-28",
+        "ma20_bp": 2.43,
+        "chg20_bp": -6.0,
+        "percentile": 12.9,
+        "verdict_text": "处于近 5 年偏低水平（12.9% 分位），非银机构融资溢价不明显",
+        "sample_size": 1266,
+        "as_of": "2026-12-29",
         "note": "FR 为全市场质押式回购定盘利率，FDR 为存款类机构间定盘利率，两者之差反映非银机构相对银行多付的融资利息（不同于盘中成交的 R−DR）。分位按近 5 年数据计算，需满 500 个观测。",
         "trend": [
-          {
-            "date": "2025-12-25",
-            "value": 9.0
-          },
           {
             "date": "2025-12-26",
             "value": 9.92
@@ -16963,13 +16999,13 @@
           {
             "date": "2026-12-28",
             "value": 2.0
+          },
+          {
+            "date": "2026-12-29",
+            "value": 2.0
           }
         ],
         "pct_trend": [
-          {
-            "date": "2025-12-25",
-            "score": 67.0
-          },
           {
             "date": "2025-12-26",
             "score": 69.5
@@ -17965,6 +18001,10 @@
           {
             "date": "2026-12-28",
             "score": 12.8
+          },
+          {
+            "date": "2026-12-29",
+            "score": 12.9
           }
         ],
         "evidence_url": "sources.html#series-fr001",
@@ -17984,20 +18024,16 @@
       {
         "name": "FR007 减 FDR007",
         "desc": "非银机构借7 天钱比银行多付的利息",
-        "latest_bp": 4.0,
-        "ma5_bp": 5.0,
-        "ma20_bp": 3.2,
-        "chg20_bp": 3.0,
-        "percentile": 28.2,
-        "verdict_text": "处于近 5 年偏低水平（28.2% 分位），非银机构融资溢价不明显",
-        "sample_size": 1265,
-        "as_of": "2026-12-28",
+        "latest_bp": 3.0,
+        "ma5_bp": 5.2,
+        "ma20_bp": 3.25,
+        "chg20_bp": 1.0,
+        "percentile": 20.1,
+        "verdict_text": "处于近 5 年偏低水平（20.1% 分位），非银机构融资溢价不明显",
+        "sample_size": 1266,
+        "as_of": "2026-12-29",
         "note": "FR 为全市场质押式回购定盘利率，FDR 为存款类机构间定盘利率，两者之差反映非银机构相对银行多付的融资利息（不同于盘中成交的 R−DR）。分位按近 5 年数据计算，需满 500 个观测。",
         "trend": [
-          {
-            "date": "2025-12-25",
-            "value": 12.0
-          },
           {
             "date": "2025-12-26",
             "value": 8.0
@@ -18993,13 +19029,13 @@
           {
             "date": "2026-12-28",
             "value": 4.0
+          },
+          {
+            "date": "2026-12-29",
+            "value": 3.0
           }
         ],
         "pct_trend": [
-          {
-            "date": "2025-12-25",
-            "score": 67.2
-          },
           {
             "date": "2025-12-26",
             "score": 50.5
@@ -19995,6 +20031,10 @@
           {
             "date": "2026-12-28",
             "score": 28.2
+          },
+          {
+            "date": "2026-12-29",
+            "score": 20.1
           }
         ],
         "evidence_url": "sources.html#series-fr007",
@@ -20016,19 +20056,15 @@
       {
         "grade": "AAA",
         "term": "1年",
-        "yield_pct": 1.4401,
+        "yield_pct": 1.4398,
         "yield_text": "1.44%",
-        "vs_cdb_bp": 20.44,
-        "vs_treasury_bp": 39.58,
-        "vs_cdb_chg20_bp": 3.61,
+        "vs_cdb_bp": 20.98,
+        "vs_treasury_bp": 39.78,
+        "vs_cdb_chg20_bp": 5.45,
         "chg_label": "扩大",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "note": "与国开债、国债的利差只取同日都有报价的日期计算，只展示不亮灯",
         "trend": [
-          {
-            "date": "2026-09-30",
-            "value": 10.95
-          },
           {
             "date": "2026-10-08",
             "value": 9.25
@@ -20264,6 +20300,10 @@
           {
             "date": "2026-12-28",
             "value": 20.44
+          },
+          {
+            "date": "2026-12-29",
+            "value": 20.98
           }
         ],
         "evidence_url": "sources.html#series-cn_y_mtn_aaa_1y",
@@ -20288,19 +20328,15 @@
       {
         "grade": "AAA",
         "term": "3年",
-        "yield_pct": 1.6299,
+        "yield_pct": 1.6281,
         "yield_text": "1.63%",
-        "vs_cdb_bp": 29.77,
-        "vs_treasury_bp": 50.15,
-        "vs_cdb_chg20_bp": -1.21,
-        "chg_label": "缩小",
-        "as_of": "2026-12-28",
+        "vs_cdb_bp": 30.93,
+        "vs_treasury_bp": 48.08,
+        "vs_cdb_chg20_bp": 3.79,
+        "chg_label": "扩大",
+        "as_of": "2026-12-29",
         "note": "与国开债、国债的利差只取同日都有报价的日期计算，只展示不亮灯",
         "trend": [
-          {
-            "date": "2026-09-30",
-            "value": 17.38
-          },
           {
             "date": "2026-10-08",
             "value": 17.71
@@ -20536,6 +20572,10 @@
           {
             "date": "2026-12-28",
             "value": 29.77
+          },
+          {
+            "date": "2026-12-29",
+            "value": 30.93
           }
         ],
         "evidence_url": "sources.html#series-cn_y_mtn_aaa_3y",
@@ -20560,19 +20600,15 @@
       {
         "grade": "AAA",
         "term": "5年",
-        "yield_pct": 1.7192,
-        "yield_text": "1.72%",
-        "vs_cdb_bp": 34.59,
-        "vs_treasury_bp": 45.33,
-        "vs_cdb_chg20_bp": -3.11,
-        "chg_label": "缩小",
-        "as_of": "2026-12-28",
+        "yield_pct": 1.7129,
+        "yield_text": "1.71%",
+        "vs_cdb_bp": 35.36,
+        "vs_treasury_bp": 45.31,
+        "vs_cdb_chg20_bp": 1.83,
+        "chg_label": "扩大",
+        "as_of": "2026-12-29",
         "note": "与国开债、国债的利差只取同日都有报价的日期计算，只展示不亮灯",
         "trend": [
-          {
-            "date": "2026-09-30",
-            "value": 16.8
-          },
           {
             "date": "2026-10-08",
             "value": 14.96
@@ -20808,6 +20844,10 @@
           {
             "date": "2026-12-28",
             "value": 34.59
+          },
+          {
+            "date": "2026-12-29",
+            "value": 35.36
           }
         ],
         "evidence_url": "sources.html#series-cn_y_mtn_aaa_5y",
@@ -20832,19 +20872,15 @@
       {
         "grade": "AA",
         "term": "1年",
-        "yield_pct": 1.6101,
+        "yield_pct": 1.6098,
         "yield_text": "1.61%",
-        "vs_cdb_bp": 37.44,
-        "vs_treasury_bp": 56.58,
-        "vs_cdb_chg20_bp": 5.61,
+        "vs_cdb_bp": 37.98,
+        "vs_treasury_bp": 56.78,
+        "vs_cdb_chg20_bp": 5.45,
         "chg_label": "扩大",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "note": "与国开债、国债的利差只取同日都有报价的日期计算，只展示不亮灯",
         "trend": [
-          {
-            "date": "2026-09-30",
-            "value": 15.95
-          },
           {
             "date": "2026-10-08",
             "value": 15.25
@@ -21080,6 +21116,10 @@
           {
             "date": "2026-12-28",
             "value": 37.44
+          },
+          {
+            "date": "2026-12-29",
+            "value": 37.98
           }
         ],
         "evidence_url": "sources.html#series-cn_y_mtn_aa_1y",
@@ -21104,19 +21144,15 @@
       {
         "grade": "AA",
         "term": "3年",
-        "yield_pct": 1.9999,
+        "yield_pct": 1.9981,
         "yield_text": "2.00%",
-        "vs_cdb_bp": 66.77,
-        "vs_treasury_bp": 87.15,
-        "vs_cdb_chg20_bp": 6.79,
+        "vs_cdb_bp": 67.93,
+        "vs_treasury_bp": 85.08,
+        "vs_cdb_chg20_bp": 10.79,
         "chg_label": "扩大",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "note": "与国开债、国债的利差只取同日都有报价的日期计算，只展示不亮灯",
         "trend": [
-          {
-            "date": "2026-09-30",
-            "value": 25.38
-          },
           {
             "date": "2026-10-08",
             "value": 25.71
@@ -21352,6 +21388,10 @@
           {
             "date": "2026-12-28",
             "value": 66.77
+          },
+          {
+            "date": "2026-12-29",
+            "value": 67.93
           }
         ],
         "evidence_url": "sources.html#series-cn_y_mtn_aa_3y",
@@ -21376,19 +21416,15 @@
       {
         "grade": "AA",
         "term": "5年",
-        "yield_pct": 2.2592,
-        "yield_text": "2.26%",
-        "vs_cdb_bp": 88.59,
-        "vs_treasury_bp": 99.33,
-        "vs_cdb_chg20_bp": 17.89,
+        "yield_pct": 2.2529,
+        "yield_text": "2.25%",
+        "vs_cdb_bp": 89.36,
+        "vs_treasury_bp": 99.31,
+        "vs_cdb_chg20_bp": 16.83,
         "chg_label": "扩大",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "note": "与国开债、国债的利差只取同日都有报价的日期计算，只展示不亮灯",
         "trend": [
-          {
-            "date": "2026-09-30",
-            "value": 29.8
-          },
           {
             "date": "2026-10-08",
             "value": 28.96
@@ -21624,6 +21660,10 @@
           {
             "date": "2026-12-28",
             "value": 88.59
+          },
+          {
+            "date": "2026-12-29",
+            "value": 89.36
           }
         ],
         "evidence_url": "sources.html#series-cn_y_mtn_aa_5y",
@@ -21648,19 +21688,15 @@
       {
         "grade": "AA-",
         "term": "1年",
-        "yield_pct": 2.3501,
-        "yield_text": "2.35%",
-        "vs_cdb_bp": 111.44,
-        "vs_treasury_bp": 130.58,
-        "vs_cdb_chg20_bp": 42.61,
+        "yield_pct": 2.3698,
+        "yield_text": "2.37%",
+        "vs_cdb_bp": 113.98,
+        "vs_treasury_bp": 132.78,
+        "vs_cdb_chg20_bp": 42.45,
         "chg_label": "扩大",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "note": "与国开债、国债的利差只取同日都有报价的日期计算，只展示不亮灯",
         "trend": [
-          {
-            "date": "2026-09-30",
-            "value": 33.95
-          },
           {
             "date": "2026-10-08",
             "value": 33.25
@@ -21896,6 +21932,10 @@
           {
             "date": "2026-12-28",
             "value": 111.44
+          },
+          {
+            "date": "2026-12-29",
+            "value": 113.98
           }
         ],
         "evidence_url": "sources.html#series-cn_y_mtn_aa_minus_1y",
@@ -21920,19 +21960,15 @@
       {
         "grade": "AA-",
         "term": "3年",
-        "yield_pct": 2.7299,
-        "yield_text": "2.73%",
-        "vs_cdb_bp": 139.77,
-        "vs_treasury_bp": 160.15,
-        "vs_cdb_chg20_bp": 27.79,
+        "yield_pct": 2.7581,
+        "yield_text": "2.76%",
+        "vs_cdb_bp": 143.93,
+        "vs_treasury_bp": 161.08,
+        "vs_cdb_chg20_bp": 32.79,
         "chg_label": "扩大",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "note": "与国开债、国债的利差只取同日都有报价的日期计算，只展示不亮灯",
         "trend": [
-          {
-            "date": "2026-09-30",
-            "value": 66.38
-          },
           {
             "date": "2026-10-08",
             "value": 66.71
@@ -22168,6 +22204,10 @@
           {
             "date": "2026-12-28",
             "value": 139.77
+          },
+          {
+            "date": "2026-12-29",
+            "value": 143.93
           }
         ],
         "evidence_url": "sources.html#series-cn_y_mtn_aa_minus_3y",
@@ -22192,19 +22232,15 @@
       {
         "grade": "AA-",
         "term": "5年",
-        "yield_pct": 3.0292,
-        "yield_text": "3.03%",
-        "vs_cdb_bp": 165.59,
-        "vs_treasury_bp": 176.33,
-        "vs_cdb_chg20_bp": 43.89,
+        "yield_pct": 3.0429,
+        "yield_text": "3.04%",
+        "vs_cdb_bp": 168.36,
+        "vs_treasury_bp": 178.31,
+        "vs_cdb_chg20_bp": 44.83,
         "chg_label": "扩大",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "note": "与国开债、国债的利差只取同日都有报价的日期计算，只展示不亮灯",
         "trend": [
-          {
-            "date": "2026-09-30",
-            "value": 73.8
-          },
           {
             "date": "2026-10-08",
             "value": 72.96
@@ -22440,6 +22476,10 @@
           {
             "date": "2026-12-28",
             "value": 165.59
+          },
+          {
+            "date": "2026-12-29",
+            "value": 168.36
           }
         ],
         "evidence_url": "sources.html#series-cn_y_mtn_aa_minus_5y",
@@ -22464,19 +22504,15 @@
       {
         "grade": "AAA 同业存单",
         "term": "1年",
-        "yield_pct": 1.3946,
-        "yield_text": "1.39%",
-        "vs_cdb_bp": 15.89,
-        "vs_treasury_bp": 35.03,
-        "vs_cdb_chg20_bp": 6.83,
+        "yield_pct": 1.3834,
+        "yield_text": "1.38%",
+        "vs_cdb_bp": 15.34,
+        "vs_treasury_bp": 34.14,
+        "vs_cdb_chg20_bp": 6.12,
         "chg_label": "扩大",
-        "as_of": "2026-12-28",
-        "note": "高出政策利率基准 +14.46 bp；与国开债、国债的利差只取同日数据计算，仅作信用位置参考，不参与红绿灯判定",
+        "as_of": "2026-12-29",
+        "note": "高出政策利率基准 +13.34 bp；与国开债、国债的利差只取同日数据计算，仅作信用位置参考，不参与红绿灯判定",
         "trend": [
-          {
-            "date": "2026-09-30",
-            "value": 7.72
-          },
           {
             "date": "2026-10-08",
             "value": 8.07
@@ -22712,6 +22748,10 @@
           {
             "date": "2026-12-28",
             "value": 15.89
+          },
+          {
+            "date": "2026-12-29",
+            "value": 15.34
           }
         ],
         "evidence_url": "sources.html#series-cn_y_ncd_aaa_1y",
@@ -24118,16 +24158,16 @@
       }
     ],
     "grade_spread": {
-      "value": 91.0,
-      "value_text": "91.0 bp",
-      "chg_text": "+39.0 bp",
-      "as_of": "2026-12-28",
+      "value": 93.0,
+      "value_text": "93.0 bp",
+      "chg_text": "+37.0 bp",
+      "as_of": "2026-12-29",
       "verdict_tag": "等级利差走阔",
       "verdict_label": "利差明显走阔",
       "gauge": {
         "min": 0.0,
         "max": 150.0,
-        "value": 90.99999999999999,
+        "value": 93.00000000000001,
         "zones": [
           [
             0.0,
@@ -24404,6 +24444,10 @@
         {
           "date": "2026-12-28",
           "value": 91.0
+        },
+        {
+          "date": "2026-12-29",
+          "value": 93.0
         }
       ]
     },
@@ -24468,11 +24512,11 @@
       "frequency": "日度",
       "refresh_hours": 8,
       "max_age_days": 14,
-      "status": "待更新",
-      "status_class": "warn",
-      "last_success_text": "2026-12-28 19:49 北京",
-      "latest_date": "2026-12-28",
-      "message": "距上次成功更新已超过 16 小时。指数行情：沪深300最新 2026-12-28 3899.96，共 5279 条",
+      "status": "正常",
+      "status_class": "ok",
+      "last_success_text": "2026-12-30 07:52 北京",
+      "latest_date": "2026-12-29",
+      "message": "沪深300、中证1000与创业板指数行情已更新",
       "is_manual": false
     },
     {
@@ -24482,11 +24526,11 @@
       "frequency": "日度",
       "refresh_hours": 8,
       "max_age_days": 14,
-      "status": "待更新",
-      "status_class": "warn",
-      "last_success_text": "2026-12-28 19:49 北京",
-      "latest_date": "2026-12-28",
-      "message": "距上次成功更新已超过 16 小时。沪深成交额：新抓 21 个交易日，最新 2026-12-28，失败或不完整 0 天",
+      "status": "正常",
+      "status_class": "ok",
+      "last_success_text": "2026-12-30 07:53 北京",
+      "latest_date": "2026-12-29",
+      "message": "沪深两市股票成交金额与流通市值已更新",
       "is_manual": false
     },
     {
@@ -24496,11 +24540,11 @@
       "frequency": "日度",
       "refresh_hours": 8,
       "max_age_days": 14,
-      "status": "待更新",
-      "status_class": "warn",
-      "last_success_text": "2026-12-28 19:49 北京",
-      "latest_date": "2026-12-25",
-      "message": "距上次成功更新已超过 16 小时。两融账户完成（T+1 截至 2026-12-27）：融资余额 21644.99 亿元（2026-12-25），有效 3458 条",
+      "status": "正常",
+      "status_class": "ok",
+      "last_success_text": "2026-12-30 07:53 北京",
+      "latest_date": "2026-12-28",
+      "message": "数据已正常更新",
       "is_manual": false
     },
     {
@@ -24510,11 +24554,11 @@
       "frequency": "月度",
       "refresh_hours": 12,
       "max_age_days": 14,
-      "status": "待更新",
-      "status_class": "warn",
-      "last_success_text": "2026-12-28 19:49 北京",
+      "status": "正常",
+      "status_class": "ok",
+      "last_success_text": "2026-12-30 07:53 北京",
       "latest_date": "2026-12-31",
-      "message": "距上次成功更新已超过 24 小时。股混新发基金去重后 2399 只（股混原始行 4653 行，覆盖 48 个月至 2026-12），产品级份额缺失 118 条，最新成立日 2026-12-23",
+      "message": "新发基金按产品合并同类份额后按月统计（同一基金的 A、C 类份额只计一次）",
       "is_manual": false
     },
     {
@@ -24526,7 +24570,7 @@
       "max_age_days": 75,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-28 19:49 北京",
+      "last_success_text": "2026-12-30 07:53 北京",
       "latest_date": "2026-11-30",
       "message": "GDP、社零、M1 与 M2 等指标按官方发布频率更新；M1 沿用央行现行口径同比数值，未回溯调整修订前数据",
       "is_manual": false
@@ -24540,8 +24584,8 @@
       "max_age_days": 40,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-28 19:49 北京",
-      "latest_date": "2026-12-28",
+      "last_success_text": "2026-12-30 07:53 北京",
+      "latest_date": "2026-12-29",
       "message": "数据已正常更新",
       "is_manual": false
     },
@@ -24552,11 +24596,11 @@
       "frequency": "日度",
       "refresh_hours": 12,
       "max_age_days": 14,
-      "status": "待更新",
-      "status_class": "warn",
-      "last_success_text": "2026-12-28 19:54 北京",
-      "latest_date": "2026-12-28",
-      "message": "距上次成功更新已超过 24 小时。银行间收益率曲线完成：16 条目标序列中有效 16 条（取到期收益率）",
+      "status": "正常",
+      "status_class": "ok",
+      "last_success_text": "2026-12-30 08:07 北京",
+      "latest_date": "2026-12-29",
+      "message": "数据已正常更新",
       "is_manual": false
     },
     {
@@ -24568,8 +24612,8 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-28 19:55 北京",
-      "latest_date": "2026-12-28",
+      "last_success_text": "2026-12-30 08:14 北京",
+      "latest_date": "2026-12-30",
       "message": "数据已正常更新",
       "is_manual": false
     },
@@ -24582,8 +24626,8 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-28 19:55 北京",
-      "latest_date": "2026-12-23",
+      "last_success_text": "2026-12-30 08:14 北京",
+      "latest_date": "2026-12-28",
       "message": "数据已正常更新",
       "is_manual": false
     },
@@ -24596,8 +24640,8 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-28 19:55 北京",
-      "latest_date": "2026-12-28",
+      "last_success_text": "2026-12-30 08:08 北京",
+      "latest_date": "2026-12-29",
       "message": "数据已正常更新",
       "is_manual": false
     },
@@ -24738,8 +24782,8 @@
         "unit": "元",
         "source_url": "https://gu.qq.com/sz399006",
         "min_date": "2010-06-02",
-        "max_date": "2026-12-28",
-        "latest_value": 275816275500.0,
+        "max_date": "2026-12-29",
+        "latest_value": 282584270000.0,
         "anchor": "sources.html#series-cyb_amount",
         "dataset_anchor": "sources.html#evidence-indices"
       },
@@ -24752,8 +24796,8 @@
         "unit": "点",
         "source_url": "https://gu.qq.com/sz399006",
         "min_date": "2010-06-02",
-        "max_date": "2026-12-28",
-        "latest_value": 2194.4,
+        "max_date": "2026-12-29",
+        "latest_value": 2199.48,
         "anchor": "sources.html#series-cyb_close",
         "dataset_anchor": "sources.html#evidence-indices"
       },
@@ -24766,8 +24810,8 @@
         "unit": "元",
         "source_url": "https://gu.qq.com/sh000300",
         "min_date": "2005-04-08",
-        "max_date": "2026-12-28",
-        "latest_value": 308338439100.0,
+        "max_date": "2026-12-29",
+        "latest_value": 323517023900.0,
         "anchor": "sources.html#series-hs300_amount",
         "dataset_anchor": "sources.html#evidence-indices"
       },
@@ -24780,8 +24824,8 @@
         "unit": "点",
         "source_url": "https://gu.qq.com/sh000300",
         "min_date": "2005-04-08",
-        "max_date": "2026-12-28",
-        "latest_value": 3899.96,
+        "max_date": "2026-12-29",
+        "latest_value": 3912.01,
         "anchor": "sources.html#series-hs300_close",
         "dataset_anchor": "sources.html#evidence-indices"
       },
@@ -24794,8 +24838,8 @@
         "unit": "点",
         "source_url": "https://gu.qq.com/sh000852",
         "min_date": "2014-10-17",
-        "max_date": "2026-12-28",
-        "latest_value": 5897.71,
+        "max_date": "2026-12-29",
+        "latest_value": 5933.72,
         "anchor": "sources.html#series-zz1000_close",
         "dataset_anchor": "sources.html#evidence-indices"
       },
@@ -24808,8 +24852,8 @@
         "unit": "亿元",
         "source_url": "https://www.sse.com.cn/market/stockdata/overview/day/",
         "min_date": "2021-12-27",
-        "max_date": "2026-12-28",
-        "latest_value": 563318.95,
+        "max_date": "2026-12-29",
+        "latest_value": 564652.95,
         "anchor": "sources.html#series-float_mv_sh",
         "dataset_anchor": "sources.html#evidence-exchange_turnover"
       },
@@ -24822,8 +24866,8 @@
         "unit": "亿元",
         "source_url": "https://www.szse.cn/market/overview/index.html",
         "min_date": "2021-12-27",
-        "max_date": "2026-12-28",
-        "latest_value": 295744.5611,
+        "max_date": "2026-12-29",
+        "latest_value": 297399.534,
         "anchor": "sources.html#series-float_mv_sz",
         "dataset_anchor": "sources.html#evidence-exchange_turnover"
       },
@@ -24836,8 +24880,8 @@
         "unit": "亿元",
         "source_url": "https://www.sse.com.cn/market/stockdata/overview/day/",
         "min_date": "2021-12-27",
-        "max_date": "2026-12-28",
-        "latest_value": 5211.81,
+        "max_date": "2026-12-29",
+        "latest_value": 5289.54,
         "anchor": "sources.html#series-turnover_sh",
         "dataset_anchor": "sources.html#evidence-exchange_turnover"
       },
@@ -24850,8 +24894,8 @@
         "unit": "亿元",
         "source_url": "https://www.szse.cn/market/overview/index.html",
         "min_date": "2021-12-27",
-        "max_date": "2026-12-28",
-        "latest_value": 6149.1823,
+        "max_date": "2026-12-29",
+        "latest_value": 6373.1539,
         "anchor": "sources.html#series-turnover_sz",
         "dataset_anchor": "sources.html#evidence-exchange_turnover"
       },
@@ -24864,8 +24908,8 @@
         "unit": "%",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2012-09-27",
-        "max_date": "2026-12-25",
-        "latest_value": 244.9149,
+        "max_date": "2026-12-28",
+        "latest_value": 244.2288,
         "anchor": "sources.html#series-maintenance_ratio",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24878,8 +24922,8 @@
         "unit": "名",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2015-04-23",
-        "max_date": "2026-12-25",
-        "latest_value": 321011.0,
+        "max_date": "2026-12-28",
+        "latest_value": 268479.0,
         "anchor": "sources.html#series-margin_active_investors",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24892,8 +24936,8 @@
         "unit": "亿元",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2012-09-27",
-        "max_date": "2026-12-25",
-        "latest_value": 21644.9854,
+        "max_date": "2026-12-28",
+        "latest_value": 21599.8806,
         "anchor": "sources.html#series-margin_balance",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24906,8 +24950,8 @@
         "unit": "亿元",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2012-09-27",
-        "max_date": "2026-12-25",
-        "latest_value": 1112.0249,
+        "max_date": "2026-12-28",
+        "latest_value": 1023.4474,
         "anchor": "sources.html#series-margin_buy",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24920,8 +24964,8 @@
         "unit": "名",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2015-05-20",
-        "max_date": "2026-12-25",
-        "latest_value": 1964253.0,
+        "max_date": "2026-12-28",
+        "latest_value": 1965443.0,
         "anchor": "sources.html#series-margin_debt_investors",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24934,8 +24978,8 @@
         "unit": "名",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2012-09-27",
-        "max_date": "2026-12-25",
-        "latest_value": 8512255.0,
+        "max_date": "2026-12-28",
+        "latest_value": 8513781.0,
         "anchor": "sources.html#series-margin_personal_investors",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24948,8 +24992,8 @@
         "unit": "亿元",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2012-09-27",
-        "max_date": "2026-12-25",
-        "latest_value": 293.2962,
+        "max_date": "2026-12-28",
+        "latest_value": 294.0837,
         "anchor": "sources.html#series-margin_short_balance",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24963,7 +25007,7 @@
         "source_url": "https://fund.eastmoney.com/dxsj.html",
         "min_date": "2023-01-31",
         "max_date": "2026-12-31",
-        "latest_value": 20.0,
+        "latest_value": 23.0,
         "anchor": "sources.html#series-fund_monthly_count",
         "dataset_anchor": "sources.html#evidence-fund_issuance"
       },
@@ -24977,7 +25021,7 @@
         "source_url": "https://fund.eastmoney.com/dxsj.html",
         "min_date": "2023-01-31",
         "max_date": "2026-12-31",
-        "latest_value": 6.26,
+        "latest_value": 6.49,
         "anchor": "sources.html#series-fund_monthly_shares",
         "dataset_anchor": "sources.html#evidence-fund_issuance"
       },
@@ -25074,8 +25118,8 @@
         "unit": "%",
         "source_url": "https://legulegu.com/stockdata/below-net-asset-statistics",
         "min_date": "2005-01-05",
-        "max_date": "2026-12-25",
-        "latest_value": 12.31,
+        "max_date": "2026-12-29",
+        "latest_value": 12.38,
         "anchor": "sources.html#series-below_net_ratio_pct",
         "dataset_anchor": "sources.html#evidence-valuation_cn"
       },
@@ -25088,8 +25132,8 @@
         "unit": "%",
         "source_url": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
         "min_date": "2019-01-02",
-        "max_date": "2026-12-28",
-        "latest_value": 1.5456,
+        "max_date": "2026-12-29",
+        "latest_value": 1.5313,
         "anchor": "sources.html#series-cn10y_yield",
         "dataset_anchor": "sources.html#evidence-valuation_cn"
       },
@@ -25102,8 +25146,8 @@
         "unit": "%",
         "source_url": "https://legulegu.com/stockdata/gxl",
         "min_date": "2005-01-04",
-        "max_date": "2026-12-28",
-        "latest_value": 2.96,
+        "max_date": "2026-12-29",
+        "latest_value": 2.95,
         "anchor": "sources.html#series-dividend_yield_sh",
         "dataset_anchor": "sources.html#evidence-valuation_cn"
       },
@@ -25116,8 +25160,8 @@
         "unit": "倍",
         "source_url": "https://legulegu.com/stockdata/hs300-ttm-lyr",
         "min_date": "2005-04-29",
-        "max_date": "2026-12-28",
-        "latest_value": 12.66,
+        "max_date": "2026-12-29",
+        "latest_value": 12.68,
         "anchor": "sources.html#series-hs300_pe_ttm",
         "dataset_anchor": "sources.html#evidence-valuation_cn"
       },
@@ -25130,8 +25174,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.2357,
+        "max_date": "2026-12-29",
+        "latest_value": 1.23,
         "anchor": "sources.html#series-cn_y_cdb_1y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25144,8 +25188,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.3322,
+        "max_date": "2026-12-29",
+        "latest_value": 1.3188,
         "anchor": "sources.html#series-cn_y_cdb_3y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25158,8 +25202,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.3733,
+        "max_date": "2026-12-29",
+        "latest_value": 1.3593,
         "anchor": "sources.html#series-cn_y_cdb_5y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25172,8 +25216,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.6101,
+        "max_date": "2026-12-29",
+        "latest_value": 1.6098,
         "anchor": "sources.html#series-cn_y_mtn_aa_1y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25186,8 +25230,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.9999,
+        "max_date": "2026-12-29",
+        "latest_value": 1.9981,
         "anchor": "sources.html#series-cn_y_mtn_aa_3y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25200,8 +25244,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 2.2592,
+        "max_date": "2026-12-29",
+        "latest_value": 2.2529,
         "anchor": "sources.html#series-cn_y_mtn_aa_5y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25214,8 +25258,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 2.3501,
+        "max_date": "2026-12-29",
+        "latest_value": 2.3698,
         "anchor": "sources.html#series-cn_y_mtn_aa_minus_1y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25228,8 +25272,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 2.7299,
+        "max_date": "2026-12-29",
+        "latest_value": 2.7581,
         "anchor": "sources.html#series-cn_y_mtn_aa_minus_3y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25242,8 +25286,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 3.0292,
+        "max_date": "2026-12-29",
+        "latest_value": 3.0429,
         "anchor": "sources.html#series-cn_y_mtn_aa_minus_5y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25256,8 +25300,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.4401,
+        "max_date": "2026-12-29",
+        "latest_value": 1.4398,
         "anchor": "sources.html#series-cn_y_mtn_aaa_1y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25270,8 +25314,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.6299,
+        "max_date": "2026-12-29",
+        "latest_value": 1.6281,
         "anchor": "sources.html#series-cn_y_mtn_aaa_3y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25284,8 +25328,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.7192,
+        "max_date": "2026-12-29",
+        "latest_value": 1.7129,
         "anchor": "sources.html#series-cn_y_mtn_aaa_5y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25298,8 +25342,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.3946,
+        "max_date": "2026-12-29",
+        "latest_value": 1.3834,
         "anchor": "sources.html#series-cn_y_ncd_aaa_1y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25312,8 +25356,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.0443,
+        "max_date": "2026-12-29",
+        "latest_value": 1.042,
         "anchor": "sources.html#series-cn_y_treasury_1y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25326,8 +25370,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.1284,
+        "max_date": "2026-12-29",
+        "latest_value": 1.1473,
         "anchor": "sources.html#series-cn_y_treasury_3y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25340,8 +25384,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/bkcurv/",
         "min_date": "2026-09-28",
-        "max_date": "2026-12-28",
-        "latest_value": 1.2659,
+        "max_date": "2026-12-29",
+        "latest_value": 1.2598,
         "anchor": "sources.html#series-cn_y_treasury_5y",
         "dataset_anchor": "sources.html#evidence-cn_curves"
       },
@@ -25354,8 +25398,8 @@
         "unit": "%",
         "source_url": "https://fred.stlouisfed.org/series/DGS10",
         "min_date": "1962-01-02",
-        "max_date": "2026-12-22",
-        "latest_value": 5.02,
+        "max_date": "2026-12-28",
+        "latest_value": 5.04,
         "anchor": "sources.html#series-dgs10",
         "dataset_anchor": "sources.html#evidence-fred_us"
       },
@@ -25368,7 +25412,7 @@
         "unit": "%",
         "source_url": "https://fred.stlouisfed.org/series/IORB",
         "min_date": "2021-07-29",
-        "max_date": "2026-12-28",
+        "max_date": "2026-12-30",
         "latest_value": 4.15,
         "anchor": "sources.html#series-iorb",
         "dataset_anchor": "sources.html#evidence-fred_us"
@@ -25382,8 +25426,8 @@
         "unit": "百万美元",
         "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
         "min_date": "2002-12-18",
-        "max_date": "2026-12-16",
-        "latest_value": 2995713.0,
+        "max_date": "2026-12-23",
+        "latest_value": 2950373.0,
         "anchor": "sources.html#series-reserves",
         "dataset_anchor": "sources.html#evidence-fred_us"
       },
@@ -25396,8 +25440,8 @@
         "unit": "十亿美元",
         "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
         "min_date": "2003-02-07",
-        "max_date": "2026-12-24",
-        "latest_value": 0.85,
+        "max_date": "2026-12-29",
+        "latest_value": 0.725,
         "anchor": "sources.html#series-rrp",
         "dataset_anchor": "sources.html#evidence-fred_us"
       },
@@ -25410,8 +25454,8 @@
         "unit": "%",
         "source_url": "https://fred.stlouisfed.org/series/SOFR",
         "min_date": "2018-04-03",
-        "max_date": "2026-12-23",
-        "latest_value": 4.19,
+        "max_date": "2026-12-28",
+        "latest_value": 4.22,
         "anchor": "sources.html#series-sofr",
         "dataset_anchor": "sources.html#evidence-fred_us"
       },
@@ -25438,8 +25482,8 @@
         "unit": "点",
         "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
         "min_date": "1990-01-02",
-        "max_date": "2026-12-23",
-        "latest_value": 15.68,
+        "max_date": "2026-12-28",
+        "latest_value": 15.43,
         "anchor": "sources.html#series-vix",
         "dataset_anchor": "sources.html#evidence-fred_us"
       },
@@ -25452,8 +25496,8 @@
         "unit": "百万美元",
         "source_url": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance",
         "min_date": "2025-12-26",
-        "max_date": "2026-12-23",
-        "latest_value": 872525.0,
+        "max_date": "2026-12-28",
+        "latest_value": 947561.0,
         "anchor": "sources.html#series-tga_close",
         "dataset_anchor": "sources.html#evidence-tga"
       },
@@ -25466,7 +25510,7 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/mkdatapm/",
         "min_date": "2021-12-01",
-        "max_date": "2026-12-28",
+        "max_date": "2026-12-29",
         "latest_value": 1.25,
         "anchor": "sources.html#series-fdr001",
         "dataset_anchor": "sources.html#evidence-repo_hist"
@@ -25480,8 +25524,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/mkdatapm/",
         "min_date": "2021-12-01",
-        "max_date": "2026-12-28",
-        "latest_value": 1.34,
+        "max_date": "2026-12-29",
+        "latest_value": 1.36,
         "anchor": "sources.html#series-fdr007",
         "dataset_anchor": "sources.html#evidence-repo_hist"
       },
@@ -25494,7 +25538,7 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/mkdatapm/",
         "min_date": "2021-12-01",
-        "max_date": "2026-12-28",
+        "max_date": "2026-12-29",
         "latest_value": 1.27,
         "anchor": "sources.html#series-fr001",
         "dataset_anchor": "sources.html#evidence-repo_hist"
@@ -25508,8 +25552,8 @@
         "unit": "%",
         "source_url": "https://www.chinamoney.com.cn/chinese/mkdatapm/",
         "min_date": "2021-12-01",
-        "max_date": "2026-12-28",
-        "latest_value": 1.38,
+        "max_date": "2026-12-29",
+        "latest_value": 1.39,
         "anchor": "sources.html#series-fr007",
         "dataset_anchor": "sources.html#evidence-repo_hist"
       },
