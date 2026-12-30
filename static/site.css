@@ -717,6 +717,13 @@ td:last-child {
   margin-top: var(--space-2xs);
 }
 
+.dim-card-desc {
+  font-size: var(--text-xs);
+  color: var(--color-ink-soft, var(--color-muted));
+  margin-top: var(--space-2xs);
+  line-height: 1.5;
+}
+
 .dim-card-foot {
   margin-top: var(--space-xs);
 }
