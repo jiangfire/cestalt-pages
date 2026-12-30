@@ -2,9 +2,9 @@
   "meta": {
     "site_name": "Cestalt",
     "subtitle": "中国股市投资意愿与融资成本观察",
-    "built_at_text": "2026-12-30 17:05 CST",
-    "built_at_iso": "2026-12-30T09:05:56+00:00",
-    "build_count": 62,
+    "built_at_text": "2026-12-30 17:59 CST",
+    "built_at_iso": "2026-12-30T09:59:45+00:00",
+    "build_count": 63,
     "rule_version": "v0.8",
     "base_path": "",
     "nav": [
@@ -44,7 +44,8 @@
     "dimensions": [
       {
         "id": "price",
-        "name": "价格趋势",
+        "name": "股价走势",
+        "desc": "看沪深300最近约 3 个月涨跌、相对 200 日均线的位置，以及中证1000 相对沪深300 的强弱",
         "weight": 0.3,
         "score": 9.1,
         "label": "偏冷",
@@ -830,6 +831,7 @@
       {
         "id": "turnover",
         "name": "成交活跃度",
+        "desc": "看 A 股成交额，以及创业板相对沪深300 的成交热度",
         "weight": 0.2,
         "score": 57.8,
         "label": "中性",
@@ -1360,6 +1362,7 @@
       {
         "id": "leverage",
         "name": "融资杠杆",
+        "desc": "看借钱炒股的资金规模、占比、担保比例和参与人数",
         "weight": 0.25,
         "score": 52.8,
         "label": "中性",
@@ -2257,6 +2260,7 @@
       {
         "id": "new_money",
         "name": "新发基金",
+        "desc": "看股票和混合型新基金发行的份额与只数变化",
         "weight": 0.15,
         "score": 10.8,
         "label": "偏冷",
@@ -2501,6 +2505,7 @@
       {
         "id": "macro",
         "name": "宏观经济",
+        "desc": "看 GDP 累计同比和社零单月同比",
         "weight": 0.1,
         "score": 19.2,
         "label": "偏冷",
@@ -3205,7 +3210,7 @@
     "dimensions": [
       {
         "id": "price",
-        "name": "价格趋势",
+        "name": "股价走势",
         "months": 60,
         "cold_months": 21,
         "rows": [
