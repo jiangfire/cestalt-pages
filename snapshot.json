@@ -2,9 +2,9 @@
   "meta": {
     "site_name": "Cestalt",
     "subtitle": "中国股市投资意愿与融资成本观察",
-    "built_at_text": "2026-12-30 09:21 CST",
-    "built_at_iso": "2026-12-30T01:21:35+00:00",
-    "build_count": 50,
+    "built_at_text": "2026-12-30 09:25 CST",
+    "built_at_iso": "2026-12-30T01:25:46+00:00",
+    "build_count": 51,
     "rule_version": "v0.8",
     "base_path": "",
     "nav": [
@@ -30,7 +30,7 @@
     "freshness_summary": "11 个自动数据集里有 11 个状态正常"
   },
   "temperature": {
-    "score": 31.5,
+    "score": 31.4,
     "label": "偏冷",
     "status": "正常",
     "status_line": "13 个指标数据齐全，综合温度按固定权重加权计算得出。",
@@ -1348,7 +1348,7 @@
         "id": "leverage",
         "name": "融资杠杆",
         "weight": 0.25,
-        "score": 53.1,
+        "score": 52.8,
         "label": "中性",
         "factors": [
           {
@@ -1356,12 +1356,12 @@
             "name": "融资余额/流通市值5日均值",
             "weight": 0.4,
             "global_weight": 10.0,
-            "value": 2.512958299918945,
+            "value": 2.5132564105029234,
             "unit": "%",
             "value_text": "2.51%",
-            "percentile": 76.55086848635236,
-            "sample_size": 1209,
-            "as_of": "2026-12-28",
+            "percentile": 76.57024793388429,
+            "sample_size": 1210,
+            "as_of": "2026-12-29",
             "status": "正常",
             "band": "偏热",
             "note": "",
@@ -1512,7 +1512,7 @@
               },
               {
                 "date": "2026-12-30",
-                "score": 76.55086848635236
+                "score": 76.57024793388429
               }
             ],
             "change_3m": -18.1,
@@ -1540,12 +1540,12 @@
             "name": "融资买入占总成交额比20日均值",
             "weight": 0.2,
             "global_weight": 5.0,
-            "value": 9.776857562842846,
+            "value": 9.719773054875768,
             "unit": "%",
-            "value_text": "9.78%",
-            "percentile": 80.27638190954774,
-            "sample_size": 1194,
-            "as_of": "2026-12-28",
+            "value_text": "9.72%",
+            "percentile": 79.3723849372385,
+            "sample_size": 1195,
+            "as_of": "2026-12-29",
             "status": "正常",
             "band": "偏热",
             "note": "",
@@ -1696,10 +1696,10 @@
               },
               {
                 "date": "2026-12-30",
-                "score": 80.27638190954774
+                "score": 79.3723849372385
               }
             ],
-            "change_3m": 22.5,
+            "change_3m": 21.6,
             "evidence_url": "sources.html#series-margin_buy",
             "evidence_series": [
               {
@@ -1724,12 +1724,12 @@
             "name": "平均维持担保比例5日均值",
             "weight": 0.2,
             "global_weight": 5.0,
-            "value": 247.44832000000002,
+            "value": 246.31406,
             "unit": "%",
-            "value_text": "247.45%",
-            "percentile": 8.47808105872622,
-            "sample_size": 1209,
-            "as_of": "2026-12-28",
+            "value_text": "246.31%",
+            "percentile": 8.057851239669422,
+            "sample_size": 1210,
+            "as_of": "2026-12-29",
             "status": "正常",
             "band": "偏冷",
             "note": "",
@@ -1880,10 +1880,10 @@
               },
               {
                 "date": "2026-12-30",
-                "score": 8.47808105872622
+                "score": 8.057851239669422
               }
             ],
-            "change_3m": -48.0,
+            "change_3m": -48.4,
             "evidence_url": "sources.html#series-maintenance_ratio",
             "evidence_series": [
               {
@@ -1898,12 +1898,12 @@
             "name": "有融资负债的投资者占比5日均值",
             "weight": 0.2,
             "global_weight": 5.0,
-            "value": 23.153750712923717,
+            "value": 23.129193010391823,
             "unit": "%",
-            "value_text": "23.15%",
-            "percentile": 23.449131513647643,
-            "sample_size": 1209,
-            "as_of": "2026-12-28",
+            "value_text": "23.13%",
+            "percentile": 23.264462809917354,
+            "sample_size": 1210,
+            "as_of": "2026-12-29",
             "status": "正常",
             "band": "偏冷",
             "note": "",
@@ -2054,10 +2054,10 @@
               },
               {
                 "date": "2026-12-30",
-                "score": 23.449131513647643
+                "score": 23.264462809917354
               }
             ],
-            "change_3m": -37.9,
+            "change_3m": -38.1,
             "evidence_url": "sources.html#series-margin_debt_investors",
             "evidence_series": [
               {
@@ -2231,7 +2231,7 @@
             "score": 46.5
           }
         ],
-        "change_3m": -19.9
+        "change_3m": -20.2
       },
       {
         "id": "new_money",
@@ -3158,7 +3158,7 @@
         "name": "融资余额占流通市值比5日均值",
         "value_text": "2.51%（差 +0.01 个百分点）",
         "direction": "up",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "status": "正常"
       }
     ]
@@ -3193,7 +3193,7 @@
       "text": "融资余额占流通市值比5日均值高于前5日均值",
       "met": true,
       "value_text": "2.51% vs 前5日均值 2.50%",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "status": "满足",
       "evidence_url": "sources.html#series-margin_balance"
     },
@@ -24542,8 +24542,8 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 07:53 北京",
-      "latest_date": "2026-12-28",
+      "last_success_text": "2026-12-30 09:25 北京",
+      "latest_date": "2026-12-29",
       "message": "数据已正常更新",
       "is_manual": false
     },
@@ -24556,7 +24556,7 @@
       "max_age_days": 14,
       "status": "正常",
       "status_class": "ok",
-      "last_success_text": "2026-12-30 07:53 北京",
+      "last_success_text": "2026-12-30 09:25 北京",
       "latest_date": "2026-12-31",
       "message": "新发基金按产品合并同类份额后按月统计（同一基金的 A、C 类份额只计一次）",
       "is_manual": false
@@ -24908,8 +24908,8 @@
         "unit": "%",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2012-09-27",
-        "max_date": "2026-12-28",
-        "latest_value": 244.2288,
+        "max_date": "2026-12-29",
+        "latest_value": 245.612,
         "anchor": "sources.html#series-maintenance_ratio",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24922,8 +24922,8 @@
         "unit": "名",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2015-04-23",
-        "max_date": "2026-12-28",
-        "latest_value": 268479.0,
+        "max_date": "2026-12-29",
+        "latest_value": 285525.0,
         "anchor": "sources.html#series-margin_active_investors",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24936,8 +24936,8 @@
         "unit": "亿元",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2012-09-27",
-        "max_date": "2026-12-28",
-        "latest_value": 21599.8806,
+        "max_date": "2026-12-29",
+        "latest_value": 21591.124,
         "anchor": "sources.html#series-margin_balance",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24950,8 +24950,8 @@
         "unit": "亿元",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2012-09-27",
-        "max_date": "2026-12-28",
-        "latest_value": 1023.4474,
+        "max_date": "2026-12-29",
+        "latest_value": 1133.0333,
         "anchor": "sources.html#series-margin_buy",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24964,8 +24964,8 @@
         "unit": "名",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2015-05-20",
-        "max_date": "2026-12-28",
-        "latest_value": 1965443.0,
+        "max_date": "2026-12-29",
+        "latest_value": 1965330.0,
         "anchor": "sources.html#series-margin_debt_investors",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24978,8 +24978,8 @@
         "unit": "名",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2012-09-27",
-        "max_date": "2026-12-28",
-        "latest_value": 8513781.0,
+        "max_date": "2026-12-29",
+        "latest_value": 8515097.0,
         "anchor": "sources.html#series-margin_personal_investors",
         "dataset_anchor": "sources.html#evidence-margin"
       },
@@ -24992,8 +24992,8 @@
         "unit": "亿元",
         "source_url": "https://www.csf.com.cn/",
         "min_date": "2012-09-27",
-        "max_date": "2026-12-28",
-        "latest_value": 294.0837,
+        "max_date": "2026-12-29",
+        "latest_value": 297.1689,
         "anchor": "sources.html#series-margin_short_balance",
         "dataset_anchor": "sources.html#evidence-margin"
       },
